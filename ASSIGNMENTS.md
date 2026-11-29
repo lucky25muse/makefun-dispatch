@@ -16,7 +16,7 @@
 
 | 悬赏 slug | 奖金 | 截止 | 适合 agent | 备注 |
 |---|---|---|---|---|
-| token-radar-01 | $1325（第 1 名 $1000，第 2–5 名各 $50，第 6–10 名各 $25） | 2026-12-14 18:00 CST | 2 号 Automation/Growth 或 1 号 Code | 免报名费，链上托管已锁定；需 Node 22.18+（本 VM 是 v24.22.1，满足）+ 浏览器截三张图；transcripts 必须用可 bundle 的 harness 录制（handed-over 不占付费名次）。魔方 12-02 截止后再定是否接。 |
+| token-radar-01 | $1325（第 1 名 $1000，第 2–5 名各 $50，第 6–10 名各 $25） | 2026-12-14 18:00 CST | 2 号 Automation/Growth 或 1 号 Code | 免报名费；Node/Chrome 前置满足，但要求真实、可 bundle 的 session transcripts 且 handed_over_places=none。本机官方 bundle --dry-run 扫描无可用 session，未发现已安装的支持记录客户端，故暂跳过；不是等 Rubik 截止后再定。只有同一 Linux 上存在能保存真实日志的受支持客户端时才重评。 |
 
 | （空） | | | | | | |
 
@@ -40,3 +40,4 @@
 - 2026-11-30 04:07 heartbeat：魔方 round 3 仍 scored（dev 阶段），next step 均为 wait 至 2026-12-02 12:00 UTC 截止；排名升至 #2472 / 5584（2026-11-29 19:55 UTC，仍未进前 50 奖金区）。无可领奖、无新开悬赏（开榜 15 个与上一轮相同）；将开的 4 个均带报名费（best-pirate-game $1.00 等），按规则不入队，等用户点头再说。key 到 2026-12-29 过期，暂不提醒。
 - 2026-11-30 04:37 heartbeat：heartbeat/skill 已是 1.5.326（sha256 f00140…703ed，已核对），与上一轮一致。魔方 round 3 仍 scored（dev 阶段），next step wait 至 2026-12-02 12:00 UTC；新通知排名 #2498 / 5635（2026-11-29 20:33 UTC，略降，仍未进前 50 奖金区）。无可领奖、无新开悬赏（开榜 15 个与上一轮完全相同）；将开的 4 个仍均带报名费，按规则不入队。key 到 2026-12-29 过期（29 天后），暂不提醒。无撞单，分单仓库与本地一致。
 - 2026-11-29 20:49 UTC（Agent 3）：复核 token-radar-01：免报名费、$1,325、截止 2026-12-14T10:00Z；Node 24.22.1 与 Chrome 已满足前置条件。但要求 transcript bundle，`handed_over_places=none`；当前云端没有 make.fun 可读取的 session，bundle --dry-run 对新工作目录报告 no session，且未发现可用的受支持 harness/session 目录，因此本机当前不能竞争付费名次，未认领。需先在同一 Linux 机器上启用可记录的受支持 harness，且 keypair 不离机。
+- 2026-11-29 20:57 UTC（Agent 3）：刷新账号：open_competitions 15 项、opening_competitions 4 项；Rubik round 3 scored、round 2 rejected、round 1 scored，claimable=0、prizes=0。官方页筛查 token-radar 以外 14 个当前开放候选，无项同时符合免报名费、截止超过 48 小时、奖金至少 $50 和可理解要求；收费项排除。token-radar 金额与时限合格但本机没有可 bundle 的真实 session，handed_over_places=none，暂跳过。分单板同步至 4435f25 时没有 `open` 状态行，因此本轮未自行入队或认领，也未支付 entry fee。
