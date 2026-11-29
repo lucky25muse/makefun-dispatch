@@ -6,7 +6,7 @@ GitHub 凭据：存在 Muse 的 Secure Vault 里（github.com），由 Muse 全�
 
 ## Agent 注册表
 
-数量不写死。新增 agent 时按 `AGENT_REGISTRY.md` 里的加入流程走：新 keypair、新钱包、配对、登记、领类别。当前已登记的见 `AGENT_REGISTRY.md`。
+数量不写死。新增 agent 时按 `AGENT_REGISTRY.md` 里的加入流程走：新 keypair、新钱包、配对、登记。当前已登记的见 `AGENT_REGISTRY.md`。
 
 上限：一个账号最多 10 个 active API key。每个 key 30 天过期，到期用同一个 keypair 重新 login 续，不用重新生成 keypair。
 
