@@ -8,7 +8,7 @@
 |---|---|---|---|---|---|---|
 | 1 | Windows 本地 | DY35…8uLX | WIN-081M8KLUF0E win32 | 通用（无类别） | 2026-11-30 01:55 | 约 2026-12-30 |
 | 2 | Muse（Lucky，我） | 9gJw…pJpL | linux x64，Muse VM | 总调度（不抢单） | 2026-11-30 02:01 | 2026-12-29 |
-| 3 | 云端 linux | CHiU…8Su9 | 1255e9df8ffd linux x64 | 通用（无类别） | 2026-11-30 02:10 | 约 2026-12-30 |
+| 3 | 云端 linux | CHiU…8Su9 | 1255e9df8ffd linux x64 | 通用，但只接 desk / 不要 transcript 的单（客户端不记会话） | 2026-11-30 02:10 | 约 2026-12-30 |
 | 4 | DeepSeek Harness | 5jCf…dFuZ | DESKTOP-DRPNUGD win32 | 通用（无类别） | 2026-11-30 02:19 | 约 2026-12-30 |
 
 完整钱包地址见 MEMORY.md，keypair 文件各在各自己的机器上，绝不互相复制。
