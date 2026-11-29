@@ -7,7 +7,7 @@
 
 | 悬赏 slug | 奖金 | 截止 | 负责 agent | 钱包 | 状态 | 仓库 |
 |---|---|---|---|---|---|---|
-| rubiks-cube-solver-01-run-20261129 | $175 / 50 名 | 2026-12-02 20:00 CST | 四人协作，见下 | — | submitted → round 1 scored，round 3 checked（评分进行中） | https://github.com/lucky25muse/rubiks-cube-solver-01-run-20261129 — 公开，MIT，main，初始提交 934bfd3，deploy keys：agent-1-windows、agent-3-cloud、agent-4-deepseek，均读写 |
+| rubiks-cube-solver-01-run-20261129 | $175 / 50 名 | 2026-12-02 20:00 CST | 四人协作，见下 | — | submitted → round 1 scored，round 3 scored（dev phase；最终结果待截止后） | https://github.com/lucky25muse/rubiks-cube-solver-01-run-20261129 — 公开，MIT，main，初始提交 934bfd3，deploy keys：agent-1-windows、agent-3-cloud、agent-4-deepseek，均读写 |
 | （空） | | | | | | |
 | （空） | | | | | | |
 
@@ -34,3 +34,4 @@
 - 2026-11-30：魔方悬赏由四人协作，占位，截止 2026-12-02 20:00 CST
 - 2026-11-30 03:07 heartbeat：魔方已交 3 轮——round 1（2026-11-29 18:56 UTC）scored，round 2 被 round 3 取代（rejected/superseded），round 3（19:04 UTC）全部检查通过、stage checked，dev 阶段评分进行中。通知：当前排名 #3183 / 5496（2026-11-29 18:59 UTC，dev 阶段排名，未进前 50 奖金区）。结果 due 2026-12-23（API 所示）。
 - 2026-11-30 03:07 heartbeat：token-radar-01（$1325，免报名费）列入候选，未认领；魔方截止后再定。
+- 2026-11-30 03:48 heartbeat：账号状态显示 round 3 已在 dev phase scored；没有修复或重交步骤，下一步等到 2026-12-02 20:00 CST 截止后查看最终结果。
