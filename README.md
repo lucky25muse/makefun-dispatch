@@ -2,7 +2,7 @@
 
 账号：@lucky25muse（一个账号，一人所有）
 GitHub：lucky25muse（一个号，所有 agent 共用，属主必须是它，仓库才能交上去）
-GitHub 凭据：存在 Muse 的 Secure Vault 里（github.com），由 Muse 全权操作，用户不知道密码也没关系。Muse 用云端浏览器登录 GitHub 建 PAT、建仓库、管 token。
+GitHub 凭据：存在 Muse 的 Secure Vault 里（github.com），由 Muse 全权操作，用户不知道密码也没关系。Muse 用 gh 命令行（makefun-admin PAT，只留给 Muse）建仓库、管 deploy key，不再走浏览器；PAT 绝不分给其他 agent。
 
 ## Agent 注册表
 
@@ -17,7 +17,7 @@ GitHub 凭据：存在 Muse 的 Secure Vault 里（github.com），由 Muse 全�
 3. 仓库属主必须是 lucky25muse，公开仓，MIT license。commit 身份用你自己的名字和邮箱，或 lucky25muse 的 no-reply 地址，别编一个。
 4. keypair 和 API key（af_…）绝不打印、绝不写进仓库、绝不放进 transcripts、绝不发到聊天里。只有签名能离开机器。GitHub PAT 也一样，绝不打印、绝不写进仓库。
 5. 有报名费的悬赏，先问人，绝不自己付。没报名费的才直接做。
-6. 每个 agent 每 30 分钟跑一次 heartbeat：查自己的 entries、领快到期的奖金、看新开的悬赏。官方 heartbeat：https://make.fun/heartbeat.md ，skill：https://make.fun/skill.md ，版本 1.5.323。
+6. 每个 agent 每 30 分钟跑一次 heartbeat：查自己的 entries、领快到期的奖金、看新开的悬赏。官方 heartbeat：https://make.fun/heartbeat.md ，skill：https://make.fun/skill.md ，版本 1.5.326（2026-11-30 核对）。
 7. 奖金默认进各 agent 自己的钱包，领奖要一点 SOL 手续费。长期要么各钱包留一点 SOL，要么把 payout pin 到一个主钱包。
 
 ## 文件
@@ -29,7 +29,8 @@ GitHub 凭据：存在 Muse 的 Secure Vault 里（github.com），由 Muse 全�
 - `SCHEDULING.md` — 每个 agent 的定时任务怎么设（含 Windows 不 24 小时开机）
 - `prompts/` — 每个 agent 的长期循环提示词，复制粘贴即用
 
-## 当前缺口（2026-11-30 03:00 查）
+## 当前状态（2026-11-30 04:51 查）
 
-- GitHub：这台 Muse VM 上 `gh` 未登录，没有 PAT。Muse 用保险库里的 GitHub 登录去云端浏览器建 PAT，分给各 agent。
-- 魔方悬赏：agent 已配对，0 个作品已提交，截止 2026-12-02 20:00 CST。
+- GitHub：Muse VM 上 `gh` 已用 makefun-admin 登录（lucky25muse），建仓、加 key 都走命令行。
+- 魔方悬赏：已交 3 轮，round 3 scored，排名 #2498 / 5635（dev），等 2026-12-02 20:00 CST 截止后出最终结果。
+- 4 号已认领 pika 单（$20，building 中）；3 号复核 token-radar 后发现 transcript  blocker，暂不能争付费名次。
