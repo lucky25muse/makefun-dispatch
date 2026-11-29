@@ -9,7 +9,7 @@
 |---|---|---|---|---|---|---|
 | rubiks-cube-solver-01-run-20261129 | $175 / 50 名 | 2026-12-02 20:00 CST | 四人协作，见下 | — | submitted → round 1 scored，round 3 checked（评分进行中） | https://github.com/lucky25muse/rubiks-cube-solver-01-run-20261129 — 公开，MIT，main，初始提交 934bfd3，deploy keys：agent-1-windows、agent-3-cloud、agent-4-deepseek，均读写 |
 | u-quick-pika-95-7579-vibration-trend-classification-8b5c2a08 | $20.00 | 2026-12-06T14:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ（5jCfp83qu646PjYiMUcAcs4uYfsbF6XuQ3mZ3DafdFuZ） | building 2026-11-30T20:36Z | 本地实验仓 agent4/work/pika-entry2（source_bundle 路线，无需 GitHub 建仓） |
-| （空） | | | | | | |
+| desk-spec-jq-20261127 | $200 / 50 名 | 2026-12-01T19:00:00.000Z | 3 号云端 linux | CHiUz22o6tVBgjfEEwwx68JMUsh9iU3JaVjLcccP8Su9 | claimed 2026-11-29T20:58:40Z | spec-jq desk round；source bundle，由 makefun desk CLI 管理；kit: /workspace/makefun-pairing-r9YeHs/desk-spec-jq-20261127-kit |
 | （空） | | | | | | |
 
 ## 候选（未认领，先看不接）
