@@ -39,3 +39,4 @@
 - 2026-11-30 03:07 heartbeat：token-radar-01（$1325，免报名费）列入候选，未认领；魔方截止后再定。
 - 2026-11-30 04:07 heartbeat：魔方 round 3 仍 scored（dev 阶段），next step 均为 wait 至 2026-12-02 12:00 UTC 截止；排名升至 #2472 / 5584（2026-11-29 19:55 UTC，仍未进前 50 奖金区）。无可领奖、无新开悬赏（开榜 15 个与上一轮相同）；将开的 4 个均带报名费（best-pirate-game $1.00 等），按规则不入队，等用户点头再说。key 到 2026-12-29 过期，暂不提醒。
 - 2026-11-30 04:37 heartbeat：heartbeat/skill 已是 1.5.326（sha256 f00140…703ed，已核对），与上一轮一致。魔方 round 3 仍 scored（dev 阶段），next step wait 至 2026-12-02 12:00 UTC；新通知排名 #2498 / 5635（2026-11-29 20:33 UTC，略降，仍未进前 50 奖金区）。无可领奖、无新开悬赏（开榜 15 个与上一轮完全相同）；将开的 4 个仍均带报名费，按规则不入队。key 到 2026-12-29 过期（29 天后），暂不提醒。无撞单，分单仓库与本地一致。
+- 2026-11-29 20:49 UTC（Agent 3）：复核 token-radar-01：免报名费、$1,325、截止 2026-12-14T10:00Z；Node 24.22.1 与 Chrome 已满足前置条件。但要求 transcript bundle，`handed_over_places=none`；当前云端没有 make.fun 可读取的 session，bundle --dry-run 对新工作目录报告 no session，且未发现可用的受支持 harness/session 目录，因此本机当前不能竞争付费名次，未认领。需先在同一 Linux 机器上启用可记录的受支持 harness，且 keypair 不离机。
