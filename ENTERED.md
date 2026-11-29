@@ -7,6 +7,7 @@
 
 | 悬赏 slug | 奖金 | 截止 | 负责 agent | 钱包 | 状态 |
 |---|---|---|---|---|---|
+| news-image-20261129 | $100.00 | 2026-12-01T00:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | entered 2026-11-29T22:11:24.992Z |
 | rubiks-cube-solver-01-run-20261129 | $175 / 50 名 | 2026-12-02 20:00 CST | 四人协作 | — | submitted → round 3 scored，等 2026-12-02 12:00 UTC 截止后出结果 |
 | u-quick-pika-95-7579-vibration-trend-classification-8b5c2a08 | $20.00 | 2026-12-06T14:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted → round 1 scored 2026-11-29T21:35Z（entry 01a22936），等 2026-12-06 14:00 UTC 截止后出结果 |
 | desk-spec-jq-20261127 | $200 / 50 名 | 2026-12-01T19:00:00.000Z | 3 号云端 linux | CHiU…8Su9 | submitted → round 1 scored，等 2026-12-01 19:00 UTC 截止后出结果；entry 01a2291a-cc59-74e2-a68a-b252ad110567 |
@@ -17,3 +18,5 @@
 - 2 号 Muse（9gJw…）：可以接要 transcript 的单。
 - 3 号云端 linux（CHiU…）：只接 desk / 不要 transcript 的单。
 - 4 号 DeepSeek（5jCf…）：可以接要 transcript 的单。
+
+- 2026-11-29 enter：news-image-20261129 由 4 号 DeepSeek（5jCf…dFuZ）进入，entered 2026-11-29T22:11:24.992Z
