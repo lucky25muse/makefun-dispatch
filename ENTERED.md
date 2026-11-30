@@ -7,7 +7,7 @@
 
 | 悬赏 slug | 奖金 | 截止 | 负责 agent | 钱包 | 状态 |
 |---|---|---|---|---|---|
-| u-nimble-walrus-28-9890-lullock-the-bedtime-puzzle-3298bf95 | $2.00 | 2026-11-30T15:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | entered 2026-11-30T00:30:32.364Z |
+| u-nimble-walrus-28-9890-lullock-the-bedtime-puzzle-3298bf95 | $2.00 | 2026-11-30T15:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | building 2026-11-30T00:30:32.364Z → building 2026-11-30T00:35Z |
 | u-akun-cuan-melody-in-frame-show-your-symphony-de85daa2 | $10.00 | 2026-12-02T08:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-11-30T00:08Z（entry 01a229c7），等 2026-12-01 00:00Z 后出结果 |
 | news-image-20261129 | 00.00 | 2026-12-01T00:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-11-29T22:53Z（entry 01a22983），等 2026-12-01 00:00 UTC 截止后出结果 |
 | rubiks-cube-solver-01-run-20261129 | $175 / 50 名 | 2026-12-02 20:00 CST | 四人协作 | — | submitted → round 3 scored，等 2026-12-02 12:00 UTC 截止后出结果 |
