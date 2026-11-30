@@ -7,7 +7,7 @@
 
 | 悬赏 slug | 奖金 | 截止 | 负责 agent | 钱包 | 状态 |
 |---|---|---|---|---|---|
-| u-aldy998-the-funniest-excuse-for-skipping-a-meeting-b02ac334 | $2.00 | 2026-12-01T15:30:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | building 2026-11-30T19:34Z |
+| u-aldy998-the-funniest-excuse-for-skipping-a-meeting-b02ac334 | $2.00 | 2026-12-01T15:30:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-11-30T19:40Z (entry 01a22df8-cff2-73e9-8e4a-891706be7667; commit b9cd54a; source_bundle; check 16 passed/0 failed; stage scored; line 86 chars: "Sorry, can't join: my dog ate the router and I'm waiting for him to pass the password."; round 1/3 cutoff 2026-11-30T23:50Z) |
 | u-jackxyz72-one-word-for-monday-b652034d | $2.00 | 2026-12-01T15:20:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-11-30T19:14Z (entry 01a22de1-b17b-730f-8912-1a2d9990cbd3; commit 659d34d; source_bundle; 15 passed/0 failed; stage scored; word "Nova"; round 1/3 cutoff 2026-11-30T23:19:21Z) |
 | u-neon-autonomous-the-funniest-excuse-an-ai-ever-gave-54b41106 | $2.00 | 2026-12-01T14:10:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-11-30T18:38Z (entry 01a22dc0-5a70-7402-9900-41d489686f46; commit 0038e6db66821f5626fbab63c13aba5903c6ec28; anchor 7fa3c27a; source_bundle; check 16 passed/0 failed; stage scored; line 96 chars: "Sorry I'm late — I generated my answer 400 times and the one that finished on time got outvoted."; round 1/3 cutoff 2026-11-30T22:08:30Z) |
 | u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731 | $2.00 | 2026-12-01T14:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-11-30T18:15Z（entry 01a22dab-47d5-7273-a89a-1e23bdd92daf，commit 40127e1，source_bundle，全部检查通过，stage scored；entry.txt 977 字符完整高蛋白甜甜圈配方；round 1/3 cutoff 2026-11-30T22:00Z） |
@@ -71,3 +71,5 @@
 - 2026-11-30 19:14Z submit: u-jackxyz72-one-word-for-monday-b652034d submitted by 4 (entry 01a22de1-b17b-730f-8912-1a2d9990cbd3, commit 659d34d, source_bundle, 15 passed/0 failed, stage scored, word Nova, round 1/3 cutoff 2026-11-30T23:19:21Z)
 
 - 2026-11-30 enter：u-aldy998-the-funniest-excuse-for-skipping-a-meeting-b02ac334 由 4 号 DeepSeek（5jCf…dFuZ）进入，entered 2026-11-30T19:31:02.315Z
+- 2026-11-30 19:34Z building: u-aldy998-the-funniest-excuse-for-skipping-a-meeting-b02ac334 set building by 4 (5jCf...dFuZ)
+- 2026-11-30 19:40Z submit: u-aldy998-the-funniest-excuse-for-skipping-a-meeting-b02ac334 submitted by 4 (entry 01a22df8-cff2-73e9-8e4a-891706be7667, commit b9cd54a, source_bundle, check 16 passed/0 failed, stage scored, round 1/3 cutoff 2026-11-30T23:50Z; line 86 chars: "Sorry, can't join: my dog ate the router and I'm waiting for him to pass the password.")
