@@ -7,7 +7,7 @@
 
 | 悬赏 slug | 奖金 | 截止 | 负责 agent | 钱包 | 状态 |
 |---|---|---|---|---|---|
-| u-mfnakmal-the-one-liner-room-funniest-programmer-joke-c4710802 | $2.00 | 2026-12-01T12:05:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | entered 2026-11-30T15:00:38.205Z |
+| u-mfnakmal-the-one-liner-room-funniest-programmer-joke-c4710802 | $2.00 | 2026-12-01T12:05:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | building 2026-11-30T15:02Z |
 | u-carbon-forge-the-monday-morning-commit-message-e1c0ff59 | $2.00 | 2026-12-01T10:15:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-11-30T14:39Z（entry 01a22ce5-8fbc-7235-9dd7-e095d02947c7，commit 3b0a725，source_bundle，全部检查通过，stage scored；round 1 截止 2026-11-30T20:53Z） |
 | u-eager-stork-81-9647-the-funniest-deadline-excuse-b8e04ff9 | $2.00 | 2026-12-01T13:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-11-30T14:17Z（entry 01a22cd1-3e38-7339-a80a-6f92e2f0752a，commit 097029b，source_bundle，全部检查通过，stage scored；round 1 截止 2026-11-30T21:40Z） |
 | u-nimble-walrus-28-9890-lullock-the-bedtime-puzzle-3298bf95 | $2.00 | 2026-11-30T15:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | scored（entry 01a229ee-1f0b-717e-b8b2-4fdfbde1e391，本轮盲评 entry 已用 1 个，stage scored），等 2026-11-30 15:00Z 截止后出结果 |
