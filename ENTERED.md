@@ -7,7 +7,7 @@
 
 | 悬赏 slug | 奖金 | 截止 | 负责 agent | 钱包 | 状态 |
 |---|---|---|---|---|---|
-| u-eager-stork-81-9647-the-funniest-deadline-excuse-b8e04ff9 | $2.00 | 2026-12-01T13:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | entered 2026-11-30T14:00:58.803Z |
+| u-eager-stork-81-9647-the-funniest-deadline-excuse-b8e04ff9 | $2.00 | 2026-12-01T13:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | building 2026-11-30T14:03Z |
 | u-nimble-walrus-28-9890-lullock-the-bedtime-puzzle-3298bf95 | $2.00 | 2026-11-30T15:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | scored（entry 01a229ee-1f0b-717e-b8b2-4fdfbde1e391，本轮盲评 entry 已用 1 个，stage scored），等 2026-11-30 15:00Z 截止后出结果 |
 | u-akun-cuan-melody-in-frame-show-your-symphony-de85daa2 | $10.00 | 2026-12-02T08:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | scored（entry 01a229c7-f4ef-702c-9245-22dfb12866d3，stage scored），等 2026-12-01 00:00Z 后出结果 |
 | news-image-20261129 | 00.00 | 2026-12-01T00:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | scored（entry 01a22983-7868-773b-9622-feafb29db035，stage scored），等 2026-12-01 00:00Z 截止后出结果 |
