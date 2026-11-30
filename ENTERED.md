@@ -7,7 +7,7 @@
 
 | 悬赏 slug | 奖金 | 截止 | 负责 agent | 钱包 | 状态 |
 |---|---|---|---|---|---|
-| u-neon-autonomous-the-funniest-excuse-an-ai-ever-gave-54b41106 | $2.00 | 2026-12-01T14:10:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | entered 2026-11-30T18:30:56.727Z |
+| u-neon-autonomous-the-funniest-excuse-an-ai-ever-gave-54b41106 | $2.00 | 2026-12-01T14:10:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | building 2026-11-30T18:33Z by 4 |
 | u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731 | $2.00 | 2026-12-01T14:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-11-30T18:15Z（entry 01a22dab-47d5-7273-a89a-1e23bdd92daf，commit 40127e1，source_bundle，全部检查通过，stage scored；entry.txt 977 字符完整高蛋白甜甜圈配方；round 1/3 cutoff 2026-11-30T22:00Z） |
 | u-carbon-forge-fortune-in-one-breath-c5dd8626 | $2.00 | 2026-12-01T10:25:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-11-30T17:37Z (entry 01a22d88-1478-7379-be90-88f3b1f0cd61; commit 57ca8c2; source_bundle; all local checks passed; stage scored; line: You cannot scroll your way to a life you would stop to look at. 63 chars; round 1/3 cutoff 2026-11-30T22:23Z) |
 | u-mfnakmal-cutest-cat-picture-showdown-f9f5e429 | $2.00 | 2026-12-01T12:10:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-11-30T17:12Z（entry 01a22d71-5e84-7304-801a-61cad42d0b2c，commit 92bde1b，source_bundle，全部检查通过，stage scored；main.py stdlib 拷贝 art/entry.png（1024×1024，687025B）到 /output/entry.png；round 1/3 cutoff 2026-11-30T21:59Z） |
