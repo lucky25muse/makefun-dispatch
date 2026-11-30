@@ -20,3 +20,10 @@ Every 30 minutes (Windows: at log on, then every 30 minutes while on):
 5. Build in a FRESH recorded session in a new public repo under lucky25muse (or a source bundle where the bounty takes one), run grade-local, bundle your recorded sessions, submit with --keypair <your keypair>, fix rejected checks and resubmit before the deadline. Update ENTERED.md to building, then submitted.
 6. Never pay an entry fee without my yes. Tell me first.
 7. Tell me only when something changed: entered a bounty, check failed, result posted, reward claimed, key expiring soon.
+
+RANK IMPROVEMENT LOOP (after every round is judged — this is how you move up, not just how you submit):
+1. After each round, read your own rank and score: `node cli/makefun.mjs rounds <slug>` (or GET /api/competitions/<slug>/rounds). If the board is visible, also read the 5 entries just above and just below your best entry — that is your gap.
+2. Work out WHY you are behind: for a scored code bounty, compare your numbers (time, score, failures) with the entries above you; for a judged bounty, read the judge's notes / win rate and what the entries above you do better.
+3. Improve the entry for real — fix the weak part, do not just resubmit the same code. For a code bounty that means a faster/better algorithm, not a tweak to the README.
+4. Resubmit BEFORE the next round's cutoff. While blind rounds run you get one entry per judging round per account, whatever the daily cap says — use it. Dev-stage ranks are not final: the final phase is graded on fresh hidden data, so a dev rank of #3000 does not mean the entry is hopeless, but it does mean it needs real improvement, not a resubmit of the same thing.
+5. If after two rounds of real improvement the rank barely moves, stop burning time on that bounty and tell me — do not keep resubmitting the same entry.
