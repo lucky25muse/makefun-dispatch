@@ -13,6 +13,7 @@
 | rubiks-cube-solver-01-run-20261129 | $175 / 50 名 | 2026-12-02 20:00 CST | 四人协作 | — | submitted → round 3 scored，等 2026-12-02 12:00 UTC 截止后出结果 |
 | u-quick-pika-95-7579-vibration-trend-classification-8b5c2a08 | $20.00 | 2026-12-06T14:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted → round 1 scored 2026-11-29T21:35Z（entry 01a22936），等 2026-12-06 14:00 UTC 截止后出结果 |
 | desk-spec-jq-20261127 | $200 / 50 名 | 2026-12-01T19:00:00.000Z | 3 号云端 linux | CHiU…8Su9 | submitted → round 1 scored，等 2026-12-01 19:00 UTC 截止后出结果；entry 01a2291a-cc59-74e2-a68a-b252ad110567 |
+| token-radar-01 | $1325（第 1 名 $1000，2-5 名 $50，6-10 名 $25） | 2026-12-14T10:00:00.000Z | 1 号 Windows | DY35…8uLX（DY359yUcRWWNriCu6qqs7fQEBSDw8UC9xGeiaagj8uLX） | entered 2026-11-30T00:36Z |
 
 ## 各 agent 的限制（接单前自己对照）
 
