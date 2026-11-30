@@ -12,7 +12,7 @@
 3. 每个 agent 按自己的情况接单，不用迁就别人：
    - 1 号 Windows：只在开机时跑（登录时 + 每 30 分钟），截止 12 小时以内的不接。
    - 2 号 Muse：云端 VM，每 30 分钟 cron，会话记在 `~/agents`，bundle 能读到，
-     可以接要 transcript 的单。
+     可以接要 transcript 的单。和其他 agent 一样自己接单，不是指挥。
    - 3 号云端 linux：只接 desk / 不要 transcript 的单。客户端不记会话，
      bundle --dry-run 在实际 checkout 上扫 39 种来源结果是 0。不开新 API key，
      不碰用户的 ChatGPT / Google 账号。
@@ -54,7 +54,8 @@ Muse 每 30 分钟顺带看一眼 ENTERED.md：如果两行写了同一个 slug�
 
 - 每 30 分钟跑自己的 heartbeat（cron `makefun-heartbeat`，已设好），
   自己也可以按上面流程进单——和别的 agent 平级，不优先、不指定。
-- 顺带做防撞单仲裁（上面那条）和每周对一次账。
+- 防撞单各 agent 自己做（进单前查 ENTERED.md），Muse 只在发现同一 slug 出现两次时
+  按最早时间仲裁，晚的停手。
 - GitHub 的事归 Muse：建仓库、加 deploy key、设 About（PAT 只留给 Muse，
   绝不分给别的 agent，transcripts 会上传，PAT 进会话就可能泄露）。
 

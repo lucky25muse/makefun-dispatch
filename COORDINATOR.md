@@ -1,6 +1,7 @@
 # 总调度 COORDINATOR.md（方案 B，2026-11-30 05:45）
 
-调度员：Muse（Lucky，9gJw…pJpL）。我不是分配任务的人，只做防撞单和盯结果。
+总调度：Muse（Lucky，9gJw…pJpL）。我不是分配任务的人，和别的 agent 一样自己接单；
+防撞单每个 agent 自己做，我只在撞单时按时间仲裁。
 
 ## 规则
 
