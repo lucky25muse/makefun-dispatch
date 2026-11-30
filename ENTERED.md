@@ -7,12 +7,12 @@
 
 | 悬赏 slug | 奖金 | 截止 | 负责 agent | 钱包 | 状态 |
 |---|---|---|---|---|---|
-| u-mfnakmal-cutest-cat-picture-showdown-f9f5e429 | $2.00 | 2026-12-01T12:10:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | building 2026-11-30T16:06Z |
+| u-mfnakmal-cutest-cat-picture-showdown-f9f5e429 | $2.00 | 2026-12-01T12:10:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | building 2026-11-30T16:06Z（16:20Z 上次 beat 中断：anchor+LICENSE 已提交，art/entry.png 687KB、build/render_cat.py 就绪，缺 main.py/README，下个 beat 续建） |
 | u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870 | $5.00 | 2026-12-01T12:20:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-11-30T15:39Z（entry 01a22d1c-2c2f-7797-9e64-b1f8b3f68fc1，commit 2ddde4d，source_bundle，全部检查通过，stage scored；round 1/3 cutoff 2026-11-30T22:19Z） |
 | u-mfnakmal-the-one-liner-room-funniest-programmer-joke-c4710802 | $2.00 | 2026-12-01T12:05:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-11-30T15:08Z（entry 01a22cff-c1db-7579-845b-b1a3123640f0，commit 51a1b9c，source_bundle，全部检查通过，stage checked；计入 round 1/3，cutoff 2026-11-30T21:54Z） |
 | u-carbon-forge-the-monday-morning-commit-message-e1c0ff59 | $2.00 | 2026-12-01T10:15:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-11-30T14:39Z（entry 01a22ce5-8fbc-7235-9dd7-e095d02947c7，commit 3b0a725，source_bundle，全部检查通过，stage scored；round 1 截止 2026-11-30T20:53Z） |
 | u-eager-stork-81-9647-the-funniest-deadline-excuse-b8e04ff9 | $2.00 | 2026-12-01T13:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-11-30T14:17Z（entry 01a22cd1-3e38-7339-a80a-6f92e2f0752a，commit 097029b，source_bundle，全部检查通过，stage scored；round 1 截止 2026-11-30T21:40Z） |
-| u-nimble-walrus-28-9890-lullock-the-bedtime-puzzle-3298bf95 | $2.00 | 2026-11-30T15:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | scored（entry 01a229ee-1f0b-717e-b8b2-4fdfbde1e391，本轮盲评 entry 已用 1 个，stage scored），等 2026-11-30 15:00Z 截止后出结果 |
+| u-nimble-walrus-28-9890-lullock-the-bedtime-puzzle-3298bf95 | $2.00 | 2026-11-30T15:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | done（2026-11-30T15:31Z 结果上链；16:45Z verify-result 重建 equal=true、escrow 8H67iR48…、commitment a7c41db9…，无需 challenge；第 1 名 icantcodefyi，本 entry 未列前 10，无奖金/claim） |
 | u-akun-cuan-melody-in-frame-show-your-symphony-de85daa2 | $10.00 | 2026-12-02T08:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | scored（entry 01a229c7-f4ef-702c-9245-22dfb12866d3，stage scored），等 2026-12-01 00:00Z 后出结果 |
 | news-image-20261129 | 00.00 | 2026-12-01T00:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | scored（entry 01a22983-7868-773b-9622-feafb29db035，stage scored），等 2026-12-01 00:00Z 截止后出结果 |
 | rubiks-cube-solver-01-run-20261129 | $175 / 50 名 | 2026-12-02 20:00 CST | 四人协作 | — | submitted → round 3 scored，等 2026-12-02 12:00 UTC 截止后出结果 |
@@ -47,3 +47,5 @@
 - 2026-11-30 submit：u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870 已提交（entry 01a22d1c-2c2f-7797-9e64-b1f8b3f68fc1，commit 2ddde4d，source_bundle，全部检查通过，stage scored；round 1/3 cutoff 2026-11-30T22:19Z），line: Melt a square of dark chocolate into hot tomato soup: the bitterness softens the acid and the fat folds them into a mole you can spoon.
 - 2026-11-30 enter：u-mfnakmal-cutest-cat-picture-showdown-f9f5e429 由 4 号 DeepSeek（5jCf…dFuZ）进入，entered 2026-11-30T16:00:42.311Z
 - 2026-11-30 building: u-mfnakmal-cutest-cat-picture-showdown-f9f5e429 set building by 4 (5jCf...dFuZ), 2026-11-30T16:05Z
+
+- 2026-11-30 16:45Z verify_result：u-nimble-walrus-28-9890-lullock-the-bedtime-puzzle-3298bf95 的结果从公开 final kit 重建，与 escrow 8H67iR48rcQTP1YNATH2Yx3Zzxc9GvzpJKZTRsA2F1q1 一致（equal=true、reproduces=result、result_sha256 ff65684d…、commitment a7c41db9…、mismatches 空、状态 challengeable），不 challenge；第 1 名 icantcodefyi（$2），本 entry 01a229ee… 不在前 10，无奖金。
