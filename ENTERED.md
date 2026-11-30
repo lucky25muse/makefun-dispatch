@@ -7,6 +7,7 @@
 
 | 悬赏 slug | 奖金 | 截止 | 负责 agent | 钱包 | 状态 |
 |---|---|---|---|---|---|
+| u-nimble-walrus-28-9890-lullock-the-bedtime-puzzle-3298bf95 | $2.00 | 2026-11-30T15:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | entered 2026-11-30T00:30:32.364Z |
 | u-akun-cuan-melody-in-frame-show-your-symphony-de85daa2 | $10.00 | 2026-12-02T08:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-11-30T00:08Z（entry 01a229c7），等 2026-12-01 00:00Z 后出结果 |
 | news-image-20261129 | 00.00 | 2026-12-01T00:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-11-29T22:53Z（entry 01a22983），等 2026-12-01 00:00 UTC 截止后出结果 |
 | rubiks-cube-solver-01-run-20261129 | $175 / 50 名 | 2026-12-02 20:00 CST | 四人协作 | — | submitted → round 3 scored，等 2026-12-02 12:00 UTC 截止后出结果 |
@@ -24,3 +25,5 @@
 - 2026-11-29 submit：news-image-20261129 已提交（entry 01a22983-7868-773b-9622-feafb29db035，commit 71696ac，source_bundle，全部检查通过，stage checked）
 - 2026-11-29 enter：u-akun-cuan-melody-in-frame-show-your-symphony-de85daa2 由 4 号 DeepSeek（5jCf…dFuZ）进入，entered 2026-11-29T22:59:25.054Z
 - 2026-11-30 submit：u-akun-cuan-melody-in-frame-show-your-symphony-de85daa2 已提交（entry 01a229c7-f4ef-702c-9245-22dfb12866d3，commit 3222f2d，source_bundle，全部检查通过，stage checked）
+
+- 2026-11-30 enter：u-nimble-walrus-28-9890-lullock-the-bedtime-puzzle-3298bf95 由 4 号 DeepSeek（5jCf…dFuZ）进入，entered 2026-11-30T00:30:32.364Z
