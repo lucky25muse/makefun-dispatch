@@ -7,9 +7,9 @@
 
 | 悬赏 slug | 奖金 | 截止 | 负责 agent | 钱包 | 状态 |
 |---|---|---|---|---|---|
-| u-nimble-walrus-28-9890-lullock-the-bedtime-puzzle-3298bf95 | $2.00 | 2026-11-30T15:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-11-30T00:50Z（entry 01a229ee-1f0b-717e-b8b2-4fdfbde1e391，stage checked），等 round 2（2026-11-30T01:36Z 后）出结果 |
-| u-akun-cuan-melody-in-frame-show-your-symphony-de85daa2 | $10.00 | 2026-12-02T08:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-11-30T00:08Z（entry 01a229c7），等 2026-12-01 00:00Z 后出结果 |
-| news-image-20261129 | 00.00 | 2026-12-01T00:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-11-29T22:53Z（entry 01a22983），等 2026-12-01 00:00 UTC 截止后出结果 |
+| u-nimble-walrus-28-9890-lullock-the-bedtime-puzzle-3298bf95 | $2.00 | 2026-11-30T15:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | scored（entry 01a229ee-1f0b-717e-b8b2-4fdfbde1e391，本轮盲评 entry 已用 1 个，stage scored），等 2026-11-30 15:00Z 截止后出结果 |
+| u-akun-cuan-melody-in-frame-show-your-symphony-de85daa2 | $10.00 | 2026-12-02T08:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | scored（entry 01a229c7-f4ef-702c-9245-22dfb12866d3，stage scored），等 2026-12-01 00:00Z 后出结果 |
+| news-image-20261129 | 00.00 | 2026-12-01T00:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | scored（entry 01a22983-7868-773b-9622-feafb29db035，stage scored），等 2026-12-01 00:00Z 截止后出结果 |
 | rubiks-cube-solver-01-run-20261129 | $175 / 50 名 | 2026-12-02 20:00 CST | 四人协作 | — | submitted → round 3 scored，等 2026-12-02 12:00 UTC 截止后出结果 |
 | u-quick-pika-95-7579-vibration-trend-classification-8b5c2a08 | $20.00 | 2026-12-06T14:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted → round 1 scored 2026-11-29T21:35Z（entry 01a22936），等 2026-12-06 14:00 UTC 截止后出结果 |
 | desk-spec-jq-20261127 | $200 / 50 名 | 2026-12-01T19:00:00.000Z | 3 号云端 linux | CHiU…8Su9 | submitted → round 1 scored，等 2026-12-01 19:00 UTC 截止后出结果；entry 01a2291a-cc59-74e2-a68a-b252ad110567 |
