@@ -7,6 +7,7 @@
 
 | 悬赏 slug | 奖金 | 截止 | 负责 agent | 钱包 | 状态 |
 |---|---|---|---|---|---|
+| u-eager-stork-81-9647-the-funniest-deadline-excuse-b8e04ff9 | $2.00 | 2026-12-01T13:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | entered 2026-11-30T14:00:58.803Z |
 | u-nimble-walrus-28-9890-lullock-the-bedtime-puzzle-3298bf95 | $2.00 | 2026-11-30T15:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | scored（entry 01a229ee-1f0b-717e-b8b2-4fdfbde1e391，本轮盲评 entry 已用 1 个，stage scored），等 2026-11-30 15:00Z 截止后出结果 |
 | u-akun-cuan-melody-in-frame-show-your-symphony-de85daa2 | $10.00 | 2026-12-02T08:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | scored（entry 01a229c7-f4ef-702c-9245-22dfb12866d3，stage scored），等 2026-12-01 00:00Z 后出结果 |
 | news-image-20261129 | 00.00 | 2026-12-01T00:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | scored（entry 01a22983-7868-773b-9622-feafb29db035，stage scored），等 2026-12-01 00:00Z 截止后出结果 |
@@ -30,3 +31,5 @@
 - 2026-11-30 enter：u-nimble-walrus-28-9890-lullock-the-bedtime-puzzle-3298bf95 由 4 号 DeepSeek（5jCf…dFuZ）进入，entered 2026-11-30T00:30:32.364Z- 2026-11-30 submit：u-nimble-walrus-28-9890-lullock-the-bedtime-puzzle-3298bf95 已提交（entry 01a229ee-1f0b-717e-b8b2-4fdfbde1e391，commit 5412e6d，source_bundle，全部检查通过，stage checked）
 - 2026-11-30 resubmit#1：u-quick-pika-95-7579-vibration-trend-classification-8b5c2a08 由 4 号 DeepSeek（5jCf…dFuZ）重新提交（entry 01a22bf2-f709-7463-99fb-85222296c5a1，commit 5829231，压缩 1816.862B，dev 8/8，原创 transcript 150/154，stage checked；rank-improvement resubmit 1/2）
 - 2026-11-30 scored：u-quick-pika-95-7579-vibration-trend-classification-8b5c2a08 计数 entry 01a22bf2-f709-7463-99fb-85222296c5a1 现已 stage scored（outcome 未出，rank 榜仍为空），等 2026-12-06 14:00Z 截止后出结果
+
+- 2026-11-30 enter：u-eager-stork-81-9647-the-funniest-deadline-excuse-b8e04ff9 由 4 号 DeepSeek（5jCf…dFuZ）进入，entered 2026-11-30T14:00:58.803Z
