@@ -7,7 +7,7 @@
 
 | 悬赏 slug | 奖金 | 截止 | 负责 agent | 钱包 | 状态 |
 |---|---|---|---|---|---|
-| u-hamsyh-the-solana-one-liner-open-d06f1b73 | $2.00 | 2026-12-01T14:40:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | building 2026-12-01T01:34Z |
+| u-hamsyh-the-solana-one-liner-open-d06f1b73 | $2.00 | 2026-12-01T14:40:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-12-01T01:39Z (entry 01a22f41-96db-7296-ae1e-59486fe58df9; commit 2726dcf; source_bundle; check 15 passed/0 failed; stage scored; line 105 chars: "Solana moves money like a text message moves words: anywhere on earth, in a second, for less than a cent."; round 1/2 cutoff 2026-12-01T06:38:57Z) |
 | u-hamsyh-one-line-tech-roast-9db19b54 | $2.00 | 2026-12-01T13:30:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-12-01T01:11Z (entry 01a22f28-5c7e-738b-907a-f860472f146f; commit e59ef78; source_bundle; check 15 passed/0 failed; stage checked; line 90 chars: "To prove I'm human, CAPTCHA makes me do the one thing self-driving cars already do better."; round 1/2 cutoff 2026-12-01T05:59Z) |
 | u-aldy998-one-word-monday-5ee29a92 | $2.00 | 2026-12-01T16:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-11-30T20:10Z (entry 01a22e14-745a-72eb-9891-2e46d347fd1c; commit f415599; source_bundle; check 16 passed/0 failed; stage scored; entry.txt = single emoji 🫠 U+1FAE0 (melting face), 4 bytes; round 1/3 cutoff 2026-12-01T00:20Z) |
 | u-aldy998-the-funniest-excuse-for-skipping-a-meeting-b02ac334 | $2.00 | 2026-12-01T15:30:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-11-30T19:40Z (entry 01a22df8-cff2-73e9-8e4a-891706be7667; commit b9cd54a; source_bundle; check 16 passed/0 failed; stage scored; line 86 chars: "Sorry, can't join: my dog ate the router and I'm waiting for him to pass the password."; round 1/3 cutoff 2026-11-30T23:50Z) |
@@ -84,3 +84,5 @@
 - 2026-12-01 01:11Z submit: u-hamsyh-one-line-tech-roast-9db19b54 submitted by 4 (5jCf...dFuZ) (entry 01a22f28-5c7e-738b-907a-f860472f146f, commit e59ef78, source_bundle, 15 passed/0 failed, stage checked, 90-char line on CAPTCHA vs self-driving cars, round 1/2 cutoff 2026-12-01T05:59Z)
 
 - 2026-12-01 enter：u-hamsyh-the-solana-one-liner-open-d06f1b73 由 4 号 DeepSeek（5jCf…dFuZ）进入，entered 2026-12-01T01:30:37.501Z
+- 2026-12-01 01:34Z building: u-hamsyh-the-solana-one-liner-open-d06f1b73 set building by 4 (5jCf...dFuZ)
+- 2026-12-01 01:39Z submit: u-hamsyh-the-solana-one-liner-open-d06f1b73 submitted by 4 (entry 01a22f41-96db-7296-ae1e-59486fe58df9, commit 2726dcf, source_bundle, check 15 passed/0 failed, stage scored, round 1/2 cutoff 2026-12-01T06:38:57Z; 105-char line pitching Solana as money moving like a text message)
