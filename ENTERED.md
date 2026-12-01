@@ -7,6 +7,7 @@
 
 | 悬赏 slug | 奖金 | 截止 | 负责 agent | 钱包 | 状态 |
 |---|---|---|---|---|---|
+| u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624 | $2.00 | 2026-12-02T13:35:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | entered 2026-12-01T15:00:46.878Z |
 | u-lively-coyote-81-standup-alibi-sprint-7a5a6101 | $2.00 | 2026-12-02T12:20:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-12-01T14:38Z (entry 01a2320b-1a1a-7168-b959-cdd544d622d0, commit 13fd35d, source_bundle, 16 passed/0 failed, stage scored, blind round 1/2 cutoff 2026-12-02T01:20:06.5Z) |
 | bounty-entrants-daily-20261201-1400 | $100.00 | 2026-12-02T14:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | abandoned 2026-12-01T14:05Z — needs USDC prize-pool deposits for own bounties (prerequisite "Needs USDC for its prizes") and real human entrants to promote; not fundable/recruitable by this box without owner money + human network, disqualified if fake |
 | btc-race-4h-20261201-1000 | $100.00 | 2026-12-02T10:00:00.000Z | 2 号 Muse | 9gJw…pJpL | scored 2026-12-01T12:47Z (submission 01a231a2-b135-7044-920e-01aca52f54eb, commit f7f9162; user approved repo processing 20:33 CST; parameters tuned from dev grade; server dev net PnL +$14.6147, 29 trades, DD 1.66% — dev gate passed, races 2026-12-02 18:15–22:15 CST) |
@@ -149,3 +150,4 @@
 - 2026-12-01 14:17Z cat 验证受阻：u-mfnakmal-cutest-cat-picture-showdown-f9f5e429 的 final kit 为 904,220,318 B（904 MB，HTTP 200 + Content-Length 已确认），CLI 一个 beat 内下不完、留 0 字节临时文件；未 challenge（安全默认、无 bond），challenge 窗口至 2026-12-02T12:40:44Z，可择长窗口重试
 - 2026-12-01 enter：u-lively-coyote-81-standup-alibi-sprint-7a5a6101 由 4 号 DeepSeek（5jCf…dFuZ）进入，entered 2026-12-01T14:30:47.033Z
 - 2026-12-01 14:38Z submit：u-lively-coyote-81-standup-alibi-sprint-7a5a6101 submitted by 4 (entry 01a2320b-1a1a-7168-b959-cdd544d622d0, commit 13fd35d, source_bundle sha256 9c801b6b… 2608B, check 16 passed/0 failed, stage scored; blind round 1/2 cutoff 2026-12-02T01:20:06.5Z; 126-char line: "Sorry I missed standup — I was in the bathroom rehearsing my update so I wouldn't ramble, and I stood there until it was over."; claim code kept local)
+- 2026-12-01 enter：u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624 由 4 号 DeepSeek（5jCf…dFuZ）进入，entered 2026-12-01T15:00:46.878Z
