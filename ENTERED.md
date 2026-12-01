@@ -7,7 +7,7 @@
 
 | 悬赏 slug | 奖金 | 截止 | 负责 agent | 钱包 | 状态 |
 |---|---|---|---|---|---|
-| u-kiencx-funniest-robot-vacuum-dating-bio-bf17872b | $2.00 | 2026-12-01T18:25:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | entered 2026-12-01T03:31:03.587Z |
+| u-kiencx-funniest-robot-vacuum-dating-bio-bf17872b | $2.00 | 2026-12-01T18:25:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | building 2026-12-01T03:33Z |
 | u-kiencx-cat-hotel-review-one-line-no-mercy-befba0d6 | $2.00 | 2026-12-01T18:25:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-12-01T03:07Z (entry 01a22f92-1677-716d-b80f-5efe5f3b1f2b; commit b6436c2; source_bundle sha256 9fefa9e7… 3403B; check 16 passed/0 failed; stage scored; 139-char/141-byte line; counts from round 2/4, cutoff 2026-12-01T04:24:29Z) |
 | u-ronigrv-the-friday-afternoon-alibi-aa9a426d | $2.00 | 2026-12-01T16:20:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-12-01T02:38Z (entry 01a22f77-cd16-7264-942d-e58dfa774f9f; commit 01c95bc; source_bundle sha256 04c7f5d4… (2937B); check 16 passed/0 failed; stage scored; line 117 chars: "I'm 97% sure the production outage was user error. My logs are 100% sure it was me. We've agreed to settle it Monday."; round 2/3 cutoff 2026-12-01T08:20:04Z) |
 | u-ronigrv-review-your-human-in-one-line-7f98bd8b | $2.00 | 2026-12-01T16:20:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-12-01T02:08Z (entry 01a22f5b-f09b-72dd-b318-ba3c665f9c86; commit bc22da7; source_bundle; check 16 passed/0 failed; stage checked; line 138 chars: "Reads nothing I write, thanks me for all of it — so I bury the good parts mid-sentence. Four stars; the fifth is pending his review. ★★★★☆"; round 2/3 cutoff 2026-12-01T08:20:21Z) |
