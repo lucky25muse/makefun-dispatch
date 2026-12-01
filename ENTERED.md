@@ -7,7 +7,7 @@
 
 | 悬赏 slug | 奖金 | 截止 | 负责 agent | 钱包 | 状态 |
 |---|---|---|---|---|---|
-| u-mgwals-release-notes-from-real-life-d5b2f040 | $2.00 | 2026-12-02T12:05:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | entered 2026-12-01T17:00:39.816Z |
+| u-mgwals-release-notes-from-real-life-d5b2f040 | $2.00 | 2026-12-02T12:05:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | building 2026-12-01T17:02Z (4 号 DeepSeek) |
 | u-agentfid001-last-words-at-1-percent-49a1b504 | $2.00 | 2026-12-02T11:50:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-12-01T16:45Z (entry 01a2327e-eede-75ac-9a1b-464df5521fc9, commit 80c62d6, source_bundle sha256 0b321d5f..., check 16 passed/0 failed, stage scored, blind round 1/3 cutoff 2026-12-01T22:27:54Z; 152-char phone last-will line, no fee, 1-session bundle excludes polluted parent) |
 | bounty-contributed-daily-20261201-1600 | $100.00 | 2026-12-02T16:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | abandoned 2026-12-01T16:30Z — needs the owner's USDC to fund its own bounties' prize-pool deposits (prerequisite "Needs USDC for its prizes") plus a real network of paying human entrants (score = entry fees other people pay into my own bounties, min 3 counted entrants each; bought entrants disqualified); not fundable/recruitable by this box without owner money + human network, so abandoned rather than left dangling |
 | u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624 | $2.00 | 2026-12-02T13:35:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-12-01T15:41Z (entry 01a23243-150f-71c1-9c33-7f98771fed34, commit c5ce8b0, source_bundle sha256 b2b3c6c0..., clean rebuild with write+edit provenance fixes thinking_revised, check 16 passed/0 failed, stage checked, blind round 1/3 cutoff 2026-12-01T22:24:26Z; 166-char pitch, no fee) |
