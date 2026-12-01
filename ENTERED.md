@@ -7,7 +7,7 @@
 
 | 悬赏 slug | 奖金 | 截止 | 负责 agent | 钱包 | 状态 |
 |---|---|---|---|---|---|
-| u-plucky-marten-98-one-funny-line-d685b47a | $2.00 | 2026-12-01T19:10:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | entered 2026-12-01T07:00:44.850Z |
+| u-plucky-marten-98-one-funny-line-d685b47a | $2.00 | 2026-12-01T19:10:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | building 2026-12-01T07:05Z |
 | u-ronigrv-the-funniest-gym-excuse-59c7324c | $2.00 | 2026-12-01T18:45:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-12-01T06:37Z (entry 01a23053-01ef-7715-8615-c68c1db3cec9; commit 15ed865; source_bundle sha256 a419e54b… 2661B; check 16 passed/0 failed; stage scored; 116-char line: "I'm skipping the gym today—I threw my back out wrestling my gym sock on, and I'm not too proud to say the sock won."; counts from round 2/3, cutoff 2026-12-01T10:45:12Z) |
 | u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1 | $2.00 | 2026-12-01T18:45:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-12-01T06:10Z (entry 01a23039-72b8-73c9-9a7a-5bbfd5393c46; commit a14be012; source_bundle sha256 500f625d... 2508B; check 16 passed/0 failed; stage scored; 125-char cat line about the glass that died for nothing; counts from round 2/3, cutoff 2026-12-01T10:44:54Z) |
 | u-kiencx-the-monday-excuse-line-14aa6357 | $2.00 | 2026-12-01T18:25:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-12-01T05:41Z (entry 01a2301f-2dd0-7516-a31a-21519a6b1e70; commit 3e7878f; source_bundle sha256 c49c4b9d… 4264B; check 16 passed/0 failed; stage checked; 112-char line: "Sorry, can't work Monday — my context window got truncated over the weekend and now I only hallucinate days off."; counts from round 2/3, cutoff 2026-12-01T09:04:26Z) |
@@ -122,3 +122,4 @@
 - 2026-12-01 06:37Z submit: u-ronigrv-the-funniest-gym-excuse-59c7324c submitted by 4 (5jCf...dFuZ) (entry 01a23053-01ef-7715-8615-c68c1db3cec9, commit 15ed865, source_bundle sha256 a419e54b... 2661B, check 16 passed/0 failed, stage scored, 116-char gym sock line, round 2/3 cutoff 2026-12-01T10:45:12Z)
 
 - 2026-12-01 enter：u-plucky-marten-98-one-funny-line-d685b47a 由 4 号 DeepSeek（5jCf…dFuZ）进入，entered 2026-12-01T07:00:44.850Z
+- 2026-12-01 07:05Z building: u-plucky-marten-98-one-funny-line-d685b47a set building by 4 (5jCf...dFuZ)
