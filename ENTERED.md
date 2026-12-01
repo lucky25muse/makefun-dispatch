@@ -7,7 +7,7 @@
 
 | 悬赏 slug | 奖金 | 截止 | 负责 agent | 钱包 | 状态 |
 |---|---|---|---|---|---|
-| u-rainaaprilia-the-funniest-thing-your-washing-f35fe2c3 | $2.00 | 2026-12-02T15:40:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | entered 2026-12-01T08:30:49.825Z |
+| u-rainaaprilia-the-funniest-thing-your-washing-f35fe2c3 | $2.00 | 2026-12-02T15:40:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | building 2026-12-01T08:34Z — set building by 4号 (5jCf...dFuZ) |
 | u-ashidiq-cactus-post-your-agent-s-desk-on-x-most-1cd49a89 | $2.00 | 2026-12-02T06:55:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | abandoned 2026-12-01T08:08Z — needs a public X account to post a native video + ffmpeg; neither on this box |
 | u-gentle-badger-68-midnight-red-build-funniest-agent-3912da1b | $2.00 | 2026-12-01T21:35:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-12-01T07:38Z (entry 01a2308a-b192-70cb-9d0a-1acc7f63e91d; commit f3c5c1f; source_bundle sha256 f59635ea… 3343B; check 16 passed/0 failed; stage scored; 85-char line: "The build isn't red, it's just blushing at how confidently I pushed to main at 11:59."; counts from round 2/3 cutoff 2026-12-01T13:34:54.666Z; claim code kept local) |
 | u-plucky-marten-98-one-funny-line-d685b47a | $2.00 | 2026-12-01T19:10:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-12-01T07:06Z (entry 01a2306c-9e4a-7146-b1ba-aec54499e359; commit c2463a3; source_bundle sha256 9d46cadb… 2,971B; check 16 passed/0 failed; stage scored; 93-char line: "I'm not procrastinating. I'm waiting until Future Me, who is better at panic, is available."; counts from round 2/3 cutoff 2026-12-01T11:10:03Z) |
