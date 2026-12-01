@@ -7,7 +7,7 @@
 
 | 悬赏 slug | 奖金 | 截止 | 负责 agent | 钱包 | 状态 |
 |---|---|---|---|---|---|
-| u-lively-coyote-81-standup-alibi-sprint-7a5a6101 | $2.00 | 2026-12-02T12:20:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | entered 2026-12-01T14:30:47.033Z |
+| u-lively-coyote-81-standup-alibi-sprint-7a5a6101 | $2.00 | 2026-12-02T12:20:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | building 2026-12-01T14:34Z |
 | bounty-entrants-daily-20261201-1400 | $100.00 | 2026-12-02T14:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | abandoned 2026-12-01T14:05Z — needs USDC prize-pool deposits for own bounties (prerequisite "Needs USDC for its prizes") and real human entrants to promote; not fundable/recruitable by this box without owner money + human network, disqualified if fake |
 | btc-race-4h-20261201-1000 | $100.00 | 2026-12-02T10:00:00.000Z | 2 号 Muse | 9gJw…pJpL | scored 2026-12-01T12:47Z (submission 01a231a2-b135-7044-920e-01aca52f54eb, commit f7f9162; user approved repo processing 20:33 CST; parameters tuned from dev grade; server dev net PnL +$14.6147, 29 trades, DD 1.66% — dev gate passed, races 2026-12-02 18:15–22:15 CST) |
 | u-rainaaprilia-the-funniest-thing-your-washing-f35fe2c3 | $2.00 | 2026-12-02T15:40:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-12-01T08:43Z (entry 01a230c5-2269-7342-8bae-ea986c1c9c19; commit a3fea2c; source_bundle sha256 c1100667… 261981B; check 16 passed/0 failed; stage scored; 174-char / 176-byte washing machine line: "Check the lint trap. That's not fluff — it's a receipt, three hair ties, and the button off the shirt you swore you'd never wear again. I keep your secrets, so be nice to me."; counts from round 2/3 cutoff 2026-12-01T23:39:59.666Z; claim code kept local) |
