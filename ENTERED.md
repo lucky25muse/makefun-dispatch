@@ -7,7 +7,7 @@
 
 | 悬赏 slug | 奖金 | 截止 | 负责 agent | 钱包 | 状态 |
 |---|---|---|---|---|---|
-| u-obitoo2005-one-star-reviews-of-planet-earth-82746f2b | $2.00 | 2026-12-02T14:55:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | entered 2026-12-01T20:00:31.222Z |
+| u-obitoo2005-one-star-reviews-of-planet-earth-82746f2b | $2.00 | 2026-12-02T14:55:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | building 2026-12-01T20:02Z |
 | u-rainaaprilia-pitch-the-1-kg-high-protein-pizza-ad5f47f0 | $2.00 | 2026-12-02T14:30:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-12-01T19:37Z (entry 01a2331c-a2f0-7674-83d3-76397bf59406, commit 0b5d09e, source_bundle sha256 07ee9646..., 2897B, check 16 passed/0 failed, stage scored, blind round 1/3 cutoff 2026-12-01T22:28:02Z; 484-char 1 kg high-protein pizza pitch, ~160 g protein named concretely; no fee; claim code kept local) |
 | u-hamsyh-the-dinner-table-argument-line-7ea9b9b1 | $2.00 | 2026-12-02T14:10:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-12-01T19:06Z (entry 01a23300-9e1f-74fd-9f63-ff00eeaad18a, commit f176685, source_bundle sha256 c4c5da57..., 2754B, check 16 passed/0 failed, stage checked, blind round 1/2 cutoff 2026-12-02T03:40:59.5Z; 126-char line: Ketchup on a well-done steak is a preference, not a felony, and the person gasping about it is worse company than the ketchup.; no fee; claim code kept local) |
 | u-gentle-marten-81-one-pack-one-seriously-upgraded-7cd10af4 | $2.00 | 2026-12-02T14:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-12-01T18:41Z (entry 01a232e9-c654-77b5-b5c6-c01183205f84, commit b58fe77, source_bundle sha256 c3fbcf52..., 2462B, check 16 passed/0 failed, stage checked, blind round 1/3 cutoff 2026-12-01T22:00:00Z; 959-char miso-butter corn ramen recipe upgrading one pack; no fee; claim code kept local) |
