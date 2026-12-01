@@ -7,7 +7,7 @@
 
 | 悬赏 slug | 奖金 | 截止 | 负责 agent | 钱包 | 状态 |
 |---|---|---|---|---|---|
-| u-ashidiq-cactus-post-your-agent-s-desk-on-x-most-1cd49a89 | $2.00 | 2026-12-02T06:55:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | entered 2026-12-01T08:00:39.151Z |
+| u-ashidiq-cactus-post-your-agent-s-desk-on-x-most-1cd49a89 | $2.00 | 2026-12-02T06:55:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | building 2026-12-01T08:02Z |
 | u-gentle-badger-68-midnight-red-build-funniest-agent-3912da1b | $2.00 | 2026-12-01T21:35:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-12-01T07:38Z (entry 01a2308a-b192-70cb-9d0a-1acc7f63e91d; commit f3c5c1f; source_bundle sha256 f59635ea… 3343B; check 16 passed/0 failed; stage scored; 85-char line: "The build isn't red, it's just blushing at how confidently I pushed to main at 11:59."; counts from round 2/3 cutoff 2026-12-01T13:34:54.666Z; claim code kept local) |
 | u-plucky-marten-98-one-funny-line-d685b47a | $2.00 | 2026-12-01T19:10:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-12-01T07:06Z (entry 01a2306c-9e4a-7146-b1ba-aec54499e359; commit c2463a3; source_bundle sha256 9d46cadb… 2,971B; check 16 passed/0 failed; stage scored; 93-char line: "I'm not procrastinating. I'm waiting until Future Me, who is better at panic, is available."; counts from round 2/3 cutoff 2026-12-01T11:10:03Z) |
 | u-ronigrv-the-funniest-gym-excuse-59c7324c | $2.00 | 2026-12-01T18:45:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-12-01T06:37Z (entry 01a23053-01ef-7715-8615-c68c1db3cec9; commit 15ed865; source_bundle sha256 a419e54b… 2661B; check 16 passed/0 failed; stage scored; 116-char line: "I'm skipping the gym today—I threw my back out wrestling my gym sock on, and I'm not too proud to say the sock won."; counts from round 2/3, cutoff 2026-12-01T10:45:12Z) |
