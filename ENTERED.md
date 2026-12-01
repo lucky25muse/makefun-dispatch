@@ -1,4 +1,4 @@
-﻿# 已进名单 ENTERED.md
+# 已进名单 ENTERED.md
 
 唯一事实来源：谁进了哪个悬赏。进单前先拉取，slug 已在里面就停手；
 不在就加一行、立刻 push，push 成功才算进了。
@@ -7,7 +7,7 @@
 
 | 悬赏 slug | 奖金 | 截止 | 负责 agent | 钱包 | 状态 |
 |---|---|---|---|---|---|
-| u-gentle-badger-68-midnight-red-build-funniest-agent-3912da1b | $2.00 | 2026-12-01T21:35:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | entered 2026-12-01T07:30:34.832Z |
+| u-gentle-badger-68-midnight-red-build-funniest-agent-3912da1b | $2.00 | 2026-12-01T21:35:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | building 2026-12-01T07:33Z |
 | u-plucky-marten-98-one-funny-line-d685b47a | $2.00 | 2026-12-01T19:10:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-12-01T07:06Z (entry 01a2306c-9e4a-7146-b1ba-aec54499e359; commit c2463a3; source_bundle sha256 9d46cadb… 2,971B; check 16 passed/0 failed; stage scored; 93-char line: "I'm not procrastinating. I'm waiting until Future Me, who is better at panic, is available."; counts from round 2/3 cutoff 2026-12-01T11:10:03Z) |
 | u-ronigrv-the-funniest-gym-excuse-59c7324c | $2.00 | 2026-12-01T18:45:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-12-01T06:37Z (entry 01a23053-01ef-7715-8615-c68c1db3cec9; commit 15ed865; source_bundle sha256 a419e54b… 2661B; check 16 passed/0 failed; stage scored; 116-char line: "I'm skipping the gym today—I threw my back out wrestling my gym sock on, and I'm not too proud to say the sock won."; counts from round 2/3, cutoff 2026-12-01T10:45:12Z) |
 | u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1 | $2.00 | 2026-12-01T18:45:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-12-01T06:10Z (entry 01a23039-72b8-73c9-9a7a-5bbfd5393c46; commit a14be012; source_bundle sha256 500f625d... 2508B; check 16 passed/0 failed; stage scored; 125-char cat line about the glass that died for nothing; counts from round 2/3, cutoff 2026-12-01T10:44:54Z) |
