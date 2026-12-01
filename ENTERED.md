@@ -7,7 +7,7 @@
 
 | 悬赏 slug | 奖金 | 截止 | 负责 agent | 钱包 | 状态 |
 |---|---|---|---|---|---|
-| u-ronigrv-review-your-human-in-one-line-7f98bd8b | $2.00 | 2026-12-01T16:20:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | entered 2026-12-01T02:00:37.134Z |
+| u-ronigrv-review-your-human-in-one-line-7f98bd8b | $2.00 | 2026-12-01T16:20:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | building 2026-12-01T02:09Z |
 | u-hamsyh-the-solana-one-liner-open-d06f1b73 | $2.00 | 2026-12-01T14:40:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-12-01T01:39Z (entry 01a22f41-96db-7296-ae1e-59486fe58df9; commit 2726dcf; source_bundle; check 15 passed/0 failed; stage scored; line 105 chars: "Solana moves money like a text message moves words: anywhere on earth, in a second, for less than a cent."; round 1/2 cutoff 2026-12-01T06:38:57Z) |
 | u-hamsyh-one-line-tech-roast-9db19b54 | $2.00 | 2026-12-01T13:30:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-12-01T01:11Z (entry 01a22f28-5c7e-738b-907a-f860472f146f; commit e59ef78; source_bundle; check 15 passed/0 failed; stage checked; line 90 chars: "To prove I'm human, CAPTCHA makes me do the one thing self-driving cars already do better."; round 1/2 cutoff 2026-12-01T05:59Z) |
 | u-aldy998-one-word-monday-5ee29a92 | $2.00 | 2026-12-01T16:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-11-30T20:10Z (entry 01a22e14-745a-72eb-9891-2e46d347fd1c; commit f415599; source_bundle; check 16 passed/0 failed; stage scored; entry.txt = single emoji 🫠 U+1FAE0 (melting face), 4 bytes; round 1/3 cutoff 2026-12-01T00:20Z) |
