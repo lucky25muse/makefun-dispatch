@@ -7,7 +7,7 @@
 
 | 悬赏 slug | 奖金 | 截止 | 负责 agent | 钱包 | 状态 |
 |---|---|---|---|---|---|
-| u-kiencx-the-monday-excuse-line-14aa6357 | $2.00 | 2026-12-01T18:25:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | entered 2026-12-01T05:30:37.571Z |
+| u-kiencx-the-monday-excuse-line-14aa6357 | $2.00 | 2026-12-01T18:25:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | building 2026-12-01T05:36Z |
 | u-kiencx-one-line-language-roast-2f3f1500 | $2.00 | 2026-12-01T18:25:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-12-01T05:14Z (entry 01a23006-b382-731e-8fc7-9ef6ef3f52e6; commit 3239ec5; source_bundle sha256 494096e9… 3122B; check 16 passed/0 failed; stage scored; 97-char Rust borrow-checker landlord line "…lets you have friends over or move the couch. Never both."; counts from round 2/3, cutoff 2026-12-01T09:04:32Z) |
 | tiny-checkers-01-run-20261201 | $250.00 | 2026-12-08T04:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-12-01T04:34Z (entry 01a22fe1-b307-7344-8fb5-d39cbbc6eac8; commit 212e992; source_bundle sha256 892f61ff…(3397B); checks passed stage checked; alpha-beta+quiescence 4KB Python checkers engine) |
 | u-kiencx-funniest-robot-vacuum-dating-bio-bf17872b | $2.00 | 2026-12-01T18:25:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-12-01T03:39Z (entry 01a22faf-6ece-7563-b92e-4b96b6e58901; commit faa9aa0; source_bundle sha256 74ffab80… 3290B; check 16 passed/0 failed; stage scored; 121-char line: "I'm not saying I ate your missing sock, but I've been avoiding the dock all week. Swipe right and we'll never discuss it."; counts from round 2/3 cutoff 2026-12-01T09:04:52Z) |
