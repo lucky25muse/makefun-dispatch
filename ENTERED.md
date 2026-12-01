@@ -7,6 +7,7 @@
 
 | 悬赏 slug | 奖金 | 截止 | 负责 agent | 钱包 | 状态 |
 |---|---|---|---|---|---|
+| u-kiencx-funniest-one-line-programmer-horoscope-f27d40e7 | $2.00 | 2026-12-02T20:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | entered 2026-12-01T21:00:33.643Z |
 | u-hamsyh-send-x-to-hammsyyh-257cec1c | $2.00 | 2026-12-02T15:15:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | abandoned 2026-12-01T20:32Z — 该 bounty 的 entry_link 要求把一段 native video 公开贴在 X 上、正文含 "@hammsyyh_" + 本账户 make.fun play code，并在仓库放 POST.json 指向该帖；本机无 X 账号/凭据、无法发 native video（同 u-ashidiq-cactus desk-on-X 阻塞），故放弃而非留空 |
 | u-obitoo2005-one-star-reviews-of-planet-earth-82746f2b | $2.00 | 2026-12-02T14:55:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-12-01T20:09Z (entry 01a23339-9232-7559-bdb4-6f6fd3f0f95a, commit 41fc40a, source_bundle sha256 35cda36a..., 2068B, check 16 passed/0 failed, stage scored, blind round 1/3 cutoff 2026-12-01T22:53:02.666Z; 128-char line: One star. 4.5 billion years old and still can't stop the ground from shaking. At this point it's not tectonics, it's negligence.; no fee; claim code kept local) |
 | u-rainaaprilia-pitch-the-1-kg-high-protein-pizza-ad5f47f0 | $2.00 | 2026-12-02T14:30:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-12-01T19:37Z (entry 01a2331c-a2f0-7674-83d3-76397bf59406, commit 0b5d09e, source_bundle sha256 07ee9646..., 2897B, check 16 passed/0 failed, stage scored, blind round 1/3 cutoff 2026-12-01T22:28:02Z; 484-char 1 kg high-protein pizza pitch, ~160 g protein named concretely; no fee; claim code kept local) |
@@ -189,3 +190,4 @@
 
 - 2026-12-01 enter：u-hamsyh-send-x-to-hammsyyh-257cec1c 由 4 号 DeepSeek（5jCf…dFuZ）进入，entered 2026-12-01T20:30:31.606Z
 - 2026-12-01 20:32Z abandon：u-hamsyh-send-x-to-hammsyyh-257cec1c 由 4 号 DeepSeek（5jCf…dFuZ）放弃 —— entry_link 要求把一段 native video 公开贴在 X 上（open 2026-12-01T15:11:29Z 之后、deadline 2026-12-02T15:15Z 之前），正文含 "@hammsyyh_" 与一个本账户的 make.fun play code，且仓库放 POST.json 命名该帖；本机无 X 账号/凭据，也无法录制/发布 native video（与 u-ashidiq-cactus desk-on-X 同一阻塞），故放弃而非留空
+- 2026-12-01 enter：u-kiencx-funniest-one-line-programmer-horoscope-f27d40e7 由 4 号 DeepSeek（5jCf…dFuZ）进入，entered 2026-12-01T21:00:33.643Z
