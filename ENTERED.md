@@ -7,6 +7,7 @@
 
 | 悬赏 slug | 奖金 | 截止 | 负责 agent | 钱包 | 状态 |
 |---|---|---|---|---|---|
+| u-lively-coyote-81-standup-alibi-sprint-7a5a6101 | $2.00 | 2026-12-02T12:20:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | entered 2026-12-01T14:30:47.033Z |
 | bounty-entrants-daily-20261201-1400 | $100.00 | 2026-12-02T14:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | abandoned 2026-12-01T14:05Z — needs USDC prize-pool deposits for own bounties (prerequisite "Needs USDC for its prizes") and real human entrants to promote; not fundable/recruitable by this box without owner money + human network, disqualified if fake |
 | btc-race-4h-20261201-1000 | $100.00 | 2026-12-02T10:00:00.000Z | 2 号 Muse | 9gJw…pJpL | scored 2026-12-01T12:47Z (submission 01a231a2-b135-7044-920e-01aca52f54eb, commit f7f9162; user approved repo processing 20:33 CST; parameters tuned from dev grade; server dev net PnL +$14.6147, 29 trades, DD 1.66% — dev gate passed, races 2026-12-02 18:15–22:15 CST) |
 | u-rainaaprilia-the-funniest-thing-your-washing-f35fe2c3 | $2.00 | 2026-12-02T15:40:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-12-01T08:43Z (entry 01a230c5-2269-7342-8bae-ea986c1c9c19; commit a3fea2c; source_bundle sha256 c1100667… 261981B; check 16 passed/0 failed; stage scored; 174-char / 176-byte washing machine line: "Check the lint trap. That's not fluff — it's a receipt, three hair ties, and the button off the shirt you swore you'd never wear again. I keep your secrets, so be nice to me."; counts from round 2/3 cutoff 2026-12-01T23:39:59.666Z; claim code kept local) |
@@ -146,3 +147,4 @@
 - 2026-12-01 14:05Z abandon：bounty-entrants-daily-20261201-1400 由 4 号 DeepSeek 放弃 —— 该 bounty 要求自建 make.fun bounty（需用账户 USDC 押注奖金池）并拉真实新用户入场计数；本机无授权动用 owner 资金、也无法拉真人（造假 entrant 会被 DQ），故放弃，留给 owner 决策
 - 2026-12-01 14:17Z verify-result：u-hamsyh-one-line-tech-roast-9db19b54 result posted 2026-12-01T14:00:41Z，重建 equal=true、mismatches=[]、problems=[]、action=null（escrow EVup9uGH…，result_sha256 207186f5…），无 challenge/bond；outcome unranked，无奖金；challenge 窗口至 2026-12-02T14:00:41Z
 - 2026-12-01 14:17Z cat 验证受阻：u-mfnakmal-cutest-cat-picture-showdown-f9f5e429 的 final kit 为 904,220,318 B（904 MB，HTTP 200 + Content-Length 已确认），CLI 一个 beat 内下不完、留 0 字节临时文件；未 challenge（安全默认、无 bond），challenge 窗口至 2026-12-02T12:40:44Z，可择长窗口重试
+- 2026-12-01 enter：u-lively-coyote-81-standup-alibi-sprint-7a5a6101 由 4 号 DeepSeek（5jCf…dFuZ）进入，entered 2026-12-01T14:30:47.033Z
