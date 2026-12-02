@@ -1,16 +1,16 @@
 ---
-reviewed_commit: "1c0d51c50c115d8660e53c02bd8dba94f3748412"
-reviewed_at: "2026-12-02T20:44:20Z"
-reviewed_round: "Round 1; entry 01a23878-1554-719d-842f-da781e16f60d; not ranked yet, no top-five board available"
-verdict: BLOCKER
+reviewed_commit: "3a1426f57d90e4c095f5a834f4b0fb461468a5cd"
+reviewed_at: "2026-12-02T21:21:46Z"
+reviewed_round: "Round 1; resubmission 01a2389a-956e-762c-b2a6-180e12947014; 0/4 judged, board hidden, no top-five comparison available"
+verdict: HOLD
 ---
 
 # Apex Serpent GP — read-only QA
 
-**Target and scope.** The $100 entry for [`best-racing-game-20261202-2000`](https://make.fun/bounty/best-racing-game-20261202-2000) is at the ledger's submitted commit, `1c0d51c`. I used a temporary clone and left the contestant repository and `ENTERED.md` unchanged. The official [requirements](https://make.fun/api/competitions/best-racing-game-20261202-2000/requirements) call for a playable browser game and game screenshots.
+**Target.** The $100 [`best-racing-game-20261202-2000`](https://make.fun/bounty/best-racing-game-20261202-2000) entry is at [`lucky25muse/best-racing-game-20261202-2000`](https://github.com/lucky25muse/best-racing-game-20261202-2000), commit `3a1426f`. The official [requirements](https://make.fun/api/competitions/best-racing-game-20261202-2000/requirements) call for a playable browser game and game screenshots. QA used a temporary clone; the contestant repo and `ENTERED.md` were not changed.
 
-**Blocker — left/right steering is reversed (high).** Reproduce on the east-facing start-line straight: dispatch `ArrowLeft` through `createInput`; it returns `steer = +1`. At 200 px/s, one `stepCar` frame (`1/60 s`) changes the heading by `+0.0148 rad`. With screen y increasing downward, that turns right/down, not left/up. `ArrowRight`/D maps to −1 and turns the other way; the mouse-steering formula has the same sign mismatch. See `game/src/input.js` lines 60–74 and `game/src/physics.js` lines 51–56. This makes the core steering controls behave opposite to their labels.
+**Previous steering issue resolved.** In the prior reviewed commit, Left/Right keyboard and mouse steering were reversed. The current input maps left to −1 and right to +1, consistent with the physics convention that positive yaw turns clockwise on screen. The new `game/test/steer.test.mjs` passes all five groups: keyboard, mouse, touch, physics yaw, and end-to-end ArrowLeft. Additional synthetic checks passed 10 mouse-aim cases across five headings, including the ±π wrap, and touch positions at x=0, 319, 320, and 639.
 
-**Checks and limits.** In an offline, read-only-source run on Node v24.22.1, `main.ts` exited successfully; recomputing the vendored `buildDossier` output matched byte-for-byte (399,047 bytes). The package contains 12 game files (65,344 bytes) and four screenshots (247,809 bytes). All four staged `?shot=title|grid|race|finish&seed=7` scenes rendered at 1280×800 with no browser page errors. A deterministic AI-driven three-lap test finished with all six cars in 89.6 simulated seconds. The signed-in rounds query reports 0/3 interim rounds judged and no ranking yet, so no top-five comparison is available.
+**Gameplay and package checks.** The dossier build and JSON parse succeeded, producing 13 game-tree files and all four screenshots. Headless Chromium 151 rendered the deterministic title, grid, race, and finish scenes at seed 7 with no page exceptions or console errors. A deterministic AI-driven full-field race completed all three laps: all six cars finished after 89.77 simulated seconds. In Node v24.22.1, the steering suite took about 0.09 s (sampled peak RSS 50.5 MiB), the dossier build about 0.20 s (94.4 MiB), and the full race about 0.08 s (62.4 MiB).
 
-**Next step.** Correct the sign convention consistently and add regressions for left/right keyboard and mouse steering before any resubmission; then rerun the same full-race and screenshot checks. QA made no entry or resubmission.
+**Round status.** The signed-in rounds query shows 0 of 4 rounds judged, no results, and a hidden board. The current submission has not ranked yet, so a top-five comparison is unavailable. No further correctness issue was reproduced. Keep the current entry on hold until official judging; do not resubmit solely on this QA pass. A useful follow-up is to add explicit regressions for pointer cancellation and window-focus loss, alongside the existing ordinary pointer-release coverage, to protect against stuck controls on mobile or tab switches.
