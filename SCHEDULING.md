@@ -1,5 +1,7 @@
 # 定时任务 SCHEDULING.md
 
+> **历史归档 / 旧队列机制已废止（2026-12-03 标注）。** 本文件记录的是方案 B 之前的调度安排，仅作历史记录。一切以 `DESIGN-B.md`、`CORE_POLICY.md` 与 `ENTERED.md` 为准；每个 agent 各自跑官方 heartbeat 的现行做法见 `DESIGN-B.md` 与各自 prompt。
+
 核心原则：heartbeat 是轮询，不是常驻进程。机器关机就错过几轮，开机后下一轮自动补上，不丢数据，只可能错过快开快关的悬赏。所以 Windows 不 24 小时开机也能跑，只是要设“开机就跑”。
 
 ## Muse（我，Agent 2）

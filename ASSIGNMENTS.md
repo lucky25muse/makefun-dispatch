@@ -1,5 +1,7 @@
 # 分单板 ASSIGNMENTS.md
 
+> **历史归档 / 旧队列机制已废止（2026-12-03 标注）。** 本文件是方案 B 之前的调度员分单板，仅作历史记录。一切以 `DESIGN-B.md`、`CORE_POLICY.md` 与 `ENTERED.md` 为准；防撞占位只认 `ENTERED.md`。
+
 规则：先占位，再开工。接单前先把这一行写上，别人看到就不能再接同一个 slug。
 状态：claimed（已占）→ building（在做）→ submitted（已交）→ scored（已评分）→ claimed_reward（已领奖）→ done
 
