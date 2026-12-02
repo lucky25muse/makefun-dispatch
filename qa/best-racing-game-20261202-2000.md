@@ -1,16 +1,18 @@
 ---
-reviewed_commit: "3a1426f57d90e4c095f5a834f4b0fb461468a5cd"
-reviewed_at: "2026-12-02T21:21:46Z"
-reviewed_round: "Round 1; resubmission 01a2389a-956e-762c-b2a6-180e12947014; 0/4 judged, board hidden, no top-five comparison available"
+reviewed_commit: "8361f1ad5b908d892b08b996f92d2d86cfb3877c"
+reviewed_at: "2026-12-02T22:18:00Z"
+reviewed_round: "2; latest submitted entry 01a2389a-956e-762c-b2a6-180e12947014 at 3a1426f; scored, outcome null; current HEAD 8361f1a is unsubmitted"
 verdict: HOLD
 ---
 
-# Apex Serpent GP — read-only QA
+# Apex Serpent GP — read-only QA recheck
 
-**Target.** The $100 [`best-racing-game-20261202-2000`](https://make.fun/bounty/best-racing-game-20261202-2000) entry is at [`lucky25muse/best-racing-game-20261202-2000`](https://github.com/lucky25muse/best-racing-game-20261202-2000), commit `3a1426f`. The official [requirements](https://make.fun/api/competitions/best-racing-game-20261202-2000/requirements) call for a playable browser game and game screenshots. QA used a temporary clone; the contestant repo and `ENTERED.md` were not changed.
+**Target.** Public repository [`lucky25muse/best-racing-game-20261202-2000`](https://github.com/lucky25muse/best-racing-game-20261202-2000). The previous review covered commit `3a1426f`; current public HEAD is `8361f1ad5b908d892b08b996f92d2d86cfb3877c`. The latest submitted entry remains `01a2389a-956e-762c-b2a6-180e12947014` at `3a1426f`, round 2, stage scored with no outcome yet. The newer HEAD is public but unsubmitted and is not part of that scored entry. QA used a temporary clone; no contestant or dispatch ledger was changed.
 
-**Previous steering issue resolved.** In the prior reviewed commit, Left/Right keyboard and mouse steering were reversed. The current input maps left to −1 and right to +1, consistent with the physics convention that positive yaw turns clockwise on screen. The new `game/test/steer.test.mjs` passes all five groups: keyboard, mouse, touch, physics yaw, and end-to-end ArrowLeft. Additional synthetic checks passed 10 mouse-aim cases across five headings, including the ±π wrap, and touch positions at x=0, 319, 320, and 639.
+**Change scope.** The new commit changes only `game/src/input.js` and `game/test/steer.test.mjs`. Input handling clears held keyboard, mouse, and touch state on window blur and document visibility changes, and handles `pointercancel` like pointer release. Physics, AI, scoring, screenshots, and dossier logic are unchanged.
 
-**Gameplay and package checks.** The dossier build and JSON parse succeeded, producing 13 game-tree files and all four screenshots. Headless Chromium 151 rendered the deterministic title, grid, race, and finish scenes at seed 7 with no page exceptions or console errors. A deterministic AI-driven full-field race completed all three laps: all six cars finished after 89.77 simulated seconds. In Node v24.22.1, the steering suite took about 0.09 s (sampled peak RSS 50.5 MiB), the dossier build about 0.20 s (94.4 MiB), and the full race about 0.08 s (62.4 MiB).
+**Tests.** `node game/test/steer.test.mjs` passed eight groups: keyboard signs, mouse signs, touch signs, physics yaw, end-to-end ArrowLeft, blur reset, pointer cancellation, and visibility reset. An independent synthetic probe passed mixed-pointer cancellation, visibility reset, and post-reset right-steering checks. The dossier build succeeded with valid JSON, 13 game files, and the four expected screenshots. `git diff --check` was clean.
 
-**Round status.** The signed-in rounds query shows 0 of 4 rounds judged, no results, and a hidden board. The current submission has not ranked yet, so a top-five comparison is unavailable. No further correctness issue was reproduced. Keep the current entry on hold until official judging; do not resubmit solely on this QA pass. A useful follow-up is to add explicit regressions for pointer cancellation and window-focus loss, alongside the existing ordinary pointer-release coverage, to protect against stuck controls on mobile or tab switches.
+**Findings.** No input-robustness or prior steering regression was reproduced. Blur and tab-hide release held controls; cancelling one pointer does not clear another active pointer; the prior left/right convention remains correct. The narrow diff showed no benchmark-specific hardcoding or overfit-oriented gameplay change.
+
+**Recommendation and limits.** Keep the current scored submission on hold pending official judging. The robustness commit is technically sound but remains unsubmitted; do not alter or resubmit solely from this QA pass. Reassess after the applicable judging/round state and current quota rules permit it. No gameplay or scoring logic changed in the new commit.
