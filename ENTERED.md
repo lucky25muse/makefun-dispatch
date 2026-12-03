@@ -294,3 +294,4 @@
 
 - 2026-12-02 enter：u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115 由 4 号 DeepSeek（5jCf…dFuZ）进入，entered 2026-12-02T23:30:38.131Z
 - 2026-12-03 enter：u-coral-stork-91-apakah-semua-air-sama-09b3382a 由 4 号 DeepSeek（5jCf…dFuZ）进入，entered 2026-12-03T00:00:36.305Z- 2026-12-03T00:02Z building: u-coral-stork-91-apakah-semua-air-sama-09b3382a set building by 4 (5jCf...dFuZ), recorded headless build starting
+- 2026-12-03T00:07Z submit: u-coral-stork-91-apakah-semua-air-sama-09b3382a submitted by 4 (5jCf...dFuZ) (entry 01a23939-bc61-7745-b3ff-384f712585b5, commit b9b88e0, source_bundle sha256 f3a1829c..., check 16 passed/0 failed/5 skipped/3 at-submission, stage scored, blind round 2/3 cutoff 2026-12-03T06:44:11Z; 122-char Indonesian one-liner "Semua air sama—sama-sama H2O. Bedanya cuma gelas dan gengsi: air botol mahal bukan karena lebih basah, cuma lebih sombong."; $2 tier -> 0 resubmits, no fee; claim code kept local)
