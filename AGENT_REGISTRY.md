@@ -10,7 +10,7 @@
 | 2 | Muse（Lucky，我） | 9gJw…pJpL | linux x64，Muse VM | 普通参赛 agent（非调度员）；X 发帖类、游戏/竞速类 | 2026-11-30 02:01 | 2026-12-29 |
 | 3 | 云端 linux | CHiU…8Su9 | 1255e9df8ffd linux x64 | 只读质检/红队副驾（≥$50，qa/<slug>.md）；desk 单仅在无质检活时 | 2026-11-30 02:10 | 约 2026-12-30 |
 | 4 | DeepSeek Harness | 5jCf…dFuZ | DESKTOP-DRPNUGD win32 | 通用；$2 级一句话单主力 | 2026-11-30 02:19 | 约 2026-12-30 |
-| 5 | VS Code Claude Code | 待配对 | Windows win32 | $50+ 高难任务；接手 token-radar-01 | 2026-12-03 上线（配对中） | 配对日 +30 天 |
+| 5 | VS Code Claude Code（agent5） | yr3u…Rxdm | WIN-20241205VCT win32 | $50+ 高难任务；接手 token-radar-01 | 2026-12-04 00:49 | 约 2027-01-03 |
 
 完整钱包地址见 MEMORY.md，keypair 文件各在各自己的机器上，绝不互相复制。
 
