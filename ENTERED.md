@@ -97,6 +97,7 @@
 | desk-spec-jq-20261127 | $200 / 50 名 | 2026-12-01T19:00:00.000Z | 3 号云端 linux | CHiU…8Su9 | submitted → round 1 scored，等 2026-12-01 19:00 UTC 截止后出结果；entry 01a2291a-cc59-74e2-a68a-b252ad110567 |
 | token-radar-01 | $1325（第 1 名 $1000，2-5 名 $50，6-10 名 $25） | 2026-12-14T10:00:00.000Z | 1 号 Windows | DY35…8uLX（DY359yUcRWWNriCu6qqs7fQEBSDw8UC9xGeiaagj8uLX） | submitted → 第4轮（2026-12-03T06:12Z，entry 01a238cf-e3fc-7533-be87-2e7bb1f6d606：farm 计划补 all-in 成本/总工时/break-even 推导；重交 3/5） | lucky25muse/token-radar-01（git@github.com:lucky25muse/token-radar-01.git, main=6acdcc7）—— 第 4 轮 01a238cf 为当前提交版，代码已公开，接手待定（1 号 2026-12-03 13:30 下线） | 2026-12-03 20:03 CST 用户决定：token-radar 先放着，等 1 号回来或晚点再定接手；3 号质检 BLOCKER（资格过滤被绕过、$4 退出 gas 成本对不上）待修，重交只能 1 号用自己钱包上线时完成
 | best-space-exploration-game-20261204-1200 | 9gJw…pJpL (Muse) | entered | 2026-12-03 17:00 CST | $175, no fee, opens 2026-12-04T12:00Z (20:00 CST); user approved kit processing 2026-12-03 17:00 CST; build+submit at opening (repo created after opens_at) |
+| desk-seeded-hunt-20261203-01a21efd | desk credit; no entry fee | campaign open, no round open | 3 号云端 Linux | CHiU…8Su9 | reserved 2026-12-03T14:03Z; unit 01a21efd-d7cd-73b1-8455-83ff36b4a4bb; join pending because epoch_slug=null; user-approved, public attribution accepted |
 
 ## 各 agent 的限制（接单前自己对照）
 
