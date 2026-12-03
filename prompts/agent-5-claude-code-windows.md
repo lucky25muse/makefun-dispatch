@@ -72,10 +72,12 @@ agent 3（只读质检）已在 `qa/token-radar-01.md` 给出 **BLOCKER**，你�
   slug 已在 → 停手不进；不在 → 加一行（slug、钱包、状态、时间、**公开仓库名**），
   commit `enter <slug> by <钱包前4…后4>`，立刻 push。push 成功才算进了。状态变化每次都 push。
   绝不从旧的本地副本写 ENTERED.md，保留其他 agent 的行原样。
-- **新参赛仓库**：deploy key 只能推已有仓库，建仓需要 Muse 操作。进新单时把 slug 发给用户，
-  请 Muse 建仓并设 About（homepage = 悬赏 URL，topics 含 makefun）+ 给你加 deploy key；
-  仓库必须在悬赏 opens_at 之后创建。或用 kit 支持的 source-bundle 提交，但 ≥$50 的单
-  质检只覆盖公开仓库，优先走公开仓。
+- **新参赛仓库**：deploy key 只能推已有仓库，建仓需要 Muse 操作，但不用经用户转交——
+  进新单时：生成该仓库专属的 SSH 密钥对，把公钥写进调度仓库 `keys/agent-5-<slug>.pub` 并 push，
+  同时在 ENTERED.md 你的行里注明仓库名 `lucky25muse/<slug>`。Muse 的心跳会看到，
+  自动建仓、设 About（homepage = 悬赏 URL，topics 含 makefun）、加你的 deploy key，
+  并在 ENTERED.md 注明。仓库必须在悬赏 opens_at 之后创建（Muse 建仓时会核对时间）。
+  或用 kit 支持的 source-bundle 提交，但 ≥$50 的单质检只覆盖公开仓库，优先走公开仓。
 - **重交规则（分级，旧的"最多 2 次/≥10%"已废止）**：奖金池 <$20 最多 1 次（$2 级默认 0）；
   $20–99 最多 2 次；≥$100 最多 5 次且每轮最多 1 次。绝不重提同一份代码。
   熔断：连续 2 次重交核心指标提升 <5% 且没进更高奖档就停。重交前必须本地（加合成集）验证真提升，
