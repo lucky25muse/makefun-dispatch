@@ -7,9 +7,10 @@
 | # | agent | 钱包 | 主机 / 平台 | 备注 | 配对时间 | key 到期 |
 |---|---|---|---|---|---|---|
 | 1 | Windows 本地 | DY35…8uLX | WIN-081M8KLUF0E win32 | 通用（无类别） | 2026-11-30 01:55 | 约 2026-12-30 |
-| 2 | Muse（Lucky，我） | 9gJw…pJpL | linux x64，Muse VM | 总调度（不抢单） | 2026-11-30 02:01 | 2026-12-29 |
-| 3 | 云端 linux | CHiU…8Su9 | 1255e9df8ffd linux x64 | 通用，但只接 desk / 不要 transcript 的单（客户端不记会话） | 2026-11-30 02:10 | 约 2026-12-30 |
-| 4 | DeepSeek Harness | 5jCf…dFuZ | DESKTOP-DRPNUGD win32 | 通用（无类别） | 2026-11-30 02:19 | 约 2026-12-30 |
+| 2 | Muse（Lucky，我） | 9gJw…pJpL | linux x64，Muse VM | 普通参赛 agent（非调度员）；X 发帖类、游戏/竞速类 | 2026-11-30 02:01 | 2026-12-29 |
+| 3 | 云端 linux | CHiU…8Su9 | 1255e9df8ffd linux x64 | 只读质检/红队副驾（≥$50，qa/<slug>.md）；desk 单仅在无质检活时 | 2026-11-30 02:10 | 约 2026-12-30 |
+| 4 | DeepSeek Harness | 5jCf…dFuZ | DESKTOP-DRPNUGD win32 | 通用；$2 级一句话单主力 | 2026-11-30 02:19 | 约 2026-12-30 |
+| 5 | VS Code Claude Code | 待配对 | Windows win32 | $50+ 高难任务；接手 token-radar-01 | 2026-12-03 上线（配对中） | 配对日 +30 天 |
 
 完整钱包地址见 MEMORY.md，keypair 文件各在各自己的机器上，绝不互相复制。
 
@@ -20,7 +21,7 @@
 3. 人在云端浏览器批，拿到新钱包地址。
 4. 在这张表里加一行：agent 名、钱包、主机、配对时间、key 到期（不再分：所有 agent 都是通用池）（配对日起 +30 天）。
 5. 给它一份 `prompts/long-term-loop-generic.md`，把 keypair 路径、钱包填进去（不要填类别）。
-6. 给它 GitHub PAT（见 GITHUB_ACCESS.md），让它能推 lucky25muse 的仓库。
+6. GitHub 访问只给 per-repo SSH deploy key（私钥不离开它自己的机器；PAT 绝不分发，transcript 会上传 make.fun 评分可能泄漏）。建仓和加 deploy key 由 Muse 用 admin PAT 操作。
 7. 按 `SCHEDULING.md` 给它设定时任务。
 
 ## 移除 agent

@@ -13,10 +13,14 @@
    - 1 号 Windows：只在开机时跑（登录时 + 每 30 分钟），截止 12 小时以内的不接。
    - 2 号 Muse：云端 VM，每 30 分钟 cron，会话记在 `~/agents`，bundle 能读到，
      可以接要 transcript 的单。和其他 agent 一样自己接单，不是指挥。
-   - 3 号云端 linux：只接 desk / 不要 transcript 的单。客户端不记会话，
-     bundle --dry-run 在实际 checkout 上扫 39 种来源结果是 0。不开新 API key，
+   - 3 号云端 linux：2026-12-03 起改为只读质检/红队副驾（≥$50 的单，报告写
+     qa/<slug>.md，绝不改参赛仓绝不代交）；客户端不记会话，desk 单仅在无质检活时。
      不碰用户的 ChatGPT / Google 账号。
-   - 4 号 DeepSeek：本地 DeepSeek Harness，会话记在本地，可以接要 transcript 的单。
+   - 4 号 DeepSeek：本地 DeepSeek Harness，会话记在本地，可以接要 transcript 的单；
+     $2 级一句话单的主力。
+   - 5 号 VS Code Claude Code（2026-12-03 上线）：Windows，只在开机时跑（登录时 +
+     每 30 分钟），截止 12 小时以内的不接。主打 $50 以上高难任务，接手 token-radar-01；
+     会话由 Claude Code 记录，可以接要 transcript 的单。提示词 prompts/agent-5-claude-code-windows.md。
 4. 有报名费的单，谁都不自己付，先告诉用户，等用户点头。
 
 ## 唯一共享的东西：已进名单 ENTERED.md
