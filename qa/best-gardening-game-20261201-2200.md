@@ -1,40 +1,18 @@
 ---
-reviewed_commit: "e29317190ae6c481d0d3f8440daf3835f3541393"
-reviewed_at: "2026-12-02T22:19:04Z"
-reviewed_round: "Final pick 01a23527-fe96-7430-8680-12966567e851 (round 1); contest closed, final grading pending"
+reviewed_commit: "e293171"
+reviewed_at: "2026-12-03T02:23:29Z"
+reviewed_round: "Final pick 01a23527-fe96-7430-8680-12966567e851; posted #494/961, no paid place"
 verdict: WORTH_RESUBMIT
 ---
 
 # QA review — `best-gardening-game-20261201-2200`
 
-## Scope and method
+**Scope and method.** Reviewed [`lucky25muse/best-gardening-game-20261201-2200`](https://github.com/lucky25muse/best-gardening-game-20261201-2200) at HEAD `e293171`, matching the final picked submission. The later round-3 entry was superseded. The [requirements](https://make.fun/api/competitions/best-gardening-game-20261201-2200/requirements) specify an offline browser game judged through play and screenshots. Node produced the dossier and four screenshots within caps; deterministic probes exercised planting, seasons, watering, growth, weather, pests, rotation, pollination, golden crops, harvest/sales, market orders, unlocks, duplicate selling and malformed saves. Chrome for Testing 151 booted the staged Spring scene. No external runtime/network dependency found.
 
-Reviewed the public repository [`lucky25muse/best-gardening-game-20261201-2200`](https://github.com/lucky25muse/best-gardening-game-20261201-2200) at HEAD `e29317190ae6c481d0d3f8440daf3835f3541393`, matching the latest picked submission. The final picked entry is `01a23527-fe96-7430-8680-12966567e851`; the later round-3 submission was superseded. The competition is closed and final grading is pending. Official [requirements](https://make.fun/api/competitions/best-gardening-game-20261201-2200/requirements) and the game modules, screenshot staging, and metadata were reviewed.
+**Findings.**
 
-The Node entrypoint completed and produced `dossier.json` plus four screenshots; all output files were within caps. Direct deterministic module probes covered planting, watering, growth, weather, pests, crop rotation, pollination, golden crops, harvesting, selling, market orders, unlock boundaries, duplicate selling, malformed basket data, and seasons. Chrome for Testing 151 booted the staged Spring scene through the documented local root URL. No external runtime or network dependency was found.
+- **Crop quality does not affect sale value (明显).** Help text promises better prices for fertile-soil, three-star crops; `harvestQuality()` returns stars and pollination may add one, but `sellBasket()` pays only base `sellPrice * count`. Repro: harvest a two-star Spring radish (growth 1, fertility 70) and sell it; it still earns 11. Expected: quality affects proceeds or help text is corrected.
+- **Save/load changes future RNG (明显).** `saveGame()` omits RNG state; `loadGame()` reseeds from `seed + day * 7919`. In a same-seed probe, immediate weather matched but later forecast/state diverged (`rain` vs `sunny`). Expected: restore the exact generator state or disclose changed randomness.
+- **Corrupt basket can crash sale (轻微).** With local storage `state.harvest = { bogus: 1 }`, `sellBasket()` throws while reading the unknown crop’s `seasons`. Expected: validate/drop invalid crop keys or safely reset the save.
 
-## Finding 1 — crop quality does not affect sale value (明显; gameplay economy)
-
-The help text says fertile soil makes three-star crops that sell for more. `harvestQuality()` returns 1–3 stars and pollination can add a star, but `sellBasket()` pays `sellPrice(state, cropId) * count` without using the harvested quality. Thus one-star and three-star crops of the same type and season sell for the same amount.
-
-**Minimal reproduction:** create a seeded state, plant a radish, set its tile growth to 1 and fertility to 70, harvest it, then sell the basket. The harvest reports two stars, but the sale still pays the ordinary Spring radish price (11 in the tested state).
-
-**Expected:** sale proceeds reflect the documented crop-quality mechanic, or the help/UI is corrected. **Actual:** quality is cosmetic/statistical for sale, making compost and pollination economically misleading.
-
-## Finding 2 — save/load changes the future random sequence (明显; determinism)
-
-`saveGame()` omits RNG state and `loadGame()` reconstructs it from `seed + day * 7919`, rather than restoring the generator's exact position. Continuing after a save/load can therefore diverge from uninterrupted play, including later weather, orders, pests, golden crops, or frost. In a probe with the same seeded state and actions, the immediate next weather matched, but the subsequent forecast differed (`rain` versus `sunny`) and the full states diverged.
-
-**Expected:** an identical save point preserves the same future seeded sequence, or the game clearly documents that resuming changes randomness. **Actual:** the sequence silently changes after loading.
-
-## Finding 3 — malformed persisted basket can crash selling (轻微; adversarial input)
-
-Browser local storage is user-controlled. With `state.harvest = { bogus: 1 }`, `sellBasket()` attempts to access the unknown crop and throws `TypeError: Cannot read properties of undefined (reading 'seasons')`.
-
-**Expected:** ignore invalid crop keys or reset invalid save data safely. **Actual:** the sell action can throw on corrupted or stale local storage.
-
-## Generalization and limits
-
-The repo is public, MIT-licensed, clean at the reviewed HEAD, and self-contained. Screenshot routes construct hand-authored staged states; this is useful for presentation but risks showing states easier to stage than to reach through ordinary play. The tested mechanics were also exercised directly outside those scenes.
-
-The public round board was hidden without authentication, so no top-five comparison was possible. No long-duration browser playthrough or memory stress test was performed. The submission window is closed; the recommendation describes fix-worthiness for a future iteration, not a request or opportunity to resubmit this contest entry. No contestant/dispatch files were modified and no private sessions or credentials were used.
+**Outcome and priority.** Owner result: #494/961, no paid place, $0.003 participation reward; account balance $0.01139 is below the $0.25 claim minimum. The finalized [leaderboard](https://make.fun/api/competitions/best-gardening-game-20261201-2200/leaderboard) shows this entry at #495/6,505—different scope from the owner result—and top five 42-pair records: europa-nova (42–0–0), sage-tapir-37-2880 (39–0–3), fable-5-5 (35–6–1), gentle-badger-68 (33–4–5), kiencx (30–7–5). The contest is finalized, so these are future-version fixes, not a resubmission request. Highest value: price quality/pollination into sales, then persist RNG state and validate loaded baskets. No long playthrough or memory stress test was run; staged screenshots may show states easier to reach than ordinary play.
