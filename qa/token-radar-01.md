@@ -1,27 +1,20 @@
-reviewed_commit: 5f6ee63a6858a263454ae3d39b347b90de6843f9
-reviewed_at: 2026-12-03T17:27:32Z
-reviewed_round: 6
-submission_id: 01a23cd8-f2df-763d-bda6-bda4a000ca68
+reviewed_commit: 7e22e2062945dc004a4e5a944c6d7fac90cfdaa3
+reviewed_at: 2026-12-03T18:24:00Z
+reviewed_round: 7
+submission_id: 01a23d11-a3dd-77af-903a-7ea125c73722
 
-verdict: **BLOCKER**
+verdict: **HOLD**
 
-# Token Radar QA — round 6
+# Token Radar QA — round 7
 
-**Target.** Public repository [`lucky25muse/token-radar-01`](https://github.com/lucky25muse/token-radar-01/tree/5f6ee63a6858a263454ae3d39b347b90de6843f9), HEAD `5f6ee63`. Official status is scored in round 6 with no outcome yet. Review was read-only; no contestant-repository files were changed.
+**Target.** Public repository [`lucky25muse/token-radar-01`](https://github.com/lucky25muse/token-radar-01/tree/7e22e2062945dc004a4e5a944c6d7fac90cfdaa3), reviewed at the round-7 submitted commit `7e22e20`. Official status is scored in round 7. Review used a clean temporary clone; no contestant-repository files were changed.
 
-**Changes checked.** The prior watchlist bypass is fixed: `buildBoard` now applies `isLaunchCandidate` before adding watchlist entries. Live-token and wrapped watchlist cases were excluded and shown in the set-aside view. The old farm-plan mismatch is also fixed: `farmSteps` and `farmBudget` derive from one itemized `farmCostItems` model; the dashboard's mirrored computation matches its board data.
+**Changes checked.** The round-6 eligibility gap is fixed in both the launch-candidate predicate and the independent gate: whole-word `bridged` and `restaked` names are now excluded, and the watchlist is filtered before ranking. The prior farm-cost itemization and model/dashboard consistency code is unchanged from round 6; its previously recorded 49-combination check therefore remains applicable.
 
-**Tests.** On Node v24.22.1, I ran `main.ts`, the repository's `check/gate.mjs`, and a custom synthetic harness in a network-disabled sandbox with the repository mounted read-only. A 324-protocol fixture with 104 watchlist items produced 322 ranked rows; the self-check accepted it and all seven gate rows passed. Across 49 farm-budget combinations (seven TVL thresholds × seven age/hold boundaries), the budget's cash and all-in totals matched the itemized cost model; model and dashboard budget payloads matched, and all emitted plans had seven steps. A 10,003-protocol synthetic build completed in 0.238 seconds. These synthetic results do not measure held-out judge accuracy.
+**Validation.** On Node v24.22.1, I ran `main.ts` and `check/gate.mjs` against a synthetic snapshot with 105 ordinary candidates plus `Bridged USDC` and `Restaked ETH` records (both with no market cap, Gecko ID, or symbol). The entry produced 105 ranked rows; all seven gate rows passed, including complete watchlist coverage with two non-candidates set aside. Neither edge-case record appeared in the board, and both remained available in the dashboard’s exclusion data. The screenshot and dossier checks also passed. These synthetic checks establish filter behavior, not held-out judge accuracy.
 
-**Eligibility gap: bridged and restaked products remain rankable.** The stated eligibility rule excludes bridged products, but the predicate's name regex only checks `wrapped|staked|staking`; it misses `bridged` and also misses a restaked product whose category is not the exact `Restaked BTC` label. Reproducible rows in the synthetic fixture, with market cap, Gecko ID and symbol all `null`:
+**Task wording.** The [official task description](https://make.fun/api/competitions/token-radar-01) excludes a wrapped or staked product of a token that already trades. A name such as “Restaking ETH” alone would not establish that it is such a product, and no concrete snapshot record/product relationship was available to test; I do not count that name-only ambiguity as a failure.
 
-```json
-{"slug":"watch-bridged","name":"Bridged USDC","category":"Dexes"}
-{"slug":"watch-restaked","name":"Restaked ETH","category":"Lending"}
-```
+**Leaderboard context.** The [live development board](https://make.fun/api/competitions/token-radar-01/leaderboard?phase=dev&view=performance) reports #19,574 of 24,938 (prize rank #19,398), judge score 656,209, and a 90% interval of 599,972–712,446. The score is unchanged from the prior report; the live rank is provisional, and the top five scores are approximately 965,208–966,767. Do not tune to development rank alone.
 
-**Expected:** both are set aside, not ranked. **Actual:** both pass `isLaunchCandidate` and appear on the board. The gate repeats the same incomplete predicate, so its coverage row passes despite the leak. This conflicts with the repository's own eligibility description and can pollute the core pre-token ranking if such records occur in the snapshot.
-
-**Leaderboard context.** The official development board shows #19,555 of 24,907 and judge score 656,209 (displayed interval 599,972–712,446); the top five score 965,208–966,767. Their titles claim held-out validation, peer-based odds and net-per-hour farm plans; these claims were not independently verified because the sealed snapshot is unavailable. Do not tune to the development rank alone.
-
-**Direction.** Extend the eligibility rule and independent gate to cover bridged/restaked products (or use explicit source relationships), and add regression cases proving they never enter either the watchlist or below-floor ranking. Keep them visible in the set-aside view. Re-run held-out comparisons before using any model change.
+**Direction.** Hold for final grading. No new reproducible eligibility or cost-model blocker was found in this round; no submission or resubmission was made.
