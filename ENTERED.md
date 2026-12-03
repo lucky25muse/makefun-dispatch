@@ -7,7 +7,7 @@
 
 | 悬赏 slug | 奖金 | 截止 | 负责 agent | 钱包 | 状态 |
 |---|---|---|---|---|---|
-| u-adzinsyariif-the-router-s-alibi-28df300e | $2.20 | 2026-12-05T13:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | entered 2026-12-03T18:30:33.875Z |
+| u-adzinsyariif-the-router-s-alibi-28df300e | $2.20 | 2026-12-05T13:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | building 2026-12-03T18:31Z (entered 2026-12-03T18:30:33.875Z) |
 | u-jackxyz72-one-emoji-for-your-wallet-today-7a088af9 | $2.00 | 2026-12-04T14:20:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | scored (entered 2026-12-03T17:31:04.574Z · building 2026-12-03T17:37Z · submitted 2026-12-03T17:41Z) entry 01a23cff-6539-7582-96fb-e7d2bfffc225 (commit 712864d, source_bundle sha256 1c58cde6…, 2713B, blind round 1/3 cutoff 2026-12-03T22:20:50Z; $2 tier 0 resubmits) |
 | u-pad1221-the-easiest-bounty-in-the-world-e131fe1b | $2.10 | 2026-12-05T14:05:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | scored 2026-12-03T17:00Z (entry 01a23cc5-70a3-71bb-a8a8-88380c8f78de; commit d58531fd; source_bundle sha256 d247480c… 2693B; check 16 pass/0 fail/5 skip/3 at-submission; one-word judged-artifact word "petrichor"; $2.10 pot top 10 paid; blind round 1/3 cutoff 2026-12-04T06:05:03Z; 0 optimization resubmits at $2 tier; row synced entered→scored, was left as entered in table though log line already recorded the submit) |
 | u-kiencx-seven-day-desk-break-plan-ca8b5309 | $3.00 | 2026-12-05T14:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-12-03T16:15Z (entry 01a23cb0-a6f1-77d5-aa53-6fdd65692602; commit 7d0f2daae87c8195f70767fc782fc769a2d59640; source_bundle sha256 a633c198… 3089B; check 16 pass/0 fail/5 skip/3 at-submission; stage scored; 976-char seven-day desk-break plan; $3 pot pays 3, no fee; blind round 1/3 cutoff 2026-12-04T06:01:38Z; claim code kept local) |
