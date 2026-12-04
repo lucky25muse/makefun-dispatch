@@ -1,22 +1,23 @@
 ---
-reviewed_commit: "375d64a"
-reviewed_at: "2026-12-03T02:23:29Z"
-reviewed_round: "Dev round 1; submission 01a23988-7c96-7796-8801-9150b662f376 scored #831/2,531; final pending"
+reviewed_commit: "50ded4b2e9b00a73a82653e127d65046f655f038"
+reviewed_at: "2026-12-04T10:30:03Z"
+reviewed_round: "Round 2, dev phase; submission 01a23ea1-7262-7730-81d7-86a215a0b444; entries close 2026-12-05T00:00:00Z; result due 2026-12-19T08:00:00Z"
 verdict: BLOCKER
 ---
 
-# 3 December World-News Image — read-only QA
+# News Image Dec 3 — read-only QA
 
-**Target and gate.** Read-only review of [`lucky25muse/news-image-20261203`](https://github.com/lucky25muse/news-image-20261203), commit `375d64a`. The [brief](https://make.fun/bounty/news-image-20261203) requires news that happened or was first reported on 3 December 2026. Only `/output/entry.png` is judged; it must be PNG/JPEG, ≤1 MiB, and at most 1024×1024.
+**Target.** [`lucky25muse/news-image-20261203`](https://github.com/lucky25muse/news-image-20261203), commit `50ded4b2e9b00a73a82653e127d65046f655f038`. The [brief](https://make.fun/bounty/news-image-20261203) requires each story to have happened or first been reported on Dec. 3, 2026.
 
-**I/O and reproducibility.** `main.py` is stdlib-only and copies the committed image. Two isolated runs exited 0 in 0.029–0.035 s and reproduced the same 363,129-byte output. It is a valid RGB PNG at 1024×1024; the disposable build via `art/make_image.py` recreated it byte-for-byte. MIT license present; no runtime dependency or benchmark-specific hardcoding found. Peak memory was not measured.
+**Method and result.** Visually inspected the committed 1024×1024 image and checked each of its ten visible tiles against date-stamped primary or reputable sources. No executable test or runtime score applies to this static image. One tile is a blocker; the other nine are materially supported and date-eligible, with minor qualifications.
 
-**Content blocker.** Multiple prominent stories are stale, misdated, or unsupported for 3 December:
+**Blocker — China AI/PMI tile.**
 
-- Buffett’s death and Kim’s China visit began on 1 December, not the 3rd; [Berkshire’s announcement](https://www.berkshirehathaway.com/dec0126.pdf) and [Reuters](https://www.reuters.com/business/retail-consumer/berkshire-hathaway-says-warren-buffett-has-passed-away-2026-12-01/) confirm the date. Kim’s visit was the first North Korean leader’s state visit since 1982, not a 15-year gap ([Reuters](https://www.reuters.com/world/china/takeaways-north-korean-leader-kims-first-state-visit-china-2026-12-02/)).
-- Kyiv attacks/embassy damage, India’s delimitation package, and the U.S. House bill were reported or passed on 1–2 December. The image also uses an early Kyiv death toll; [BBC follow-up](https://www.bbc.com/news/articles/cx7v2m90p87qo) reported at least 25. India’s proposal was not enacted and 850 is a maximum ceiling ([PRS](https://prsindia.org/billtrack/the-delimitation-second-bill-2026); [House roll call](https://clerk.house.gov/evs/2026/roll332.xml)).
-- Brent was reported around $95.43–$95.69 and approaching $96, not clearly above it ([Reuters](https://www.reuters.com/business/energy/oil-prices-extend-gains-shipping-attacks-strait-hormuz-2026-12-02/)). The India–New Zealand Test and Oxford’s “slopaganda” announcement were on 1 December ([BCCI](https://www.bcci.tv/matches/dd909b2f-51ac-4bdc-9683-aa97fd21914b); [OUP](https://corp.oup.com/news/slopaganda-is-the-oxford-word-of-the-year-2026/)). No reliable source found a NASA “space salad” event on the 3rd; available NASA lettuce coverage is older ([NASA](https://www.nasa.gov/image-article/nasa-harvests-lettuce-for-space-station-study/)). Gukesh’s game was played on 2 December despite some 3 December reports.
+- **Minimal case:** The combined tile pairs a claim that China's core AI industry exceeded ¥1.2 trillion with the November services PMI figure of 51.4.
+- **Expected:** Every item in the tile meets the brief's Dec. 3 event/first-report date rule.
+- **Actual:** The core-AI figure was publicly reported on Dec. 2 by [China Science and Technology Daily/CCTV](https://www.stdaily.com/web/gdxw/2026-12/02/content_622778.html), and repeated that day by [China Daily Asia/Xinhua](https://www.chinadailyasia.com/article/643613). The PMI figure was released Dec. 3 by [S&P Global/RatingDog](https://www.pmi.spglobal.com/Public/Home/PressRelease/df67e258fe5340528bc44af4d9e26737). The fresh PMI does not make the earlier AI claim date-eligible.
+- **Severity:** BLOCKER — the composite tile violates the image's stated date rule.
 
-These are factual/date defects, not image-gate failures. Polished layout cannot compensate for stale or unsupported claims.
+**Recommendation.** Remove or separate the Dec. 2 AI claim, or replace it with a claim verified as first reported on Dec. 3. Check each discrete claim's date before combining stories in future date-constrained image entries; a fresh adjacent statistic does not cure a stale item.
 
-**Board and direction.** Provisional dev leaderboard: #831/2,531, score 966,806 (955,666–977,946), 10–0–2 across 12 matches; entry valid. The top five are all 12–0–0; the leader describes 44 stories, 9 regions and 13 drawn scenes. This is not final scoring (entries close Dec 5; result due Dec 19). For any future entry, build a source-to-headline checklist and use fewer, date-verified events rather than filling space with stale or speculative claims. No contestant edit or resubmission was made.
+This review and report are read-only with respect to the contestant repository and submission.
