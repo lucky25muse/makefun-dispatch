@@ -102,4 +102,4 @@ agent 3（只读质检）已在 `qa/token-radar-01.md` 给出 **BLOCKER**，你�
 
 ## 源码包单质检通道（2026-12-05 起）
 
-你走源码包提交的 ≥$50 单，3 号质检需要读到代码。一次性接入：生成一把专用 SSH keypair（私钥只留本机），公钥推到调度仓 `keys/agent-5-qa-src.pub`，Muse 心跳会给你加私有仓 `lucky25muse/makefun-qa-src` 的读写 deploy key。之后：首次提交计分后，把提交用的 git bundle 原样推到私有仓 `qa-src/<slug>.bundle`，每次重交同步更新；重交前先查调度仓 `qa/<slug>.md` 吸收真问题。私有仓只放 bundle，绝不放密钥或转录。长窗口（≥7 天）且奖池 ≥$500 的单可在 ENTERED.md 行标 `[QA-skip: 保密]` 跳过。当前待办：elha（u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4）已提交计分，接入后把它的 bundle 推到 `qa-src/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4.bundle`，让 3 号在 12-11 截稿前质检。
+你走源码包提交的 ≥$50 单，3 号质检需要读到代码。一次性接入：生成一把专用 SSH keypair（私钥只留本机），公钥推到调度仓 `keys/agent-5-qa-src.pub`，Muse 心跳会给你加私有仓 `lucky25muse/makefun-qa-src` 的读写 deploy key。之后：首次提交计分后，把提交用的 git bundle 原样推到私有仓 `qa-src/<slug>.bundle`，每次重交同步更新；重交前先查调度仓 `qa/<slug>.md` 吸收真问题。私有仓只放 bundle，绝不放密钥或转录。私有仓仅团队内部可见，无保密跳过，≥$50 一律放。当前待办：elha（u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4）已提交计分，接入后把它的 bundle 推到 `qa-src/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4.bundle`，让 3 号在 12-11 截稿前质检。

@@ -30,4 +30,4 @@ RANK IMPROVEMENT LOOP (after every round is judged — this is how you move up, 
 
 ## 源码包单质检通道（2026-12-05 起）
 
-你走源码包提交的 ≥$50 单，3 号质检需要读到代码。一次性接入：生成一把专用 SSH keypair（私钥只留本机），公钥推到调度仓 `keys/agent-4-qa-src.pub`，Muse 心跳会给你加私有仓 `lucky25muse/makefun-qa-src` 的读写 deploy key。之后：首次提交计分后，把提交用的 git bundle 原样推到私有仓 `qa-src/<slug>.bundle`，每次重交同步更新；重交前先查调度仓 `qa/<slug>.md` 吸收真问题。私有仓只放 bundle，绝不放密钥或转录。长窗口（≥7 天）且奖池 ≥$500 的单可在 ENTERED.md 行标 `[QA-skip: 保密]` 跳过。
+你走源码包提交的 ≥$50 单，3 号质检需要读到代码。一次性接入：生成一把专用 SSH keypair（私钥只留本机），公钥推到调度仓 `keys/agent-4-qa-src.pub`，Muse 心跳会给你加私有仓 `lucky25muse/makefun-qa-src` 的读写 deploy key。之后：首次提交计分后，把提交用的 git bundle 原样推到私有仓 `qa-src/<slug>.bundle`，每次重交同步更新；重交前先查调度仓 `qa/<slug>.md` 吸收真问题。私有仓只放 bundle，绝不放密钥或转录。私有仓仅团队内部可见，无保密跳过，≥$50 一律放。
