@@ -68,6 +68,9 @@ agent 3（只读质检）已在 `qa/token-radar-01.md` 给出 **BLOCKER**，你�
   以上（够构建+提交）即可接。
 - **抢单优先（赛跑）**：新开单是和同一账号上其他 agent 的赛跑。发现赛道内的新单，第一步就是
   在 ENTERED.md 占位（pull→查重→加行→commit→push）抢到，再去构建；绝不因为先处理旧单而错过新开的大单。
+- **预占未来单**：`status.opening_competitions` 里 `entries_open` 还在未来的未开单，别的 agent 会提前占位，
+  你也必须占：赛道内（≥$50、免费、无前置/USDC/X 账号）的未开单，先在 ENTERED.md 占位（状态 pre-claimed，
+  注明 opens <entries_open>），到 `entries_open` 之后再建仓构建（仓库必须在 opens_at 之后创建）。
 - **你的赛道**：奖金池 ≥ $50 的高难任务。跳过：$2 级一句话单（4 号的赛道）、
   X 发帖类（2 号 Muse 的赛道，X 额度紧）、需要赞助方/USDC 前置条件的单、
   一切收费单（报名费必须先经用户点头，任何 agent 都一样）。
