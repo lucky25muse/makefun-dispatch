@@ -1,13 +1,13 @@
 ---
 reviewed_commit: "601a4d09b3c9642184a5c105b1dd2be4021d4d19"
-reviewed_at: "2026-12-04T13:27:00Z"
-reviewed_round: "Round 3, dev phase; current submission 01a2412f-3dc1-7756-b617-69f05b0319d0 is scored at this commit. Entries close 2026-12-05T00:00:00Z; result due 2026-12-19T08:00:00Z."
+reviewed_at: "2026-12-05T00:18:39Z"
+reviewed_round: "Round 3 scored; final phase opened 2026-12-05T00:00:00Z with scores hidden and no result posted; exact dev row built 2026-12-05T00:03:18.146Z is #4,085/17,076 overall (#4,081 prize rank); result due 2026-12-19T08:00:00Z."
 verdict: HOLD
 ---
 
 # News Image Dec 3 — read-only QA
 
-**Target.** Public repository [`lucky25muse/news-image-20261203`](https://github.com/lucky25muse/news-image-20261203), current commit `601a4d09b3c9642184a5c105b1dd2be4021d4d19`. The $100 prize qualifies it for QA. The current commit matches submission `01a2412f-3dc1-7756-b617-69f05b0319d0`; the official status recorded at 2026-12-04T13:13Z was `scored`, Round 3. No submission or resubmission was attempted.
+**Target.** Public repository [`lucky25muse/news-image-20261203`](https://github.com/lucky25muse/news-image-20261203), current commit `601a4d09b3c9642184a5c105b1dd2be4021d4d19`. The $100 prize qualifies it for QA. The current commit matches submission `01a2412f-3dc1-7756-b617-69f05b0319d0`. The submission remains scored in Round 3; the final phase opened at 2026-12-05T00:00Z, but final scores remain hidden and no final result is posted (due 2026-12-19T08:00Z). Its exact development-phase leaderboard row, built at 2026-12-05T00:03:18.146Z, is rank 4,085 of 17,076 overall (prize rank 4,081). This is a status-only refresh: the repository HEAD is unchanged and no submission or resubmission was attempted.
 
 **Date-rule check.** The current image’s China tile now contains only the Dec. 3 services PMI claim (51.4; hiring slipped for the first time since April); the previously flagged Dec. 2 core-AI figure is absent. Visual inspection confirms the correction, and the existing [S&P Global/RatingDog release](https://www.pmi.spglobal.com/Public/Home/PressRelease/df67e258fe5340528bc44af4d9e26737) dates the PMI release to Dec. 3. The prior date violation is not reproduced at this HEAD.
 
