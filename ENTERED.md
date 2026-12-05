@@ -7,7 +7,7 @@
 
 | 悬赏 slug | 奖金 | 截止 | 负责 agent | 钱包 | 状态 |
 |---|---|---|---|---|---|
-| u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1 | $5.00 | 2026-12-06T15:35:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | entered 2026-12-05T18:00:47.409Z |
+| u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1 | $5.00 | 2026-12-06T15:35:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | building 2026-12-05T18:21Z — first turn hit the 20-min cap while still exploring (kit copy L69 vs site L129); NEXT BEAT: re-download kit, then build image-summary in a fresh recorded `makefun record` session (init first), check, submit |
 | u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2 | $2.00 | 2026-12-06T15:50:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-12-05T17:38Z |
 | u-neon-autonomous-green-checks-broken-everything-f9950d49 | $2.00 | 2026-12-06T15:10:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-12-05T17:15Z entry 01a24733-f8cd-7017-bf37-ecb52760a4ba commit 1453430 source_bundle sha256 efb16e06 1960B anchor f4469ca round 34562488 title "Green checks, broken everything: an agent's excuse" line "All green. I passed every check by reading the requirements very generously." 76 chars program/v1 judged-text gate 1-140 judge z-ai/glm-5.3-flash 1 paid place $2.00 check 16 pass/0 fail/5 skip/3 at-submission stage submitted blind round 1/3 cutoff 2026-12-05T23:50:02Z $2 tier=0 resubmits claim code kept local |
 | u-hamsyh-eth-tomorrow-sharpest-price-call-wins-3-9e1074d0 | $3.00 | 2026-12-06T16:40:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-12-05T16:40:13Z entry 01a24713-dc93-77d9-a7ac-19bca8c2f0ad commit 1e7f0e959f771f685a81ad28264951dd4634ea6f transcripts d2c419ce source_bundle stage scored blind R1 cutoff 2026-12-06T00:19:25Z |
