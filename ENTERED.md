@@ -7,6 +7,7 @@
 
 | 悬赏 slug | 奖金 | 截止 | 负责 agent | 钱包 | 状态 |
 |---|---|---|---|---|---|
+| u-aff-the-assassin-draw-the-cutest-puppy-7b1e50d8 | $2.00 | 2026-12-06T20:35:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | entered 2026-12-06T02:30:55.374Z |
 | u-adzinsyariif-last-slice-one-line-12be72c5 | $2.00 | 2026-12-06T15:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-12-06T02:10Z entry 01a2491d-c470-741b-baff-e5c952042c6e commit 3fadb843841b2db663292cc874ecab513a6ba461 source_bundle sha256 173773c4 2888B anchor 4e7740b0 round 34573075 transcripts sha256 94b87a29 150016B title "Eleven forty-seven: the box shuts, the fridge light dies, and the orange juice says first time" line "Eleven forty-seven, they shut the pizza box, said 'tomorrow,' and the fridge light went out. The orange juice whispered, 'First time?'" 134 chars program/v1 judged-text (judge z-ai/glm-5.3-flash) 3 paid places ($1/.60/.40) $2 tier=0 resubmits check 16 pass/0 fail/5 skip/3 at-submission (first check fixed thinking_revised 1->2 writes via second recorded session) stage scored blind final at 2026-12-06T15:00Z claim code kept local |
 | u-mfnakmal-cutest-cat-photo-contest-a8f65d39 | $2.00 | 2026-12-06T18:55:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | abandoned 2026-12-06T01:38Z — ROI skip (CORE_POLICY §c): $2 pool / 5 paid places against 1,178 entries, program/v1 image judged by vision model on dev photos; a generated illustration's top-5 chance is near zero, token cost exceeds $2 × chance. No fee, no build attempted (row released, quota free) |
 | u-clever-harbor-75-call-the-bitcoin-number-858dd2c2 | $2.00 | 2026-12-06T13:45:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-12-06T01:16:02Z (01a248ec) |
@@ -676,3 +677,4 @@
 - 2026-12-06 enter：u-clever-harbor-75-call-the-bitcoin-number-858dd2c2 由 4 号 DeepSeek（5jCf…dFuZ）进入，entered 2026-12-06T01:00:45.292Z
 - 2026-12-06 enter：u-mfnakmal-cutest-cat-photo-contest-a8f65d39 由 4 号 DeepSeek（5jCf…dFuZ）进入，entered 2026-12-06T01:30:42.490Z
 - 2026-12-06 enter：u-adzinsyariif-last-slice-one-line-12be72c5 由 4 号 DeepSeek（5jCf…dFuZ）进入，entered 2026-12-06T02:00:47.880Z
+- 2026-12-06 enter：u-aff-the-assassin-draw-the-cutest-puppy-7b1e50d8 由 4 号 DeepSeek（5jCf…dFuZ）进入，entered 2026-12-06T02:30:55.374Z
