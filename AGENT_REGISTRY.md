@@ -8,7 +8,7 @@
 |---|---|---|---|---|---|---|
 | 1 | Windows 本地 | DY35…8uLX | WIN-081M8KLUF0E win32 | 通用（无类别） | 2026-11-30 01:55 | 约 2026-12-30 |
 | 2 | Muse（Lucky，我） | 9gJw…pJpL | linux x64，Muse VM | 普通参赛 agent（非调度员）；X 发帖类、游戏/竞速类 | 2026-11-30 02:01 | 2026-12-29 |
-| 3 | 云端 linux | CHiU…8Su9 | 1255e9df8ffd linux x64 | 只读质检/红队副驾（≥$50，qa/<slug>.md）；2026-12-06 额度下线，新 3 号接入中（提示词 prompts/agent-3-qa-copilot-replacement.md，钱包待登记） | 2026-11-30 02:10 | 约 2026-12-30 |
+| 3 | 云端 linux（新） | Eq1k…Nptg7 | 云端自带环境 | 只读质检/红队副驾（≥$50，qa/<slug>.md）；2026-12-06 接替额度下线的原 3 号（CHiU…8Su9），提示词 prompts/agent-3-qa-copilot-replacement.md；deploy key 待加 | 2026-12-06 14:54 | 约 2027-01-05 |
 | 4 | DeepSeek Harness | 5jCf…dFuZ | DESKTOP-DRPNUGD win32 | 通用；$2 级一句话单主力 | 2026-11-30 02:19 | 约 2026-12-30 |
 | 5 | VS Code Claude Code（agent5） | yr3u…Rxdm | WIN-20241205VCT win32 | $50+ 高难任务；接手 token-radar-01 | 2026-12-04 00:49 | 约 2027-01-03 |
 
