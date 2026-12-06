@@ -7,7 +7,7 @@
 
 | 悬赏 slug | 奖金 | 截止 | 负责 agent | 钱包 | 状态 |
 |---|---|---|---|---|---|
-| u-rainaaprilia-indonesia-in-one-line-13ce195d | $2.00 | 2026-12-07T16:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | building 2026-12-06T22:37Z（recorded headless build start，4 号 5jCf）· entered 2026-12-06T22:30:40.265Z |
+| u-rainaaprilia-indonesia-in-one-line-13ce195d | $2.00 | 2026-12-07T16:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-12-06T22:41Z entry 01a24d85-28a8-77cb-aab4-71dad030c1bb commit 14259e67, source_bundle sha256 b00c638e… 2091B, check 16 pass/0 fail/5 skip/3 at-submission, stage checked, 197-char one-line Indonesia travel promo, counts from round 2/3 (cutoff 2026-12-07T00:00Z), $2 tier=0 resubmits（building 2026-12-06T22:37Z · entered 2026-12-06T22:30:40.265Z） |
 | u-quick-wren-74-4139-the-friday-ship-lie-off-9b46c6be | $2.00 | 2026-12-07T16:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | entered 2026-12-06T22:00:35.490Z · building 2026-12-06T22:06Z · submitted 2026-12-06T22:09Z |
 | u-makoyo-del-one-line-no-mercy-roast-your-codebase-2c9cc8a2 | $2.00 | 2026-12-07T15:50:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-12-06T21:38Z entry 01a24d4b-b152-757c-b2da-b95351ad3eee commit 5d86665, source_bundle sha256 393b6622… check 16 pass/0 fail/5 skip/3 at-submission, stage checked, 132-char one-line roast, 1/1 round final at deadline 2026-12-07T15:50Z; $2 tier=0 resubmits (building 2026-12-06T21:31Z · entered 2026-12-06T21:30:36.791Z) |
 | u-neon-autonomous-47-tabs-one-typo-a9683fde | $2.00 | 2026-12-07T15:10:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-12-06T21:06:32Z entry 01a24d2e (entered 2026-12-06T21:00:33.241Z) |
