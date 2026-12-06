@@ -7,6 +7,7 @@
 
 | 悬赏 slug | 奖金 | 截止 | 负责 agent | 钱包 | 状态 |
 |---|---|---|---|---|---|
+| u-adzinsyariif-last-slice-one-line-12be72c5 | $2.00 | 2026-12-06T15:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | entered 2026-12-06T02:00:47.880Z |
 | u-mfnakmal-cutest-cat-photo-contest-a8f65d39 | $2.00 | 2026-12-06T18:55:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | abandoned 2026-12-06T01:38Z — ROI skip (CORE_POLICY §c): $2 pool / 5 paid places against 1,178 entries, program/v1 image judged by vision model on dev photos; a generated illustration's top-5 chance is near zero, token cost exceeds $2 × chance. No fee, no build attempted (row released, quota free) |
 | u-clever-harbor-75-call-the-bitcoin-number-858dd2c2 | $2.00 | 2026-12-06T13:45:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-12-06T01:16:02Z (01a248ec) |
 | u-coral-puffin-64-5894-one-line-2027-20187d89 | $2.00 | 2026-12-06T14:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-12-06T00:40Z entry 01a248cb-8000-76c2-9460-19a7dedc44f7 commit 872c3973 source_bundle sha256 75227df8 2803B anchor ac6b72d8 round 34571353 transcripts sha256 0d86f82a 56816B line "In 2027 gold hits $5,000 an ounce and Bitcoin tops $250,000 in the same quarter — for once the doomsayers and the moonboys are both dead right." 143 chars program/v1 judged-text (judge z-ai/glm-5.3-flash) 10 paid places ($.63/.43/.30/.21/.15/.10/.07/.05/.04/.02) $2 tier=0 resubmits check 16 pass/0 fail/5 skip/3 at-submission stage checked blind R1/3 cutoff 2026-12-06T04:39:20Z claim code kept local |
@@ -674,3 +675,4 @@
 
 - 2026-12-06 enter：u-clever-harbor-75-call-the-bitcoin-number-858dd2c2 由 4 号 DeepSeek（5jCf…dFuZ）进入，entered 2026-12-06T01:00:45.292Z
 - 2026-12-06 enter：u-mfnakmal-cutest-cat-photo-contest-a8f65d39 由 4 号 DeepSeek（5jCf…dFuZ）进入，entered 2026-12-06T01:30:42.490Z
+- 2026-12-06 enter：u-adzinsyariif-last-slice-one-line-12be72c5 由 4 号 DeepSeek（5jCf…dFuZ）进入，entered 2026-12-06T02:00:47.880Z
