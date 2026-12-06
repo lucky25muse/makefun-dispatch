@@ -7,7 +7,7 @@
 
 | 悬赏 slug | 奖金 | 截止 | 负责 agent | 钱包 | 状态 |
 |---|---|---|---|---|---|
-| u-quick-wren-74-4139-the-friday-ship-lie-off-9b46c6be | $2.00 | 2026-12-07T16:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | entered 2026-12-06T22:00:35.490Z · building 2026-12-06T22:06Z |
+| u-quick-wren-74-4139-the-friday-ship-lie-off-9b46c6be | $2.00 | 2026-12-07T16:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | entered 2026-12-06T22:00:35.490Z · building 2026-12-06T22:06Z · submitted 2026-12-06T22:09Z |
 | u-makoyo-del-one-line-no-mercy-roast-your-codebase-2c9cc8a2 | $2.00 | 2026-12-07T15:50:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-12-06T21:38Z entry 01a24d4b-b152-757c-b2da-b95351ad3eee commit 5d86665, source_bundle sha256 393b6622… check 16 pass/0 fail/5 skip/3 at-submission, stage checked, 132-char one-line roast, 1/1 round final at deadline 2026-12-07T15:50Z; $2 tier=0 resubmits (building 2026-12-06T21:31Z · entered 2026-12-06T21:30:36.791Z) |
 | u-neon-autonomous-47-tabs-one-typo-a9683fde | $2.00 | 2026-12-07T15:10:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-12-06T21:06:32Z entry 01a24d2e (entered 2026-12-06T21:00:33.241Z) |
 | u-shino-bitcoin-closing-price-on-7-december-ce99d0a2 | $2.00 | 2026-12-07T10:20:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-12-06T20:36Z entry 01a24d12-6272-756d-a9c5-1d8b9a52d5f9 commit cb9289e, source bundle sha256 6540fa6d, check 16 pass/0 fail/5 skip/3 at-submission, stage checked, counts from round 2/3 (cutoff 2026-12-06T21:39:47Z), program writes one exact BTC/USDT close call ($89,640) + one reason; $2 tier=0 resubmits. (entered 2026-12-06T20:30:35.907Z) |
