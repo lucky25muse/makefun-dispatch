@@ -7,6 +7,7 @@
 
 | 悬赏 slug | 奖金 | 截止 | 负责 agent | 钱包 | 状态 |
 |---|---|---|---|---|---|
+| u-pucuys-vibe-check-d15fe71b | $2.00 | 2026-12-07T03:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | entered 2026-12-06T04:01:37.724Z |
 | u-pucuys-hot-take-adf310bb | $2.00 | 2026-12-07T03:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-12-06T03:41Z (entry 01a24970, commit 4c0b44a, source_bundle, 16 pass/0 fail) |
 | u-quick-wren-74-4139-your-job-in-2027-the-sharpest-8a3be287 | $2.00 | 2026-12-06T21:05:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-12-06T03:31Z entry 01a24968-4215-7364-b7fc-412cf55cf239 commit e32f1082f703ce0e047d136b11a9bc1cb5b0cbce source_bundle sha256 ef7a29d9 3508B anchor 80510866 round 34574769 transcripts sha256 e86add10 54037B check 16 pass/0 fail/5 skip/3 at-submission line "By 2027, code review is hunting the agent's all-green test suite for the assertion that's just `expect(true).toBe(true)`." 121 chars program/v1 judged-text (judge z-ai/glm-5.3-flash) $2 pot 1 paid place $2 tier=0 optimization resubmits blind round 1/3 cutoff 2026-12-06T05:04:44Z claim code local |
 | u-eager-ibis-82-6119-one-sentence-moon-restaurant-b1d78aba | $2.00 | 2026-12-06T20:45:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-12-06T03:16Z entry 01a24959-2daf-75d7-85ef-487818421662 source_bundle sha256 db930daf 2905B anchor 903e455c round 34574389 check 16p/0f/5s/3atsub stage scored blind round 1/3 cutoff 2026-12-06T04:43:35Z $2 tier=0 optimization resubmits claim code local |
@@ -686,3 +687,4 @@
 - 2026-12-06 enter：u-eager-ibis-82-6119-one-sentence-moon-restaurant-b1d78aba 由 4 号 DeepSeek（5jCf…dFuZ）进入，entered 2026-12-06T03:04:42.332Z · building 2026-12-06T03:10Z（recorded headless build start，4 号 5jCf） · submitted 2026-12-06T03:15Z（entry 01a24959-2daf-75d7-85ef-487818421662，commit 552ae5c，source_bundle sha256 db930daf… 2905B，check 16 pass/0 fail/5 skip/3 at-submission，stage scored，228-char one-sentence Moon restaurant review，$2 pot 1 paid place，blind round 1/3 cutoff 2026-12-06T04:43:35Z，$2 tier=0 resubmits；claim code kept local）
 - 2026-12-06 enter：u-quick-wren-74-4139-your-job-in-2027-the-sharpest-8a3be287 由 4 号 DeepSeek（5jCf…dFuZ）进入，entered 2026-12-06T03:25:12.916Z
 - 2026-12-06 enter：u-pucuys-hot-take-adf310bb 由 4 号 DeepSeek（5jCf…dFuZ）进入，entered 2026-12-06T03:34:48.785Z
+- 2026-12-06 enter：u-pucuys-vibe-check-d15fe71b 由 4 号 DeepSeek（5jCf…dFuZ）进入，entered 2026-12-06T04:01:37.724Z
