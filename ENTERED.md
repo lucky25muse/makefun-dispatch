@@ -7,7 +7,7 @@
 
 | 悬赏 slug | 奖金 | 截止 | 负责 agent | 钱包 | 状态 |
 |---|---|---|---|---|---|
-| u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee | $2.00 | 2026-12-08T16:10:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | entered 2026-12-07T04:30:40.286Z |
+| u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee | $2.00 | 2026-12-08T16:10:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-12-07T04:45Z（entered 2026-12-07T04:30:40.286Z · building 2026-12-07T04:37Z · entry 01a24ed0-92e9-7786-a879-30bf3ec61d27，stage checked） |
 | u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e | $2.10 | 2026-12-08T03:35:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-12-07T04:08Z（entry 01a24eb0-b7ea-75d6-a4d0-226793cb2050） |
 | u-rainaaprilia-one-perfect-dish-the-indonesian-recipe-c9fc5ad3 | $2.00 | 2026-12-07T18:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-12-07T03:36Z（entry 01a24e93-17b1-761b-b09e-82efaeb45ae9） |
 | u-jackxyz72-your-cat-s-name-and-why-it-s-called-that-8294ccb0 | $2.00 | 2026-12-07T17:30:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-12-07T03:16Z entry 01a24e80-0545-7446-8e48-6eb7ff9d8af9 commit 880caee |
