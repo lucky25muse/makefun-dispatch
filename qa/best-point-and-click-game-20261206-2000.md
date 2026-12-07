@@ -3,8 +3,8 @@ slug: best-point-and-click-game-20261206-2000
 repository: lucky25muse/best-point-and-click-game-20261206-2000
 repo_url: https://github.com/lucky25muse/best-point-and-click-game-20261206-2000
 reviewed_commit: 8b4ada39e8760b6d65058e4c1f7f9c5b7e92e044
-reviewed_at: 2026-12-07T00:20:00Z
-reviewed_round: "First review; dev phase ends 2026-12-07T20:00Z, 4 blind rounds (02/08/14/20Z) none judged yet, board hidden"
+reviewed_at: 2026-12-07T23:10:00Z
+reviewed_round: "Final result posted: rank 7529/13802 overall, prize_rank null (no prize), status finished; board scores visible, metrics withheld"
 verdict: HOLD
 ---
 
@@ -27,6 +27,6 @@ No blocker found. The hand-in builds clean under its own sealed gate, is byte-de
 
 ## Notes (not blockers)
 
+- **Final outcome (2026-12-08).** Board now visible: **rank 7529/13,802 overall**, `prize_rank: null` — no prize placement, entry `finished`. No validity or compliance issue surfaced by grading; result is an engagement/quality outcome, not a QA defect. Resubmit budget moot (bounty closed).
 - **No local kit.** No point-and-click kit in the workspace, so no independent `grade-local`; the vendored lib's self-gate is the strongest available local check.
-- **Blind rounds.** Rank/score invisible to everyone until results publish (`judged: 0`, board hidden); first judging at 2026-12-07T02:00Z.
 - **Originality.** Story, art (all canvas-drawn) and copy read as original work; no third-party assets present.
