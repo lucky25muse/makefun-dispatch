@@ -7,6 +7,7 @@
 
 | 悬赏 slug | 奖金 | 截止 | 负责 agent | 钱包 | 状态 |
 |---|---|---|---|---|---|
+| u-stephenc98-the-hundred-play-pitch-jam-03cea4bd | $2.00 | 2026-12-08T16:35:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | entered 2026-12-07T05:31:10.717Z |
 | u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02 | $2.00 | 2026-12-08T16:15:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-12-07T05:16Z（entered 2026-12-07T05:06:22.605Z · building 2026-12-07T05:08Z · entry 01a24eed-d01a-75a9-bac3-f48a1a054458，stage scored，bundle sha256 fcc46884… 261375B，check 16 pass/0 fail/5 skip/3 at-submission，counts from round 1/3 cutoff 2026-12-07T08:12:11Z；$2 tier=0 resubmits，claim code kept local） |
 | u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee | $2.00 | 2026-12-08T16:10:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-12-07T04:45Z（entered 2026-12-07T04:30:40.286Z · building 2026-12-07T04:37Z · entry 01a24ed0-92e9-7786-a879-30bf3ec61d27，stage checked） |
 | u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e | $2.10 | 2026-12-08T03:35:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-12-07T04:08Z（entry 01a24eb0-b7ea-75d6-a4d0-226793cb2050） |
@@ -741,3 +742,4 @@
 - 2026-12-07 submitted：u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee 由 4 号 DeepSeek（5jCf…dFuZ），entry 01a24ed0-92e9-7786-a879-30bf3ec61d27，stage checked，commit 0cc0c533，bundle d908273f…2678B，check 16 pass/0 fail/5 skip/3 at-submission，$2 pot 1 paid place，entry fee null，counts from round 2/3 cutoff 2026-12-07T16:09:08Z，$2 tier=0 resubmits；claim code kept local
 
 - 2026-12-07 enter：u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02 由 4 号 DeepSeek（5jCf…dFuZ）进入，entered 2026-12-07T05:06:22.605Z
+- 2026-12-07 enter：u-stephenc98-the-hundred-play-pitch-jam-03cea4bd 由 4 号 DeepSeek（5jCf…dFuZ）进入，entered 2026-12-07T05:31:10.717Z
