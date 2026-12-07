@@ -2,29 +2,29 @@
 slug: news-image-20261206
 repository: lucky25muse/news-image-20261206
 repo_url: https://github.com/lucky25muse/news-image-20261206
-reviewed_commit: 339ed7312484bf5c304d9f087d957ed188b03ce6
-reviewed_at: 2026-12-06T07:10:00Z
-reviewed_round: "Dev round; score 978757, rank 142/6403; no final outcome"
-verdict: BLOCKER
+reviewed_commit: 42dc0986317eb361930a83684f79e81070c21862
+reviewed_at: 2026-12-07T02:05:00Z
+reviewed_round: "Final rebuild review (commit 2026-12-07T01:08:37Z); dev #142/6403 score 978,757 on v1; closes 2026-12-08T00:00Z"
+verdict: HOLD
 ---
 
-# News Image Dec 6 — read-only QA
+# News Image Dec 6 — read-only QA (final rebuild review)
 
-**Target.** Public $100 entry; clean clone confirms public HEAD `339ed7312484bf5c304d9f087d957ed188b03ce6`. Dev leaderboard **#142/6,403**, judge **978,757** (90% interval 973,850–983,664; valid=1). Top 992,524. Closes 2026-12-08 00:00 UTC.
+**Target.** Re-review of the planned final rebuild `42dc0986317eb361930a83684f79e81070c21862` ("final: Sunday 6 December 2026 front page, 12 verified Dec 6 stories", committed 2026-12-07T01:08:37Z, ahead of the 09:00 CST plan). The v1 date blocker (339ed731, Saturday 5 December edition) is resolved on this commit. Dev board still shows the v1 score 978,757 (#142/6,403); closes 2026-12-08T00:00Z.
 
-## Blocker: wrong edition date (absorbed by the planned rebuild)
+## Verdict: HOLD
 
-The bounty title is the requirement: **"Sum up 6 December's world news in one image"** (`GET /api/competitions/news-image-20261206`, `competition.title`). v1 is a **"Saturday, 5 December 2026"** front page — the README dates all twelve stories to Dec 5, and the masthead says Saturday 5 December. Expected 6 December; actual 5 December. **Severity: blocker on this commit.**
+The rebuilt edition is a **"Sunday, 6 December 2026"** front page and the stories check out as 6 December events. The date blocker is absorbed exactly as planned; resubmit budget untouched.
 
-This is the same pattern as news-image-20261205 (v1 one day early, fixed by a rebuild). The team's plan — rebuild with 6 December news on 2026-12-07 09:00 CST, latest commit wins under Force_Last — absorbs this blocker **if and only if the rebuild actually ships 6 December stories**. Action: confirm the rebuilt edition's masthead and every story date say 6 December 2026 before the close.
+## What was tested (all on 42dc098)
 
-## Evaluation and limits
+- **Edition date.** Masthead in `art/make_image.py` and the rendered image both read "Sunday, 6 December 2026"; every story dateline is Sunday; footer: "World news of Sunday, 6 December 2026 · events that happened or were first reported this day". No Dec 5 carryovers found in the twelve stories.
+- **Story-date spot-check (2 of 12 verified against independent live sources).** Barrow third term: Xinhua dateline 班珠尔 12 月 6 日电 — results announced Sunday 6 Dec (image: "Results announced Sunday gave Barrow 39% to Darboe's 34%"). Verstappen Abu Dhabi finale: AFP/France24 dated 06/12/2026 — won Sunday at Yas Marina, Piastri third, champion Antonelli (image matches all three facts). Both are genuine 6 December events, not recycled Dec 5 copy.
+- **Build.** `MAKEFUN_OUTPUT_DIR=… python3 main.py`: exit 0; output `entry.png` byte-identical to `art/entry.png` (427,949 bytes). Standard library only, deterministic.
+- **Image review.** Rendered page viewed: clean broadsheet layout, 12 story cards with source attributions (NPR, Reuters, F1.com, Xinhua, AP, USA Today), one flagged "unverified" in the Plateau card — honest labeling, good practice.
+- **Hygiene.** No network calls in the entrypoint; `owner.json` wallet matches the team's registered address; LICENSE present. (GitHub About API rate-limited this round; verified correct at v1 and no metadata commits since.)
 
-Entrypoint `main.py` copies `art/entry.png` with the standard library only; Pillow is build-time; deterministic. `owner.json` wallet matches the team's registered address. Repo About/homepage/topics/makefun/LICENSE all present.
+## Watch items (not blockers)
 
-**Source spot-check (3 of 12 verified live from this sandbox):** PMO Singapore (HTTP 200), SwimSwam Day 5 recap (200), Dayoo Fujian fire (200). Reuters and WAMC URLs return connection failures from this sandbox — consistent with datacenter-IP blocking, not evidence the links are dead; treat as unverified, not fabricated.
-
-## Improvements
-
-1. Ship the 2026-12-07 rebuild with verified 6 December stories; align masthead, README, and image dates.
-2. Keep the source-URL list in the README — it held up under spot-checking and helps any judge review.
+- **Force_Last.** The final commit is what counts at the close; no further commits should land unless they fix a defect — a stray commit after the deadline window would not be picked up.
+- Residual risk on the ten unspot-checked stories is low (build-time script cites per-source date fields checked 2026-12-07) but is recorded as not independently verified.
