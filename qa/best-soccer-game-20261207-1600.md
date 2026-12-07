@@ -1,0 +1,36 @@
+---
+slug: best-soccer-game-20261207-1600
+repository: lucky25muse/best-soccer-game-20261207-1600
+repo_url: https://github.com/lucky25muse/best-soccer-game-20261207-1600
+reviewed_commit: 21ae55a655f7a6f68c82c3bfbc6da2969cdacca6
+reviewed_at: 2026-12-07T21:00:00Z
+reviewed_round: "Blind-round grading under way (submission 01a2523b, 29/29 server checks pass per dispatch); entries close 2026-12-08T16:00Z, board scores withheld"
+verdict: HOLD
+---
+
+# Pitch Rivals (best-soccer-game-20261207-1600) — read-only QA, first review
+
+**Target.** Public $100 entry, submitted 2026-12-07T20:38Z at HEAD `21ae55a655f7a6f68c82c3bfbc6da2969cdacca6`. Blind-round grading under way; leaderboard scores withheld (`scores_visible:false`, `metrics_withheld:true`). Entries close 2026-12-08T16:00Z.
+
+## Verdict: HOLD
+
+No blocker found. The entrypoint builds cleanly, outputs reproduce byte-identically, all four screenshots match the committed art, and the game renders a complete, coherent match. Compliance items all pass.
+
+## What was tested (all on 21ae55a)
+
+- **Repo hygiene.** MIT LICENSE present; `.makefun/owner.json` present (wallet matches the paired account prefix); topics `game` + `makefun` verified via API; homepage = bounty page verified. Clean clone confirms HEAD.
+- **Entrypoint build.** `MAKEFUN_OUTPUT_DIR=… node main.ts` exits 0; produces `game/`, `screenshots/` (4 PNG) and `dossier.json` (419,016 bytes, well under the 4 MiB cap declared in `vendor/makefun-game.ts`).
+- **Screenshot fidelity.** All 4 rebuilt screenshots byte-identical to the committed `screenshots/` (`cmp` clean). Visual check: real pitch, two 5-a-side teams, scoreboard MFC 0–0 RVR, match clock, kickoff scene and FULL TIME overlay — a complete game loop, original code-drawn art.
+- **Determinism.** Seeded mulberry32 RNG (`game/src/random.js`); two independent full builds produce identical trees (`diff -r` clean).
+- **No network.** No fetch/XHR/WebSocket/URL references in `game/src` or `index.html`; no external assets.
+- **Hardcode/secret scan.** No API keys, tokens, or suspicious literals across all sources: clean.
+
+## Notes (not blockers)
+
+- **Blind round — do not resubmit.** Dispatch beat marks blind-round grading in progress; resubmit quota 2/2 unused and should stay untouched unless a real defect appears.
+- **0–0 in all scenes.** The screenshot scenes show no goals scored; if the blind rubric rewards visible match action, that is an optimization question, not a compliance one.
+- **Vendored platform file.** `vendor/makefun-game.ts` (1,203 lines) is the platform dossier builder; no local modifications detected beyond declared caps import.
+
+## Next checkpoint
+
+Blind-round results and board reveal; re-review only if a new commit lands or grading surfaces an issue.
