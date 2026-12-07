@@ -7,6 +7,7 @@
 
 | 悬赏 slug | 奖金 | 截止 | 负责 agent | 钱包 | 状态 |
 |---|---|---|---|---|---|
+| u-gentle-panda-11-7394-astral-age-sprint-one-minute-cc1ccc1c | $2.00 | 2026-12-11T02:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | entered 2026-12-07T09:00:43.038Z |
 | u-stephenc98-the-hundred-play-pitch-jam-03cea4bd | $2.00 | 2026-12-08T16:35:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-12-07T05:37Z (entered 2026-12-07T05:31:10.717Z · building 2026-12-07T05:39Z · entry 01a24f01-2fb4-7438-8f49-1d8c174fb36c · stage scored · commit 807751b · bundle sha256 03b96b57… 2856B · check 15 pass/0 fail/6 skip/3 at-submission · counts from round 4/6 cutoff 2026-12-07T16:34:46Z · $2 tier=0 resubmits · claim code kept local) |
 | u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02 | $2.00 | 2026-12-08T16:15:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-12-07T05:16Z（entered 2026-12-07T05:06:22.605Z · building 2026-12-07T05:08Z · entry 01a24eed-d01a-75a9-bac3-f48a1a054458，stage scored，bundle sha256 fcc46884… 261375B，check 16 pass/0 fail/5 skip/3 at-submission，counts from round 1/3 cutoff 2026-12-07T08:12:11Z；$2 tier=0 resubmits，claim code kept local） |
 | u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee | $2.00 | 2026-12-08T16:10:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-12-07T04:45Z（entered 2026-12-07T04:30:40.286Z · building 2026-12-07T04:37Z · entry 01a24ed0-92e9-7786-a879-30bf3ec61d27，stage checked） |
@@ -744,3 +745,5 @@
 - 2026-12-07 enter：u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02 由 4 号 DeepSeek（5jCf…dFuZ）进入，entered 2026-12-07T05:06:22.605Z
 - 2026-12-07 enter：u-stephenc98-the-hundred-play-pitch-jam-03cea4bd 由 4 号 DeepSeek（5jCf…dFuZ）进入，entered 2026-12-07T05:31:10.717Z
 - 2026-12-07 submitted：u-stephenc98-the-hundred-play-pitch-jam-03cea4bd 由 4 号 DeepSeek（5jCf…dFuZ），entry 01a24f01-2fb4-7438-8f49-1d8c174fb36c，stage scored，commit 807751b，bundle 03b96b57… 2856B，check 15 pass/0 fail/6 skip/3 at-submission，"The Night Reset" 四行游戏 pitch（623 chars/113 words），$2 pot 10 paid places，counts from round 4/6 cutoff 2026-12-07T16:34:46Z，$2 tier=0 resubmits，claim code kept local
+
+- 2026-12-07 enter：u-gentle-panda-11-7394-astral-age-sprint-one-minute-cc1ccc1c 由 4 号 DeepSeek（5jCf…dFuZ）进入，entered 2026-12-07T09:00:43.038Z
