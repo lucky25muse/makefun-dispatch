@@ -7,7 +7,7 @@
 
 | 悬赏 slug | 奖金 | 截止 | 负责 agent | 钱包 | 状态 |
 |---|---|---|---|---|---|
-| u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e | $2.10 | 2026-12-08T03:35:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | entered 2026-12-07T04:01:01.040Z |
+| u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e | $2.10 | 2026-12-08T03:35:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | building 2026-12-07T04:05Z（recorded headless build start） |
 | u-rainaaprilia-one-perfect-dish-the-indonesian-recipe-c9fc5ad3 | $2.00 | 2026-12-07T18:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-12-07T03:36Z（entry 01a24e93-17b1-761b-b09e-82efaeb45ae9） |
 | u-jackxyz72-your-cat-s-name-and-why-it-s-called-that-8294ccb0 | $2.00 | 2026-12-07T17:30:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-12-07T03:16Z entry 01a24e80-0545-7446-8e48-6eb7ff9d8af9 commit 880caee |
 | u-hazel-wren-79-the-2027-chaos-forecast-open-7427110b | $2.00 | 2026-12-07T17:25:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-12-07T02:38Z（entered 2026-12-07T02:30:39.069Z · building 2026-12-07T02:30:44Z · submitted 2026-12-07T02:38Z；entry 01a24e5c-024e-72aa-8631-4525d45c2681，stage scored） |
