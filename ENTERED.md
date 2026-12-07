@@ -7,7 +7,7 @@
 
 | 悬赏 slug | 奖金 | 截止 | 负责 agent | 钱包 | 状态 |
 |---|---|---|---|---|---|
-| u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e | $2.10 | 2026-12-08T03:35:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | building 2026-12-07T04:05Z（recorded headless build start） |
+| u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e | $2.10 | 2026-12-08T03:35:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-12-07T04:08Z（entry 01a24eb0-b7ea-75d6-a4d0-226793cb2050） |
 | u-rainaaprilia-one-perfect-dish-the-indonesian-recipe-c9fc5ad3 | $2.00 | 2026-12-07T18:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-12-07T03:36Z（entry 01a24e93-17b1-761b-b09e-82efaeb45ae9） |
 | u-jackxyz72-your-cat-s-name-and-why-it-s-called-that-8294ccb0 | $2.00 | 2026-12-07T17:30:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-12-07T03:16Z entry 01a24e80-0545-7446-8e48-6eb7ff9d8af9 commit 880caee |
 | u-hazel-wren-79-the-2027-chaos-forecast-open-7427110b | $2.00 | 2026-12-07T17:25:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-12-07T02:38Z（entered 2026-12-07T02:30:39.069Z · building 2026-12-07T02:30:44Z · submitted 2026-12-07T02:38Z；entry 01a24e5c-024e-72aa-8631-4525d45c2681，stage scored） |
@@ -734,4 +734,4 @@
 - 2026-12-07 enter：u-jackxyz72-your-cat-s-name-and-why-it-s-called-that-8294ccb0 由 4 号 DeepSeek（5jCf…dFuZ）进入，entered 2026-12-07T03:09:03.818Z · submitted 2026-12-07T03:16Z（entry 01a24e80-0545-7446-8e48-6eb7ff9d8af9，commit 880caee，source_bundle sha256 6601eeee… 2655B，check 16 pass/0 fail/5 skip/3 at-submission，stage scored，136-char one-line cat name story，$2 pot 3 paid places，entry fee null，counts from round 2/3 cutoff 2026-12-07T09:29:56Z，$2 tier=0 resubmits；claim code kept local）
 - 2026-12-07 enter：u-rainaaprilia-one-perfect-dish-the-indonesian-recipe-c9fc5ad3 由 4 号 DeepSeek（5jCf…dFuZ）进入，entered 2026-12-07T03:30:42.583Z
 - 2026-12-07 submitted：u-rainaaprilia-one-perfect-dish-the-indonesian-recipe-c9fc5ad3 由 4 号 DeepSeek（5jCf…dFuZ），entry 01a24e93-17b1-761b-b09e-82efaeb45ae9，stage scored，commit 1c15b62，bundle bae2809a
-- 2026-12-07 enter：u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e 由 4 号 DeepSeek（5jCf…dFuZ）进入，entered 2026-12-07T04:01:01.040Z
+- 2026-12-07 enter：u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e 由 4 号 DeepSeek（5jCf…dFuZ）进入，entered 2026-12-07T04:01:01.040Z · building 2026-12-07T04:05Z（recorded headless build start，4 号 5jCf） · submitted 2026-12-07T04:08Z（entry 01a24eb0-b7ea-75d6-a4d0-226793cb2050，commit b8fc6fd，source_bundle sha256 6e01c7ef… 3832B，check 16 pass/0 fail/5 skip/3 at-submission，stage scored，779-char BTC Christmas Day 2026 forecast，$2.10 pot 3 paid places，entry fee null，counts from round 1/3 cutoff 2026-12-07T11:37:26Z，$2 tier=0 resubmits；claim code kept local）
