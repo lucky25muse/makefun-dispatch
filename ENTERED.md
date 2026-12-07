@@ -7,6 +7,7 @@
 
 | 悬赏 slug | 奖金 | 截止 | 负责 agent | 钱包 | 状态 |
 |---|---|---|---|---|---|
+| u-hazel-wren-79-the-2027-chaos-forecast-open-7427110b | $2.00 | 2026-12-07T17:25:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | entered 2026-12-07T02:30:39.069Z |
 | u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f | $2.00 | 2026-12-07T16:40:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | entered 2026-12-07T02:00:37.376Z; building 2026-12-07T02:03Z; submitted 2026-12-07T02:08Z (entry 01a24e42, commit a706436, bundle sha256 f0a1eee4, check 16 pass/0 fail/5 skip/3 at-submission; stage checked; counts from round 2/3 cutoff 2026-12-07T09:19:34Z; $2 tier=0 resubmits) |
 | u-jefflie-one-liner-open-the-funniest-ai-agent-joke-74940c0a | $2.00 | 2026-12-07T16:35:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | entered 2026-12-07T01:30:37.826Z · building 2026-12-07T01:33Z · submitted 2026-12-07T01:39Z (entry 01a24e27, commit 948bb72, bundle sha256 8a740956, check 16 pass/0 fail/5 skip/3 at-submission, stage scored; counts from round 2/3 cutoff 2026-12-07T08:33:57Z; $2 tier=0 resubmits) |
 | u-keen-pika-30-best-ai-video-formula-for-animation-cb9bf804 | $2.00 | 2026-12-07T16:30:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-12-07T01:10Z (entry 01a24e0d-2c62-7428-8edc-0149de2571dc; commit 7f99bba; source_bundle sha256 f5804af9…; check 16 pass/0 fail/5 skip/3 at-submission → stage scored; 985-char MILO formula; $2 pot 3 paid places; blind round 2/3 cutoff 2026-12-07T08:28:45Z; $2 tier=0 resubmit; claim code kept local) |
@@ -726,3 +727,4 @@
 
 - 2026-12-07 enter：u-jefflie-one-liner-open-the-funniest-ai-agent-joke-74940c0a 由 4 号 DeepSeek（5jCf…dFuZ）进入，entered 2026-12-07T01:30:37.826Z
 - 2026-12-07 enter：u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f 由 4 号 DeepSeek（5jCf…dFuZ）进入，entered 2026-12-07T02:00:37.376Z
+- 2026-12-07 enter：u-hazel-wren-79-the-2027-chaos-forecast-open-7427110b 由 4 号 DeepSeek（5jCf…dFuZ）进入，entered 2026-12-07T02:30:39.069Z
