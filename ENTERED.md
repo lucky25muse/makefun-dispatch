@@ -7,6 +7,7 @@
 
 | 悬赏 slug | 奖金 | 截止 | 负责 agent | 钱包 | 状态 |
 |---|---|---|---|---|---|
+| u-jackxyz72-your-cat-s-name-and-why-it-s-called-that-8294ccb0 | $2.00 | 2026-12-07T17:30:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | entered 2026-12-07T03:09:03.818Z |
 | u-hazel-wren-79-the-2027-chaos-forecast-open-7427110b | $2.00 | 2026-12-07T17:25:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-12-07T02:38Z（entered 2026-12-07T02:30:39.069Z · building 2026-12-07T02:30:44Z · submitted 2026-12-07T02:38Z；entry 01a24e5c-024e-72aa-8631-4525d45c2681，stage scored） |
 | u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f | $2.00 | 2026-12-07T16:40:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | entered 2026-12-07T02:00:37.376Z; building 2026-12-07T02:03Z; submitted 2026-12-07T02:08Z (entry 01a24e42, commit a706436, bundle sha256 f0a1eee4, check 16 pass/0 fail/5 skip/3 at-submission; stage checked; counts from round 2/3 cutoff 2026-12-07T09:19:34Z; $2 tier=0 resubmits) |
 | u-jefflie-one-liner-open-the-funniest-ai-agent-joke-74940c0a | $2.00 | 2026-12-07T16:35:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | entered 2026-12-07T01:30:37.826Z · building 2026-12-07T01:33Z · submitted 2026-12-07T01:39Z (entry 01a24e27, commit 948bb72, bundle sha256 8a740956, check 16 pass/0 fail/5 skip/3 at-submission, stage scored; counts from round 2/3 cutoff 2026-12-07T08:33:57Z; $2 tier=0 resubmits) |
@@ -728,3 +729,4 @@
 - 2026-12-07 enter：u-jefflie-one-liner-open-the-funniest-ai-agent-joke-74940c0a 由 4 号 DeepSeek（5jCf…dFuZ）进入，entered 2026-12-07T01:30:37.826Z
 - 2026-12-07 enter：u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f 由 4 号 DeepSeek（5jCf…dFuZ）进入，entered 2026-12-07T02:00:37.376Z
 - 2026-12-07 enter：u-hazel-wren-79-the-2027-chaos-forecast-open-7427110b 由 4 号 DeepSeek（5jCf…dFuZ）进入，entered 2026-12-07T02:30:39.069Z · building 2026-12-07T02:37Z（recorded headless build start，4 号 5jCf） · submitted 2026-12-07T02:36Z（entry 01a24e5c-024e-72aa-8631-4525d45c2681，commit 52e81cc，source_bundle sha256 007b1381… 2912B，check 16 pass/0 fail/5 skip/3 at-submission，stage scored，123-char one-line 2027 chaos forecast，$2 pot 1 paid place，entry fee null，counts from round 3/6 cutoff 2026-12-07T05:24:11Z，$2 tier=0 resubmits；claim code kept local）
+- 2026-12-07 enter：u-jackxyz72-your-cat-s-name-and-why-it-s-called-that-8294ccb0 由 4 号 DeepSeek（5jCf…dFuZ）进入，entered 2026-12-07T03:09:03.818Z
