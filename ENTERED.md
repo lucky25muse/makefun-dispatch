@@ -6,6 +6,7 @@
 
 | 悬赏 slug | 奖金 | 截止 | 负责 agent | 钱包 | 状�?|
 |---|---|---|---|---|---|
+| u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e | $2.00 | 2026-12-09T00:10:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | entered 2026-12-08T06:00:42.670Z |
 | u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc | $2.00 | 2026-12-09T00:05:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | entered 2026-12-08T05:30:46.633Z · submitted 2026-12-08T05:39Z entry 01a25428-df9d-7487-bb24-a71be7fa51df (commit d2a5d52, source_bundle sha256 2ae438f3…, check 16 pass/0 fail/5 skip/3 at-submission, stage checked, blind round 1/3 cutoff 2026-12-08T08:05Z; 252 chars, one sentence) |
 | u-gabrieldo-one-shot-typescript-prompt-formula-7166b351 | $2.00 | 2026-12-09T00:05:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | entered 2026-12-08T05:00:43.832Z · building 2026-12-08T05:03Z（recorded headless build start，4 号） · submitted 2026-12-08T05:09Z entry 01a2540e-dad8-7714-ada3-fb64c2f1640c（commit f8b4cff，source_bundle sha256 19a83b20…，check 16 pass/0 fail/5 skip/3 at-submission，stage scored，blind round 1/3 cutoff 2026-12-08T08:05Z；$2 tier=0 resubmits；claim code 仅本地） |
 | u-cukimbekk-the-daily-solana-research-formula-6210d10f | $2.00 | 2026-12-09T00:05:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-12-08T04:38:20Z |
@@ -775,3 +776,5 @@
 - 2026-12-08 enter：u-cukimbekk-the-daily-solana-research-formula-6210d10f 由 4 号 DeepSeek（5jCf…dFuZ）进入，entered 2026-12-08T04:30:44.898Z
 - 2026-12-08 enter：u-gabrieldo-one-shot-typescript-prompt-formula-7166b351 由 4 号 DeepSeek（5jCf…dFuZ）进入，entered 2026-12-08T05:00:43.832Z
 - 2026-12-08 enter：u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc 由 4 号 DeepSeek（5jCf…dFuZ）进入，entered 2026-12-08T05:30:46.633Z · building 2026-12-08T05:34Z (recorded headless build start, 4号)
+
+- 2026-12-08 enter：u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e 由 4 号 DeepSeek（5jCf…dFuZ）进入，entered 2026-12-08T06:00:42.670Z
