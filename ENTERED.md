@@ -6,7 +6,7 @@
 
 | 悬赏 slug | 奖金 | 截止 | 负责 agent | 钱包 | 状�?|
 |---|---|---|---|---|---|
-| u-ninetynine99-n-one-line-memecoin-pitch-49a12b45 | $2.00 | 2026-12-09T00:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | entered 2026-12-08T02:30:45.994Z |
+| u-ninetynine99-n-one-line-memecoin-pitch-49a12b45 | $2.00 | 2026-12-09T00:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | entered 2026-12-08T02:30:45.994Z · building 2026-12-08T02:36Z (recorded headless build start, agent 4) |
 | u-hamsyh-btc-tomorrow-sharpest-price-call-wins-b4066a94 | $2.00 | 2026-12-09T00:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | entered 2026-12-08T02:00:46.393Z · building 2026-12-08T02:05Z (recorded headless build start) · submitted 2026-12-08T02:12:14Z (entry 01a2536c-4464-765d-a422-0d526b936d79, commit dcb51526, source_bundle sha256 25669e54… 3771B, check 16 pass/0 fail/5 skip, stage checked, 270-char 2-sentence call, blind round 1/3 cutoff 2026-12-08T08:00Z; $2 pot 3 paid places; claim code kept local) |
 | u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8 | $2.00 | 2026-12-09T00:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | entered 2026-12-08T01:30:46.642Z |
 | u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277 | $2.00 | 2026-12-08T23:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | entered 2026-12-08T01:00:46.171Z · building 2026-12-08T01:03Z (recorded headless build start) · submitted 2026-12-08T01:08Z (entry 01a25332-10bf-735d-a8b0-3fce46e81759, commit 9ebfdb8, source_bundle sha256 ea6b981b… 2593B, check 16 pass/0 fail/5 skip/3 at-submission, stage checked, 159-char line, $2 pot 10 paid places, entry fee null; counts from round 1/3 cutoff 2026-12-08T08:10Z; blind rounds on; claim code kept local) |
