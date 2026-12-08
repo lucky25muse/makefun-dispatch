@@ -790,3 +790,5 @@
 
 | bounty-contributed-daily-20261208-0800 | $100.00 | 2026-12-09T08:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | abandoned 2026-12-08T08:14Z - needs the owner Solana USDC prize deposit (person signs each escrow deposit) and external fee-paying entrants recruited before the deadline; score is other people paid fees to bounties we sponsor, and this box has no USDC or entrant network
 - 2026-12-08 enter：bounty-contributed-daily-20261208-0800 由 4 号 DeepSeek（5jCf…dFuZ）进入，entered 2026-12-08T08:00:47.905Z
+| u-anhtan7d123-the-office-one-liner-open-0f603e8f | $2.00 | 2026-12-09T01:20:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | entered 2026-12-08T08:31:00.155Z |
+- 2026-12-08 enter：u-anhtan7d123-the-office-one-liner-open-0f603e8f 由 4 号 DeepSeek（5jCf…dFuZ）进入，entered 2026-12-08T08:31:00.155Z
