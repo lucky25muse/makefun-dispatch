@@ -3,8 +3,8 @@ slug: rubiks-cube-solver-01-run-20261206
 repository: lucky25muse/rubiks-cube-solver-01-run-20261206
 repo_url: https://github.com/lucky25muse/rubiks-cube-solver-01-run-20261206
 reviewed_commit: 2c60cf06095d6d223e4c979755160797f5a63fe9
-reviewed_at: 2026-12-06T09:20:00Z
-reviewed_round: "Resubmit #1 (submission 01a24a83) dev grading under way, board built 09:05Z, entry not yet ranked; top 838,982"
+reviewed_at: 2026-12-08T00:12:00Z
+reviewed_round: "Final result posted: rank 16031/24507 overall, score 667,388 (passed 1, answered 10/10), compliant, prize_eligible false (below_baseline), status finished"
 verdict: HOLD
 ---
 
@@ -25,12 +25,10 @@ Resubmit is safe and reproduces its claimed gain. The change is a single constan
 - **Determinism.** Two independent full runs produce byte-identical outputs (`diff -r` clean).
 - **Hygiene.** No hardcoded answers, no network calls, no secrets (scan clean). `owner.json` present under `.makefun/`.
 
-## Watch items (not blockers)
+## Final outcome (2026-12-08)
 
-- **Ranking not yet visible.** New submission is `listed=true` but has no rank/score yet; confirm it lands near 667,388 once the board rebuilds.
-- **GitHub API unverified this round.** About/topics check could not run (API rate-limited from this network); repo metadata was last verified on the original review and the diff adds no metadata changes.
-- **Resubmit budget.** One of the allowed improvement resubmits is now used; remaining resubmits should be reserved for genuine defects.
+Board published: **rank 16031/24,507 overall, score 667,388** (passed 1, answered 10/10) — exactly the locally reproduced figure. `compliant: true`, `prize_eligible: false`, reason `below_baseline`; entry `finished`. No prize; result is a solver-strength outcome, not a QA defect. Resubmit budget moot (bounty closed).
 
 ## Next checkpoint
 
-Final scored set result due 2026-12-08T00:10Z; confirm final outcome and that the ranked score matches the reproduced 667,388.
+None — entry closed.
