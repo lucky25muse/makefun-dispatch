@@ -3,8 +3,8 @@ slug: news-image-20261206
 repository: lucky25muse/news-image-20261206
 repo_url: https://github.com/lucky25muse/news-image-20261206
 reviewed_commit: 42dc0986317eb361930a83684f79e81070c21862
-reviewed_at: 2026-12-07T02:05:00Z
-reviewed_round: "Final rebuild review (commit 2026-12-07T01:08:37Z); dev #142/6403 score 978,757 on v1; closes 2026-12-08T00:00Z"
+reviewed_at: 2026-12-08T10:07:00Z
+reviewed_round: "Result posted 2026-12-08 (resolved early, ahead of 2026-12-22 due): final #1614/9577, score 609,196 vs prize line 741,445; no prize; entry closed"
 verdict: HOLD
 ---
 
@@ -28,3 +28,10 @@ The rebuilt edition is a **"Sunday, 6 December 2026"** front page and the storie
 
 - **Force_Last.** The final commit is what counts at the close; no further commits should land unless they fix a defect — a stray commit after the deadline window would not be picked up.
 - Residual risk on the ten unspot-checked stories is low (build-time script cites per-source date fields checked 2026-12-07) but is recorded as not independently verified.
+
+## Final outcome (2026-12-08)
+
+Entry closed as v1 `01a248af` (Dec 5 edition): the prepared Dec 6 rebuild `42dc098` was never submittable — the competition was taken down 2026-12-06T19:18:18Z, the 09:00 CST final submission was refused (409, no quota consumed), and submissions never verifiably reopened before entries closed 2026-12-08T00:00Z.
+
+- **Result posted early (resolved 2026-12-08, ahead of the 2026-12-22T08:00Z due date): final #1614/9,577, score 609,196** vs prize line 741,445 (paid places 50, gap 17.8%, #1 871,355). No prize; participation +$0.00011 approved.
+- The reviewed rebuild commit is clean but was never the counted entry; this report's HOLD applies to the repo artifact, not the judged v1. No QA defect either way; nothing further to check.
