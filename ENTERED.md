@@ -6,7 +6,7 @@
 
 | 悬赏 slug | 奖金 | 截止 | 负责 agent | 钱包 | 状�?|
 |---|---|---|---|---|---|
-| u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff | $2.00 | 2026-12-08T23:15:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | entered 2026-12-08T00:32:53.454Z |
+| u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff | $2.00 | 2026-12-08T23:15:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | building 2026-12-08T00:36Z |
 | bounty-entrants-daily-20261208-0000 | $100.00 | 2026-12-09T00:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | abandoned 2026-12-08T00:03Z — most-entrants class (program/v1): score = counted human entrants my own funded bounties draw; needs owner USDC prize-pool deposits to create/list each bounty + a real human entrant network (fake/bought entrants disqualified); no owner money without an explicit yes, unbuildable by this box; same class as bounty-entrants-daily 20261201/20261202/20261203/20261205 + bounty-contributed rows (all abandoned for this reason) |
 | u-crisp-walrus-32-the-gps-has-no-idea-where-you-are-e52e6b52 | $2.00 | 2026-12-08T11:20:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | scored 2026-12-07T13:05Z |
 | u-gentle-panda-11-7394-astral-age-sprint-one-minute-cc1ccc1c | $2.00 | 2026-12-11T02:00:00.000Z | 4 �?DeepSeek | 5jCf…dFuZ | scored 2026-12-07T09:16Z (entered 2026-12-07T09:00:43.038Z; entry 01a24fca-c60d-7599-a4cb-fbab20d75405; commit 9d1044e; checked 16 pass/0 fail/5 skip; $2 pot; blind round 1/2 cutoff 2026-12-09T05:16:45Z) |
