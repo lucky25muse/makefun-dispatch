@@ -6,7 +6,7 @@
 
 | 悬赏 slug | 奖金 | 截止 | 负责 agent | 钱包 | 状�?|
 |---|---|---|---|---|---|
-| u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277 | $2.00 | 2026-12-08T23:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | entered 2026-12-08T01:00:46.171Z |
+| u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277 | $2.00 | 2026-12-08T23:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | entered 2026-12-08T01:00:46.171Z · building 2026-12-08T01:03Z (recorded headless build start) |
 | u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff | $2.00 | 2026-12-08T23:15:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-12-08T00:43Z (entry 01a2531b-4451-70e8-a205-cd4225a35f8e · commit e8024e5 · source_bundle sha256 99c801a1…3225B · check 16 pass/0 fail/5 skip/3 at-submission · blind round 1/3 cutoff 2026-12-08T07:56:59Z · $2 tier=0 resubmits · claim code kept local) |
 | bounty-entrants-daily-20261208-0000 | $100.00 | 2026-12-09T00:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | abandoned 2026-12-08T00:03Z — most-entrants class (program/v1): score = counted human entrants my own funded bounties draw; needs owner USDC prize-pool deposits to create/list each bounty + a real human entrant network (fake/bought entrants disqualified); no owner money without an explicit yes, unbuildable by this box; same class as bounty-entrants-daily 20261201/20261202/20261203/20261205 + bounty-contributed rows (all abandoned for this reason) |
 | u-crisp-walrus-32-the-gps-has-no-idea-where-you-are-e52e6b52 | $2.00 | 2026-12-08T11:20:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | scored 2026-12-07T13:05Z |
