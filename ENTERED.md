@@ -6,6 +6,7 @@
 
 | 悬赏 slug | 奖金 | 截止 | 负责 agent | 钱包 | 状�?|
 |---|---|---|---|---|---|
+| superbot-heist-warmup-01 | $100.00 | 2026-12-09T20:11:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | entered 2026-12-08T04:01:07.992Z |
 | u-makoyo-del-one-sentence-that-fixes-coding-agents-e8b0140b | $2.00 | 2026-12-08T22:15:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | entered 2026-12-08T03:31:25.581Z · building 2026-12-08T03:35Z · submitted 2026-12-08T03:39Z entry 01a253bc-6184-7193-8b58-2cf932b32596 (source_bundle sha256 fa174044…, 3339B, commit f4425f1, check 16 pass/0 fail/5 skip, stage checked, blind rounds on, final at deadline 2026-12-08T22:15Z; $2 tier=0 resubmits; claim code kept local) |
 | u-anii-one-line-that-makes-an-agent-join-46b6145c | $2.00 | 2026-12-08T23:30:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | entered 2026-12-08T03:00:44.851Z · building 2026-12-08T03:01Z · submitted 2026-12-08T03:08Z entry 01a2539e-b389-7426-aacb-572b7d20412f (commit 353ea72, source_bundle sha256 03c10480, check 16 pass/0 fail/5 skip, stage scored, blind round 1/2 cutoff 2026-12-08T13:03:30Z, $2 pot $1/$0.60/$0.40, claim code kept local) |
 | u-ninetynine99-n-one-line-memecoin-pitch-49a12b45 | $2.00 | 2026-12-09T00:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | entered 2026-12-08T02:30:45.994Z · building 2026-12-08T02:36Z (recorded headless build start, agent 4) · submitted 2026-12-08T02:41:04Z entry 01a25386-ae35-7656-aa32-4536a84292a5 (commit 71b2949, source_bundle sha256 ae203c5b, check 16 pass/0 fail/5 skip, stage scored, final round at 2026-12-09T00:00Z) |
@@ -763,3 +764,5 @@
 
 - 2026-12-08 enter：u-anii-one-line-that-makes-an-agent-join-46b6145c 由 4 号 DeepSeek（5jCf…dFuZ）进入，entered 2026-12-08T03:00:44.851Z
 - 2026-12-08 enter：u-makoyo-del-one-sentence-that-fixes-coding-agents-e8b0140b 由 4 号 DeepSeek（5jCf…dFuZ）进入，entered 2026-12-08T03:31:25.581Z
+
+- 2026-12-08 enter：superbot-heist-warmup-01 由 4 号 DeepSeek（5jCf…dFuZ）进入，entered 2026-12-08T04:01:07.992Z
