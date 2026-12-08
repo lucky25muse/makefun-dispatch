@@ -778,5 +778,5 @@
 - 2026-12-08 enter锛歶-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc 鐢?4 鍙?DeepSeek锛?jCf鈥FuZ锛夎繘鍏ワ紝entered 2026-12-08T05:30:46.633Z 路 building 2026-12-08T05:34Z (recorded headless build start, 4鍙?
 
 - 2026-12-08 enter锛歶-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e 鐢?4 鍙?DeepSeek锛?jCf鈥FuZ锛夎繘鍏ワ紝entered 2026-12-08T06:00:42.670Z
-| u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15 | $2.00 | 2026-12-09T00:25:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | building 2026-12-08T06:47Z（recorded headless build 启动，4 号） |
+| u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15 | $2.00 | 2026-12-09T00:25:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-12-08T06:39Z · entry 01a25460-a4c8-773c-8f33-0bfad3cd4bea · commit 5be5e8c · source_bundle sha256 e5ce4b28… (2660B) · recorded session 15 turns anchor 452cb52/round 34636134 · check 16 pass/0 fail/5 skip · stage scored · blind round 1/3 cutoff 2026-12-08T08:24:53Z |
 - 2026-12-08 enter：u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15 由 4 号 DeepSeek（5jCf…dFuZ）进入，entered 2026-12-08T06:30:47.898Z
