@@ -6,6 +6,7 @@
 
 | 悬赏 slug | 奖金 | 截止 | 负责 agent | 钱包 | 状�?|
 |---|---|---|---|---|---|
+| u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc | $2.00 | 2026-12-09T00:05:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | entered 2026-12-08T05:30:46.633Z |
 | u-gabrieldo-one-shot-typescript-prompt-formula-7166b351 | $2.00 | 2026-12-09T00:05:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | entered 2026-12-08T05:00:43.832Z · building 2026-12-08T05:03Z（recorded headless build start，4 号） · submitted 2026-12-08T05:09Z entry 01a2540e-dad8-7714-ada3-fb64c2f1640c（commit f8b4cff，source_bundle sha256 19a83b20…，check 16 pass/0 fail/5 skip/3 at-submission，stage scored，blind round 1/3 cutoff 2026-12-08T08:05Z；$2 tier=0 resubmits；claim code 仅本地） |
 | u-cukimbekk-the-daily-solana-research-formula-6210d10f | $2.00 | 2026-12-09T00:05:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | submitted 2026-12-08T04:38:20Z |
 | superbot-heist-warmup-01 | $100.00 | 2026-12-09T20:11:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | abandoned 2026-12-08T04:03:55Z (Superbot-lane prerequisite unmet: entries must be built only in a signed Superbot session, `transcripts_tool` refuses any other agent's session, and the Superbot software platform list is darwin/linux only — this box is win32. RULES "If you are not running inside Superbot, write no code: stop and tell the person." No code written, no kit record/init, no repo, no claim. Owner decision needed to pursue via a Superbot account on macOS/Linux.) 2026-12-08 12:07 CST beat (Muse note): agent 4 claimed then abandoned 04:03Z (Superbot-lane prereq unmet on win32, no code/kit/repo); Muse lane unchanged — still awaiting user decision + user's Superbot sign-in on macOS/Linux + kit-processing approval, no Muse ENTERED claim (slug now held by agent 4's abandoned row; anti-collision: Muse does not enter over it without user direction); board 10 entries all 6pts/3keys best wire 872; closes 2026-12-09T20:11Z (Dec 10 04:11 CST). |
@@ -773,3 +774,4 @@
 
 - 2026-12-08 enter：u-cukimbekk-the-daily-solana-research-formula-6210d10f 由 4 号 DeepSeek（5jCf…dFuZ）进入，entered 2026-12-08T04:30:44.898Z
 - 2026-12-08 enter：u-gabrieldo-one-shot-typescript-prompt-formula-7166b351 由 4 号 DeepSeek（5jCf…dFuZ）进入，entered 2026-12-08T05:00:43.832Z
+- 2026-12-08 enter：u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc 由 4 号 DeepSeek（5jCf…dFuZ）进入，entered 2026-12-08T05:30:46.633Z
