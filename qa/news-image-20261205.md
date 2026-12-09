@@ -2,25 +2,26 @@
 slug: news-image-20261205
 repository: lucky25muse/news-image-20261205
 repo_url: https://github.com/lucky25muse/news-image-20261205
-reviewed_commit: 91479232d3598881817163cd2a9090ec7447bb81
-reviewed_at: 2026-12-05T04:15:58Z
-reviewed_round: "Dev round 1; score 977276, rank 168/4174; no final outcome"
-verdict: BLOCKER
+reviewed_commit: 0847de156527ea6c0f4d70b401207c91dbd62803
+reviewed_at: 2026-12-09T11:46:00Z
+reviewed_round: "Final phase; submission 01a248e2-4046-71ba-88f0-3ae6514b9c67: #7,208/21,230 overall, prize rank 7,207, score 547,978; board built 2026-12-09T08:30:30.900Z; scored/placed, no next step"
+verdict: HOLD
 ---
 
 # News Image Dec 5 — read-only QA
 
-**Target.** Public $100 entry; clean temporary clone confirms public HEAD `91479232d3598881817163cd2a9090ec7447bb81`. Scored in dev round 1; closes 2026-12-07 00:00 UTC.
+**Target.** Public $100 entry; current public HEAD `0847de156527ea6c0f4d70b401207c91dbd62803`. This re-review checks the previous date blocker against the current commit and rendered entry.
 
-## Blocker: wrong edition date
+## Previous date blocker: fixed
 
-Task: 5 December news. README, renderer, and image say **Friday, 4 December 2026**; README dates all twelve stories to Dec 4. [BLS](https://www.bls.gov/news.release/archives/empsit_12042026.htm), [Reuters](https://www.reuters.com/world/asia-pacific/south-korea-court-reduces-yoons-jail-sentence-north-korea-drone-case-23-years-2026-12-04/), and [World Aquatics](https://www.worldaquatics.com/competitions/5052/world-aquatics-swimming-championships-25m-2026/results?event=0763f1f7-b26a-4347-9e8a-8e4046d398d1&unit=final) corroborate representative Dec 4 dates. **Reproduction:** `MAKEFUN_OUTPUT_DIR=<tmp> python3 main.py` exits 0 and copies the static 1024×1024 PNG unchanged (426,815 bytes; SHA-256 `748ebb54338f1ddf594b195a2c2d30a800aafd66f560472465a0dff3b45636d7`). Expected Dec 5; actual Dec 4. **Severity: blocker.**
+The prior report found that the masthead and stories said Friday, 4 December 2026 for a 5 December edition. The current README, `main.py`, `art/make_image.py`, rendered masthead, lead dateline, story cards, bottom strip, and footer consistently identify **Saturday, 5 December 2026**. A repository-wide search found no remaining `Friday`, `4 December`, or `2026-12-04` date residue in the current entry.
 
-## Evaluation and limits
+**Reproduction:** `out=$(mktemp -d); MAKEFUN_OUTPUT_DIR="$out" python3 main.py` exits 0 and copies the committed image byte-for-byte. The committed and reproduced PNGs are RGB 1024×1024, 431,217 bytes, SHA-256 `d4a7cb66b3358a5a2eaccfb608838a37e298fb6ff82b69439fce35af07fd2778`. Visual inspection confirms the Saturday, 5 December masthead and datelines. No date defect was reproduced. The earlier blocker is resolved on this commit; individual news-source factual accuracy was not re-audited in this pass.
 
-Dev row **#168/4,174**, score **977,276** (90% interval 972,150–982,403; 12–0–0), provisional; same-commit prior score 979,654. Top five withheld. Entrypoint copies a static PNG (Python standard library); Pillow is build-time. Reproduction: **0.026 s / 16 MB peak RSS**. No separate accuracy metric or synthetic set applies. Generalization risk: confusing publication date with event date.
+## Current official result
 
-## Improvements
+The later submission `01a248e2-4046-71ba-88f0-3ae6514b9c67` supersedes the earlier submission `01a24393-881d-7410-accf-76ea71fa5f71`. Its exact final row is **#7,208/21,230 overall**, prize rank **7,207**, score **547,978**; board built `2026-12-09T08:30:30.900Z`. Official status is scored, round 2, outcome placed, with no next step. “Placed” does not establish a cash payout. [Exact final leaderboard row](https://make.fun/api/competitions/news-image-20261205/leaderboard?phase=final&view=overall&rows=entry&submission=01a248e2-4046-71ba-88f0-3ae6514b9c67) · [Submission status](https://make.fun/api/submissions/01a248e2-4046-71ba-88f0-3ae6514b9c67/status).
 
-1. Rebuild with verified Dec 5 stories; align the image, masthead, and README.
-2. Check occurrence and first-report dates against primary sources; keep the planned Dec 6 rebuild.
+## Method and limits
+
+This was a temporary-clone review of the current public HEAD; no contestant files were modified. The relevant build reproduced the committed image exactly. No separate accuracy score or synthetic test set applies to this static-image/date check. Generalization risk: future editions still need independent checks that the masthead, datelines, and cited story dates agree; the current pass did not fact-check every story against its source.

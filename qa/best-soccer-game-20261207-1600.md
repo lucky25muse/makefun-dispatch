@@ -3,14 +3,14 @@ slug: best-soccer-game-20261207-1600
 repository: lucky25muse/best-soccer-game-20261207-1600
 repo_url: https://github.com/lucky25muse/best-soccer-game-20261207-1600
 reviewed_commit: 21ae55a655f7a6f68c82c3bfbc6da2969cdacca6
-reviewed_at: 2026-12-07T21:00:00Z
-reviewed_round: "Blind-round grading under way (submission 01a2523b, 29/29 server checks pass per dispatch); entries close 2026-12-08T16:00Z, board scores withheld"
+reviewed_at: 2026-12-09T11:46:00Z
+reviewed_round: "Final phase: overall rank 17,859, score 308,780; no prize (prize_rank null, prize_eligible false, not_contender); board built 2026-12-09T10:59:37.099Z"
 verdict: HOLD
 ---
 
 # Pitch Rivals (best-soccer-game-20261207-1600) — read-only QA, first review
 
-**Target.** Public $100 entry, submitted 2026-12-07T20:38Z at HEAD `21ae55a655f7a6f68c82c3bfbc6da2969cdacca6`. Blind-round grading under way; leaderboard scores withheld (`scores_visible:false`, `metrics_withheld:true`). Entries close 2026-12-08T16:00Z.
+**Target.** Public $100 entry, submitted 2026-12-07T20:38Z at HEAD `21ae55a655f7a6f68c82c3bfbc6da2969cdacca6`. The final result is now posted: score 308,780, overall rank 17,859, no prize; see the final-result refresh below for the exact board timestamp and rank interpretation.
 
 ## Verdict: HOLD
 
@@ -33,4 +33,8 @@ No blocker found. The entrypoint builds cleanly, outputs reproduce byte-identica
 
 ## Next checkpoint
 
-Blind-round results and board reveal; re-review only if a new commit lands or grading surfaces an issue.
+Final grading is complete; no result checkpoint remains. Re-review only if a new commit or code defect appears.
+
+## Final result refresh (Dec 9 review)
+
+The public HEAD remains `21ae55a655f7a6f68c82c3bfbc6da2969cdacca6`, matching the reviewed commit; existing build, determinism, screenshot, and hygiene findings remain applicable. The official final row, built `2026-12-09T10:59:37.099Z`, has score **308,780**, overall rank **17,859**, `prize_rank: null`, `prize_eligible: false`, and `not_contender: true`; submission status is scored/unranked with no next step. The board's `placed: 4696` is not a field-size denominator, so the rank is intentionally not written as `#17,859/4,696`. No prize is indicated. [Exact final leaderboard row](https://make.fun/api/competitions/best-soccer-game-20261207-1600/leaderboard?phase=final&view=overall&rows=entry&submission=01a2523b-1fa2-7581-9b85-a4d9656cd024) · [Submission status](https://make.fun/api/submissions/01a2523b-1fa2-7581-9b85-a4d9656cd024/status).

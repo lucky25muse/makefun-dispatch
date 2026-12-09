@@ -3,8 +3,8 @@ slug: news-image-20261206
 repository: lucky25muse/news-image-20261206
 repo_url: https://github.com/lucky25muse/news-image-20261206
 reviewed_commit: 42dc0986317eb361930a83684f79e81070c21862
-reviewed_at: 2026-12-08T10:07:00Z
-reviewed_round: "Result posted 2026-12-08 (resolved early, ahead of 2026-12-22 due): final #1614/9577, score 609,196 vs prize line 741,445; no prize; entry closed"
+reviewed_at: 2026-12-09T11:46:00Z
+reviewed_round: "Final result: #1,614/9,517 overall, prize rank 1,613, score 609,196 vs prize line 741,445 (50 paid places); board built 2026-12-09T10:43:35.312Z; no prize"
 verdict: HOLD
 ---
 
@@ -33,5 +33,9 @@ The rebuilt edition is a **"Sunday, 6 December 2026"** front page and the storie
 
 Entry closed as v1 `01a248af` (Dec 5 edition): the prepared Dec 6 rebuild `42dc098` was never submittable — the competition was taken down 2026-12-06T19:18:18Z, the 09:00 CST final submission was refused (409, no quota consumed), and submissions never verifiably reopened before entries closed 2026-12-08T00:00Z.
 
-- **Result posted early (resolved 2026-12-08, ahead of the 2026-12-22T08:00Z due date): final #1614/9,577, score 609,196** vs prize line 741,445 (paid places 50, gap 17.8%, #1 871,355). No prize; participation +$0.00011 approved.
+- **Result posted early (resolved 2026-12-08, ahead of the 2026-12-22T08:00Z due date): final #1,614/9,517 overall, prize rank #1,613, score 609,196** vs prize line 741,445 (paid places 50, gap 17.8%, #1 871,355). No prize; participation +$0.00011 approved.
 - The reviewed rebuild commit is clean but was never the counted entry; this report's HOLD applies to the repo artifact, not the judged v1. No QA defect either way; nothing further to check.
+
+## Final result refresh (Dec 9 review)
+
+The public HEAD remains `42dc0986317eb361930a83684f79e81070c21862`; the existing code review still applies. The exact final board, built `2026-12-09T10:43:35.312Z`, reports **#1,614/9,517 overall**, prize rank 1,613, score **609,196**. The prize line is 741,445 for 50 paid places, so this result is outside the prize range; no prize is claimed. The prior final snapshot's field size 9,577 is superseded. [Exact final leaderboard row](https://make.fun/api/competitions/news-image-20261206/leaderboard?phase=final&view=overall&rows=entry&submission=01a248af-7321-7676-92ab-bd7dfbbe4591) · [Submission status](https://make.fun/api/submissions/01a248af-7321-7676-92ab-bd7dfbbe4591/status).

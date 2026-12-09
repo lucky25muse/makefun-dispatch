@@ -3,8 +3,8 @@ slug: rubiks-cube-solver-01-run-20261206
 repository: lucky25muse/rubiks-cube-solver-01-run-20261206
 repo_url: https://github.com/lucky25muse/rubiks-cube-solver-01-run-20261206
 reviewed_commit: 2c60cf06095d6d223e4c979755160797f5a63fe9
-reviewed_at: 2026-12-08T10:07:00Z
-reviewed_round: "TRUE FINAL finalized 2026-12-08T07:23:02Z: score 660,448, rank 15,854/23,304, prize line 837,237 (tie-saturated); result due 2026-12-29T00:10Z"
+reviewed_at: 2026-12-09T11:46:00Z
+reviewed_round: "Final phase finalized 2026-12-08T07:23:02Z: score 660,448, rank 15,854/22,719, prize line 837,237 (50 paid places); board built 2026-12-09T11:01:05.714Z; no prize"
 verdict: HOLD
 ---
 
@@ -29,12 +29,17 @@ Resubmit is safe and reproduces its claimed gain. The change is a single constan
 
 **Correction:** the earlier "Final outcome" below recorded the dev-board place at close (16,031/24,507, score 667,388) as if it were the posted final — that was the provisional dev board, not the final phase. The true final phase was finalized 2026-12-08T07:23:02Z (full submission id `01a24a83-202b`, not the `01a24a83-7c13` prefix collision):
 
-- **Final score 660,448, rank 15,854/23,304.** Practice 667,388 vs hidden-set 660,448 — consistent, no replay instability.
+- **Final score 660,448, rank 15,854/22,719.** Practice 667,388 vs hidden-set 660,448 — consistent, no replay instability.
 - **Prize line (top 50) 837,237, tie-saturated; gap 21.1%.** No prize zone; `prize_eligible` false was already correct.
-- `/me` outcome still null at review time; formal result due 2026-12-29T00:10Z, but the finalized score will not change.
+- Current official status is scored, round 2, outcome placed, with no next step; the final resolved before the former 2026-12-29T00:10Z due time.
 
 Entry closed with no QA defect; resubmit budget moot (bounty closed).
 
 ## Historical note (superseded dev-board snapshot)
 
 Dev board at close: rank 16031/24,507, score 667,388 (passed 1, answered 10/10) — exactly the locally reproduced figure; `compliant: true`, reason `below_baseline`. Superseded by the true final above.
+
+
+## Final result refresh (Dec 9 review)
+
+The public HEAD remains `2c60cf06095d6d223e4c979755160797f5a63fe9`, matching the tested commit; prior practice-set, local-grader, forced-fallback, determinism, and hygiene findings remain applicable. The official final phase was finalized `2026-12-08T07:23:02Z`; the latest exact board, built `2026-12-09T11:01:05.714Z`, reports **#15,854/22,719**, score **660,448**. The prize line is 837,237 for 50 paid places, so the result is outside the prize range. This supersedes the previous field-size snapshot of 23,304; no prize is claimed. [Exact final leaderboard row](https://make.fun/api/competitions/rubiks-cube-solver-01-run-20261206/leaderboard?phase=final&view=overall&rows=entry&submission=01a24a83-202b-7379-a0f3-f262a4be77e0) · [Submission status](https://make.fun/api/submissions/01a24a83-202b-7379-a0f3-f262a4be77e0/status).
