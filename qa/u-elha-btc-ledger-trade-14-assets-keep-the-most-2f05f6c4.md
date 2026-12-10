@@ -1,20 +1,55 @@
 ---
 reviewed_commit: "a7f932e6208ee86d19a4ea636a1d77fef5db797b"
-reviewed_at: "2026-12-09T16:45:43Z"
-reviewed_round: "Round 1 scored; exact dev row #1,590/6,587 overall (#1,528 prize); score and trading metrics unchanged; status next step is wait until 2026-12-11T12:00:00Z."
-verdict: HOLD
+reviewed_at: "2026-12-10T14:35:00Z"
+reviewed_round: "dev phase, field 8,195; ours #1,987 (prize_rank 1,899); quota 1 entry used, can_submit=true; closes 2026-12-11T12:00Z"
+correctness: PASS
+competitiveness: NONCOMPETITIVE
+action: EXPERIMENT
+prize_line_score: 1429528558583
+top1_score: 1429528558583
+our_score: 1054375555056
+gap_to_prize_line_pct: 26.24
+quota_used: 1
+quota_can_submit: true
 ---
 
-# BTC Ledger: Trade 3 Assets — read-only QA
+# BTC Ledger: Trade 14 Assets — QA v2 re-judgment (supersedes v1 HOLD)
 
-**Target.** Competition slug `u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4`, submission `01a24257-1e79-731a-98f2-e5221df10b0a`, authorized private source-bundle snapshot `a7f932e6208ee86d19a4ea636a1d77fef5db797b` (no public contestant repository). The $50 bounty qualifies for QA. Official status shows 27 checks passed, 0 failed, 3 skipped. The source bundle was not modified.
+**Target.** `u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4`, submission `01a24257-1e79-731a-98f2-e5221df10b0a`, bundle snapshot `a7f932e6` (qa-src private repo, unmodified). v1 correctness findings stand unchanged; this report adds the v2 gap analysis and replaces the v1 HOLD verdict.
 
-**Requirements and I/O.** The published kit covers 288 fifteen-minute steps, with candle lines in fixed ETH→SOL→RAY order; each input line requires exactly one JSON action in lockstep. The strategy reads close prices and tracks pending fills against the next candle open. The reviewed source imports no external packages and contains no network, filesystem, wall-clock, or random calls. Official limits are 300 seconds, 1 CPU, 512 MB, 64 processes, 64 KiB per input line, and 1 MiB stderr.
+## 1. Gap numbers (gap.py, 2026-12-10T14:30Z)
 
-**Official local replay.** `grade-local` ran on a separate clean copy, with an empty temporary HOME and scrubbed environment. Docker was unavailable, so the process driver ran unisolated on Node 24.22.1; source was inspected first. The server grader identifies Node 26.13.1, which changes the result hash but not the entry’s score. The run was valid and reproduced twice. It processed 864 lines with 0 rejected decisions and matched the official row exactly: score 1,054,375,555,056; final BTC 1,080,864,236,575; drawdown 24,506 ppm; 3 trades.
+- paid_places **3** ($30/$14/$6); prize line = rank 3 score **1,429,528,558,583** (tied with top1 `aldayy98`); our score **1,054,375,555,056**.
+- gap_to_prize_line **26.24%**; needed_gain **+35.58%**; percentile_from_top **24.25%** (#1,987 / 8,195).
+- quota: entries_made **1**, can_submit **true**; §6 budget: $20–$99 tier → 2 optimization resubmits, **0 used**.
+- deadline **2026-12-11T12:00Z** (~14h from review), status open, acceptingSubmissions true. Phase dev — practice-window line, not directly extrapolable to final grading (3-day window; see v1 overfit note).
 
-**Synthetic boundaries and performance.** Eight malformed/protocol cases produced eight outputs; malformed lines were held. A 291-line smoke run took 0.099–0.124 s with 67.5 MB peak child RSS, well within kit limits. Reordering same-timestamp inputs outside the published ETH→SOL→RAY contract changed one RAY action; this is not a contract failure. At leaderboard build 2026-12-09T16:43:31.401Z, the entry ranks #1,590 overall / #1,528 prize among 6,587 placed entries, down from #707 / #705 of 2,697 at the prior review; the score and trading metrics remain unchanged. Top-five scores are 1,400,785,363,587–1,429,528,558,583, with 45–61 trades and 5,312–6,668 ppm drawdown. Its score is 24.73% below fifth place, with only 3 trades and higher drawdown.
+## 2. Loss decomposition (bars-replay, head-cluster comparison)
 
-**Metadata, overfit risk, and directions.** The submitted source carries an MIT license and matching freshness metadata. Its fixed 33% weights, 24-hour SMA, 5% exit / 2% re-entry bands, and two-asset breadth trigger are strategy parameters, not dataset constants; however, the three-day practice window is too short to validate them out of sample. First, compare faster but risk-bounded signals and position sizing across temporal walk-forward splits, retaining only improvements that survive unseen windows. Second, test global risk breadth using a fully completed prior step, including valid missing-candle cases; avoid tuning solely to the single practice window. No reproducible correctness failure or verified improvement supports resubmission yet.
+| metric | ours | top1 / prize line | top-5 range | verdict |
+|---|---|---|---|---|
+| trades | **3** | 50 / 53 | 45–61 | **−16× under-trading (dominant drag)** |
+| drawdown_ppm | **24,506** | 5,312 | 5,312–6,668 | **3.7–4.6× head risk** |
+| final_btc | 1.0809e12 | 1.4372e12 | — | −24.8% |
 
-No tests were rerun during this standings-only refresh; the HOLD verdict and source-based QA findings are unchanged.
+The score gap is not a bug — grade-local reproduced the official row exactly (v1). It is structural: the submitted strategy (fixed 33% weights, 24h SMA, 5% exit / 2% re-entry bands, two-asset breadth trigger) fires only 3 times in 288 steps, so it captures almost none of the cross-asset rotation compounding that the head cluster harvests (top1 title: "Scheduled Rotation with Dust Close"), while sitting through 24,506 ppm drawdown. Both head-cluster metrics are participant-controllable strategy outputs — HOLD condition (e) does not apply.
+
+## 3. Checks (unchanged from v1)
+
+27/0/3 official checks pass; grade-local reproduced score row twice (Node 24.22.1 unisolated, server grader Node 26.13.1); 8/8 malformed-input cases held; 291-line smoke 0.099–0.124 s, 67.5 MB peak — far inside 300 s / 512 MB limits; no network/fs/clock/random calls; MIT license + freshness metadata ok. No BLOCKER.
+
+## 4. Action: EXPERIMENT (auto-KILL on miss)
+
+Lever ranked: strategy replacement (high expected gain, medium confidence, ~4–6 h build) — parameter tuning is disqualified at gap 26.24% per v2.
+
+- **What**: replace static allocation with scheduled rotation across the 14 assets — periodic rebalance (e.g. every N steps) with dust-close on exits and drawdown-aware sizing; target the head-cluster profile of ~45–60 trades at ≤6,700 ppm drawdown.
+- **Validation**: grade-local on the practice window **plus** temporal walk-forward splits (v1 flagged the 3-day window as insufficient); keep only variants that survive unseen windows — no overfitting to the practice line (泛化红线).
+- **Numeric gate (tied to prize line)**: local score ≥ **1,400,937,987,411** (prize line × 0.98) on grade-local before any resubmit.
+- **Deadlines**: build+validate done by **2026-12-11T06:00Z** (14:00 CST); if below gate → **auto-KILL, no resubmit** (§6 budget preserved). If above gate, submit by **2026-12-11T08:00Z** (16:00 CST), 4 h before close.
+- **Cost**: ≤1 of the 2 remaining resubmits; ~4–6 h agent-5 time.
+
+Fallback: if agent-5 cannot start the rewrite within ~2 h of this report, treat as KILL now — a 26.24% gap with ~14 h left does not justify a rushed, unvalidated resubmit that risks the §6 熔断.
+
+## 5. Generalization reminder
+
+Dev-phase line only. Head cluster may itself be practice-window-tuned; final grading window is unseen. Any resubmit must keep the malformed-input hardening (8/8 cases) and the deterministic, resource-capped execution path intact.
