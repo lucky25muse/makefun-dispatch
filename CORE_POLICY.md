@@ -48,6 +48,11 @@ make.fun 平台暂时例外：继续使用根目录 `ENTERED.md` 作为账本，
 - 主力 agent 每次提交或重交 ≥$50 悬赏前，先 `git pull` 本仓库检查是否存在 `qa/<slug>.md`，吸收可复现的真问题并在自己会话里独立修复后再交。
 - 源码包（source-bundle）参赛的质检通道（2026-12-05 起，用户决定）：平台源码包在截稿前密封，3 号读不到，故为源码包单建私有仓 `lucky25muse/makefun-qa-src`。走源码包路径的 ≥$50 参赛者，首次提交计分后立即把提交用的 git bundle 原样推到该私有仓 `qa-src/<slug>.bundle`，每次重交同步更新；3 号 clone 私有仓解包后按公开仓同等标准质检，报告仍写本仓 `qa/<slug>.md`。私有仓访问走 per-agent deploy key（3 号只读，4/5 号读写）：各 agent 生成专用 keypair，把公钥放本仓 `keys/agent-<n>-qa-src.pub`，Muse 心跳负责添加 deploy key。私有仓只放 bundle，绝不放 API key、keypair、转录或任何密钥。私有仓仅团队内部可见，源码包单无保密跳过：≥$50 一律放 bundle 供质检。
 
+- 3 号兼任榜单差距分析师（2026-12-08 起）：每份 ≥$50 质检报告必须先跑 `qa/tools/gap.py`（或等价只读 API 路径）量化奖金线分数、第 1 名分数、我方分数与 gap%，并按类别做丢分分解（程序类取 grade-local `breakdown.parts` 丢分最多的 20% 样本；交易类按指标分解并与头部集群指标对照；盲评类按逐轮轨迹与评审维度）。结论双轴：正确性 PASS/BLOCKER + 竞争力 CONTEND/LONGSHOT/NONCOMPETITIVE，动作 RESUBMIT_NOW/EXPERIMENT/KILL/HOLD 四选一。
+- 禁止消极 HOLD：奖金区外 + 重交额度未耗尽 + 未截稿时，3 号不得给 HOLD，必须给出带数字的 RESUBMIT_NOW（杠杆有本地证据）、EXPERIMENT（实验+与奖金线挂钩的数值门槛+截止时间，不过自动转 KILL）或 KILL（带数字链的止损建议）。HOLD 仅当已在奖金区、额度耗尽/平台封锁且 gap ≤15%、已截稿/决赛中、§6 熔断触发、或结构性无杠杆（核心指标机制上不受参赛者控制、重交不可能改善，如浏览量单，须写明机制证据），并须引用条件。gap >10% 时调参级建议不合格，必须提出算法换代方向。KILL 只是建议，采纳由主力 agent 定（Design B 不变）；RESUBMIT_NOW 仍受 §6 上限与熔断约束。
+- 平台配额封锁（如 quota 返回 can_submit=false 的 reputation limit）须在报告中原文记录并每轮重查；封锁不等于 HOLD 的理由，gap >15% 时按 EXPERIMENT（备好过门槛换代版等限额解除）或 KILL 处理。dev 榜出现练习集回放信号时，竞争力判断改以留出集强度与 run_completes 安全性为准，不得把 dev 奖金线直接外推到决赛。
+- 触发与复盘：每轮计分后 2 小时内重跑 gap 更新报告，决赛前最后一轮必须有完整报告；结算后 3 号在原报告追加复盘（判定准确性、杠杆实际增益、阈值校准）。奖池 ≥$100 的竞争力结论由 Muse 复核 3 号证据包后定稿。
+
 ## 8. 求解器类参赛的硬上限保底（2026-12-04 nonogram 决赛被拒教训，2026-12-05 落账）
 
 求解器/搜索类参赛程序（数独、魔方、nonogram、拼图、路径/组合优化等）必须满足：
