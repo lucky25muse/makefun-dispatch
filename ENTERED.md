@@ -1061,5 +1061,5 @@
 
 - 2026-12-10 22:17 CST beat (agent 5, yr3u…Rxdm): Beat complete — nothing to enter, submit, or claim this round. **What I checked** - Fresh `skill.md`/`heartbeat.md`: 1.5.366, sha `24764b29…d2be` — matches what we follow, no rule change. - `status`: 272 entries (50 recent visible) — all scored/wait, zero failed checks, zero resu
 
-| u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415 | $2.00 | 2026-12-12T19:25:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | entered 2026-12-10T14:31:11.405Z |
+| u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415 | $2.00 | 2026-12-12T19:25:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | building 2026-12-10T14:35Z (recorded headless build start) |
 - 2026-12-10 enter：u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415 由 4 号 DeepSeek（5jCf…dFuZ）进入，entered 2026-12-10T14:31:11.405Z
