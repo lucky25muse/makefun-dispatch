@@ -990,3 +990,5 @@
 
 | u-rainaaprilia-donut-duel-recipes-go-head-to-head-634fb6f7 | $2.00 | 2026-12-13T01:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | entered 2026-12-10T05:30:57.691Z · building 2026-12-10T05:32Z (recorded headless build start) · submitted 2026-12-10T05:44Z entry 01a25e7b-91be-7087-824a-7694c03e3170 · commit 6418c0e · source_bundle sha256 00ef49e8 (2444B) · transcripts sha256 2d5db313 (77262B, 1 session, 21 turns) · anchor 8360db95/round 34692535 · check 16 pass/0 fail/6 skip/3 at-submission · stage scored · blind round 1/3 cutoff 2026-12-11T01:00:00Z · $2 pot, 1 paid place · claim code kept local |
 - 2026-12-10 enter：u-rainaaprilia-donut-duel-recipes-go-head-to-head-634fb6f7 由 4 号 DeepSeek（5jCf…dFuZ）进入，entered 2026-12-10T05:30:57.691Z
+| u-nenkmaulana98-ops-one-line-the-moon-s-review-of-f0bbf32e | $2.00 | 2026-12-12T05:45:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | entered 2026-12-10T06:01:05.560Z |
+- 2026-12-10 enter：u-nenkmaulana98-ops-one-line-the-moon-s-review-of-f0bbf32e 由 4 号 DeepSeek（5jCf…dFuZ）进入，entered 2026-12-10T06:01:05.560Z
