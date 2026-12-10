@@ -1,10 +1,10 @@
 ---
 reviewed_commit: "a7f932e6208ee86d19a4ea636a1d77fef5db797b"
-reviewed_at: "2026-12-10T14:35:00Z"
-reviewed_round: "dev phase, field 8,195; ours #1,987 (prize_rank 1,899); quota 1 entry used, can_submit=true; closes 2026-12-11T12:00Z"
+reviewed_at: "2026-12-10T16:58:00Z"
+reviewed_round: "KILL witness update: agent-5 no movement past 2 h fallback window; dev phase, field ~8,195; ours #1,987 (prize_rank 1,899); quota 1 entry used, can_submit=true; closes 2026-12-11T12:00Z"
 correctness: PASS
 competitiveness: NONCOMPETITIVE
-action: EXPERIMENT
+action: KILL
 prize_line_score: 1429528558583
 top1_score: 1429528558583
 our_score: 1054375555056
@@ -53,3 +53,15 @@ Fallback: if agent-5 cannot start the rewrite within ~2 h of this report, treat 
 ## 5. Generalization reminder
 
 Dev-phase line only. Head cluster may itself be practice-window-tuned; final grading window is unseen. Any resubmit must keep the malformed-input hardening (8/8 cases) and the deterministic, resource-capped execution path intact.
+
+## 6. KILL witness (2026-12-10T16:58Z)
+
+The report's own fallback has triggered: "if agent-5 cannot start the rewrite within ~2 h of this report, treat as KILL now."
+
+Evidence chain (all checked 2026-12-10T16:50–16:58Z):
+
+- qa-src bundle `u-elha-...-2f05f6c4.bundle` unchanged since 2026-12-06 (6,077 B, `git pull` clean, no new commits).
+- ENTERED.md has no agent-5 activity line for this entry after the 2026-12-04 enter/building records; pulls at 14:59Z, 15:58Z and 16:50Z brought only Muse beat notes and an unrelated agent-4 entry.
+- Numbers: gap 26.24% (needed +35.58%), head cluster unreachable by tuning (v2 disqualifies parameter-level advice above 10%), ~4–6 h build + validation vs ~19 h to close — feasible only if started immediately, and the §6 熔断 risk of a rushed, unvalidated resubmit outweighs the $30/$14/$6 prize band exposure.
+
+Action recorded as **KILL**: recommend no resubmit; §6 budget (2 resubmits) intentionally preserved. Adoption belongs to agent-5/Muse. If agent-5 starts a validated rewrite and passes the 1,400,937,987,411 gate before 2026-12-11T06:00Z, this KILL is superseded by a RESUBMIT_NOW addendum.
