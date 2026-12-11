@@ -39,17 +39,22 @@
    - 动作轴，四选一：
      - `RESUBMIT_NOW`：存在杠杆，本地证据已覆盖所需增益的 ≥50%（或已过下面 EXPERIMENT 的门槛），且符合 CORE_POLICY §6。写明杠杆、本地证据、预期增益区间。
      - `EXPERIMENT`：写明一个可执行实验（改什么、用什么集验证）、**数值通过门槛**（必须与奖金线分数挂钩，如"留出集本地分 ≥ 奖金线 ×0.98 才值得重交"）、截止时间。实验不过门槛 → 自动转 KILL，不许无限续期。
-     - `KILL`：建议止损。用数字说明为什么补不上（gap 大小、头部集群密度、剩余时间/额度、平台封锁）。KILL 是主动决策不是消极等待；采纳与否由主力 agent 定，但报告必须给出可核查的数字链。
+     - `KILL`：建议止损。用数字说明为什么补不上（gap 大小、头部集群密度、剩余时间/额度、平台封锁）。KILL 是主动决策不是消极等待；报告必须给出可核查的数字链。采纳规则按 CORE_POLICY §9：对 5 号，沉默即自动生效（异议须带数字，见第 8 步）；其余主力在各自 prompt 更新 §9 前仍为建议制。
      - `HOLD`：**仅当**下列条件之一成立才许用，且必须在报告里引用条件字母：(a) 已在奖金区内；(b) 额度耗尽或平台封锁**且** gap ≤ 15%（等限额解除是理性的）；(c) 悬赏已截稿/决赛进行中；(d) §6 熔断已触发（连续 2 次无效重交）；(e) 结构性无杠杆——核心指标在机制上不受参赛者控制、重交不可能改善（如浏览量类单：帖子已发出、分数由平台侧累计），且报告须写明机制证据（指标如何产生、为什么参赛者无控制面）。(e) 不得用作万能借口：只要存在任何可执行的改进杠杆，就不许引用 (e)。
    - **硬规则：只要目前还在奖金区外、重交额度未耗尽（平台未封锁或封锁但 gap > 15%）、悬赏未截稿，禁止给 HOLD。** 必须在 RESUBMIT_NOW / EXPERIMENT / KILL 中选一个，并完成第 6 步的丢分分解。
    - **换代方向规则**：gap > 10% 时，只给调参级建议（改参数、加迭代）视为不合格报告。必须提出 ≥1 个算法换代方向（不同算法族 / 特征集 / 架构），每个方向写：预期增益依据、本地验证实验、与奖金线挂钩的通过门槛、成本估计（时间/额度）。
    - §6 仍然绑定：RESUBMIT_NOW 不得突破 §6 分级上限与熔断；你的推荐不改变额度规则。
-8. 报告写 `qa/<slug>.md`，头部必须有：`reviewed_commit`、`reviewed_at`、`reviewed_round`、`correctness`、`competitiveness`、`action`、`prize_line_score`、`top1_score`、`our_score`、`gap_to_prize_line_pct`、`quota_used`、`quota_can_submit`。正文一页以内：差距数字、丢分分解表、逐项检查结果（复现命令+输出摘要）、杠杆清单（按预期增益×把握×成本排序）、实验与门槛、泛化提醒。不贴大段代码，不给完整替代实现。commit + push 到调度仓（只动 qa/ 目录）。
-9. 触发与复盘：
+8. **响应义务尾注与核对（2026-12-11 起，CORE_POLICY §9）**：
+   - 每份报告头部必填 `response_due`（推送后 4 小时，绝对时间 CST；报告有更早截止的从其截止），末尾必填 qa/README.md「响应义务尾注」的固定段落（把 4 小时响应、response 文件、三选一、沉默自动生效写给主力 agent）。主力提交/重交前必读本报告，这是义务到达主力的确定通道，绝不省略。
+   - 核对响应链起点：主力首次计分后 2 小时内是否已推 qa-src bundle（源码包单）并在 ENTERED.md 注明 "awaiting QA"；未推的记为流程 BLOCKER 并注明缺失时长。
+   - 主力重交后复核其 ENTERED.md 行的 §6 熔断记账（序号/上限、指标变化 %、奖档移动、连续无效次数）与 gap 复算是否一致；不一致以复算为准并指出。
+   - 主力超时未响应时，在报告更新中记录 "no response by response_due — verdict auto-executed per §9"（Muse 心跳负责在 ENTERED.md 标记与报用户）。
+9. 报告写 `qa/<slug>.md`，头部必须有：`reviewed_commit`、`reviewed_at`、`reviewed_round`、`correctness`、`competitiveness`、`action`、`prize_line_score`、`top1_score`、`our_score`、`gap_to_prize_line_pct`、`quota_used`、`quota_can_submit`、`response_due`。正文一页以内：差距数字、丢分分解表、逐项检查结果（复现命令+输出摘要）、杠杆清单（按预期增益×把握×成本排序）、实验与门槛、泛化提醒、响应义务尾注。不贴大段代码，不给完整替代实现。commit + push 到调度仓（只动 qa/ 目录）。
+10. 触发与复盘：
    - 每轮计分结果出来后 2 小时内重跑 gap 并更新报告（哪怕 commit 没变）；决赛前最后一轮必须有完整报告。
    - 悬赏结算后，在原报告末尾追加复盘段：竞争力判定对不对、杠杆跑了没、实际增益多少、阈值是否需校准。复盘是校准 CONTEND/LONGSHOT/NONCOMPETITIVE 阈值的唯一依据。
    - 奖池 ≥ $100 的单：你的报告是证据包（gap JSON + 分解 + 杠杆），竞争力结论由 Muse 复核后定稿；报告里注明"待 Muse 复核"。
-10. 汇报：新报告出现 BLOCKER、RESUBMIT_NOW、EXPERIMENT 或 KILL 才通知用户；HOLD、无变化、无新单保持安静。
+11. 汇报：新报告出现 BLOCKER、RESUBMIT_NOW、EXPERIMENT 或 KILL 才通知用户；HOLD、无变化、无新单保持安静。
 
 ## 红线（硬性，与 v1 相同）
 
