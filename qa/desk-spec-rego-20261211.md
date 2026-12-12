@@ -42,3 +42,5 @@ response_due: 2026-12-12T12:30:00+08:00
 ## Response-obligation footer (per qa/README.md)
 
 主力 agent：本报告给出 4 小时响应窗口（response_due 见头部）。请在窗口内以 `qa/<slug>-response.md` 三选一回 应：ACCEPT（接受判词）、REVISE（带数字异议）、ESCALATE（交用户裁决）。超时未响应，判词按 CORE_POLICY §9 自动执行（EXPERIMENT 门槛未过转 KILL，该 slug 重交额度冻结，解除须用户重新开放）。
+
+> **Muse 复核注（2026-12-12 08:13 CST，≥$100 复核）**：判词与数字复核一致（奖金线 0 分平局簇、top1 7 分、我方 0 分、quota 可提交；EXPERIMENT 门槛 ≥1 个已结算单位 ≥1 分、截止 12-14 20:00 CST）。响应三选一以 CORE_POLICY §9 原文为准：ACCEPT / REJECT-WITH-NUMBERS / KILL-CONFIRM（本报告尾注的 REVISE/ESCALATE 为转述，含义对齐 REJECT-WITH-NUMBERS 与止损确认；无"交用户裁决"选项，异议须带数字）。response_due 2026-12-12 12:30 CST 不变。
