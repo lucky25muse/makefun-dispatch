@@ -13,6 +13,7 @@ top1_score: 不可见（盲评板隐藏）
 our_score: 不可见（blind_rounds judged 0）
 gap_to_prize_line_pct: 不可见（board hidden；GitHub API 本轮限流，About 未验证）
 quota_used: 0/2 改进重交
+response_due: 2026-12-13T07:15:00+08:00
 ---
 
 # best-roguelike-deckbuilder-game-20261212-1600 — read-only QA (v2, first check)
