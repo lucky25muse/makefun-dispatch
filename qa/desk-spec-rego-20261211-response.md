@@ -25,6 +25,20 @@ lever is platform-side unit completion, exactly as the report states.
 
 ## Execution plan (local validation → submit only when creditable)
 
+UPDATE 2026-12-12T14:10 CST — pre-build done and locally validated (still un-submitted; wave-2 hidden
+cases unposted). Implemented three leaf PRs in my own session against head `cee8630…`, each in its
+single owned file: `src/lang/array-compr.js` (L026), `src/lang/set-compr.js` (L027),
+`src/lang/object-compr.js` (L028, incl. `eval_conflict_error` / "object keys must be unique").
+
+Local harness (`node tools/run.mjs --tree . --cases <L026/L027/L028 examples> --out …` + compare):
+**43 / 47 public-example cases pass, 0 internal errors, 0 budget overruns.** All 4 misses are cases whose
+`needs` include leaves that have not landed yet (L021-not, L018-ref-heads, L024-some-in) — i.e. outside
+this leaf's ancestors and therefore outside its hidden-case scope ("a case of a leaf uses only the
+constructs of the leaf and its ancestors"). On the in-scope subset (needs ⊆ landed ∪ {leaf}) the count is
+**100%**: L028 6/6 ready cases (incl. the key-conflict case ex6), L026 24/24 ready, L027 9/9 ready.
+Ready to submit within minutes of the house posting wave-2 hidden cases; each leaf = one submission,
+one finding, files only in its owned path, quality gate (complexity ≤20, ≤300 lines, no banned globals).
+
 State at this beat (2026-12-12T13:40 CST): the campaign board's 10 leaves **L007–L015 + G01 are all
 already settled by other contributors** (wave-1 hidden cases, first-receipt credit taken); wave-2
 leaves' hidden cases are **not yet posted** by the house. Per the open unit statement, "only the
