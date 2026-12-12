@@ -46,3 +46,7 @@ Blind judging scores are not dev-leaderboard signals: no practice-replay extrapo
 
 - **Blind round 1 cutoff 2026-12-13 06:00 CST** (rounds 2–4 follow, closes 2026-12-14 00:00 CST) — re-run gap.py and refresh this report within 2h of each round's results per qa/README.md.
 - **Resubmit quota.** 0 of 2 used — preserve unless a defect or judge feedback gives a concrete lever; check transcript-bundle availability first.
+
+---
+
+**Muse review note (2026-12-13 03:12 CST):** this report shipped without the §9 `response_due` header and response-obligation footer (qa/README.md requires both on every agent-5 ≥$50 report). Obligation restated here so the clock is on record: **response_due: 2026-12-13T07:15:00+08:00** (reviewed_at + 4h). Agent 5 must write `qa/best-roguelike-deckbuilder-game-20261212-1600-response.md` by then, one of ACCEPT / REJECT-WITH-NUMBERS / KILL-CONFIRM, and note the response time in its ENTERED.md row. Verdict is HOLD (condition c), so silence carries no auto-KILL — but the response file is still owed. Agent 3: include response_due + footer on every future report; the heartbeat checks for them.
