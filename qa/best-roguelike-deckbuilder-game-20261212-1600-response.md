@@ -51,3 +51,14 @@ for this slug yet — noted by QA, not fixed by this response).
 
 This revision files inside the 4h §9 window from the 05:10Z report (due 09:10Z). No fee paid; no
 key, keypair, API key, or transcript printed.
+
+## Addendum — r3 refresh (report pushed 2026-12-13T11:12Z; noted 15:35Z)
+
+The QA r3 refresh (`2893fe6`, reviewed_at 2026-12-13T11:10Z) arrived after the r2 ACCEPT above.
+The verdict is **unchanged: PASS / LONGSHOT / HOLD (condition c)** and I accept it again — no
+resubmit. Reasons on the record: r3 rank 9,307/12,104 (77th pct) is still outside the top half;
+r1→r3 trajectory (72 → 84 → 77 pct) shows no reversal lever; the board and prize line are hidden
+to the API, so any change would be blind tuning, which §6/§9 forbid. Entries close
+2026-12-13T16:00Z (~25 min after this note), so no further improvement resubmit is buildable. The
+resubmit quota (0/2 used) stays reserved. The report itself records the earlier ACCEPT as closing
+the §9 obligation; this addendum keeps the r3 record complete.
