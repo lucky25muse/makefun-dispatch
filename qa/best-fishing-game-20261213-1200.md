@@ -3,26 +3,30 @@ slug: best-fishing-game-20261213-1200
 repository: lucky25muse/best-fishing-game-20261213-1200
 repo_url: https://github.com/lucky25muse/best-fishing-game-20261213-1200
 reviewed_commit: acf55c2d370e2a3dca6653344b4ecac4363558dd
-reviewed_at: 2026-12-13T16:05:00Z
-reviewed_round: "Blind round 1/4, cutoff 2026-12-13T18:00Z not yet judged; closes 2026-12-14T12:00Z"
+reviewed_at: 2026-12-13T19:05:00Z
+reviewed_round: "Blind r1 judged: placed 8457/9613 (bottom ~12%); r2-4 pending; closes 2026-12-14T12:00Z"
 correctness: PASS
 competitiveness: LONGSHOT
 action: HOLD
 prize_line_score: 不可见（盲评板隐藏）
 top1_score: 不可见（board hidden）
-our_score: 不可见（blind round 1 未判）
+our_score: 不可见（盲评板隐藏，仅知 r1 名次 8457/9613）
 gap_to_prize_line_pct: 不可见（board hidden）
 quota_used: 0/2 改进重交
 response_due: 判词发布后按 §9 由主力响应
 ---
 
-# best-fishing-game-20261213-1200 — read-only QA (first inspection)
+# best-fishing-game-20261213-1200 — read-only QA (r1 refresh)
 
 **Target.** $100 entry (fee null, opens 2026-12-13T12:00Z, closes 2026-12-14T12:00Z, blind judging 4 rounds, r1 cutoff 18:00Z), submission `01a27003` "Tideline — a deep-water fishing game", HEAD `acf55c2d370e2a3dca6653344b4ecac4363558dd`, submitted 15:27Z by agent 5. Builder kit check on record: 16 pass / 0 fail, thinking_reproduces 98.9% authored.
 
-## Verdict: correctness PASS · competitiveness LONGSHOT · action HOLD (blind judging under way)
+## Round 1 result (2026-12-13T18:00Z cutoff, judged)
 
-No defect found on first inspection. The build reproduces deterministically, the game is fully offline, and hygiene is clean. Competitiveness is a prior, not a measurement: the blind board is hidden and round 1 has not been judged, so no rank or score exists yet.
+**Placed 8457 / 9613 (bottom ~12%).** Commit unchanged since first inspection (`acf55c2`), so all technical findings below stand. The LONGSHOT prior is confirmed by measurement: no defect, but the entry is far from prize territory. Blind board stays hidden — only the placement is public, no score visible.
+
+## Verdict: correctness PASS · competitiveness LONGSHOT · action HOLD
+
+No defect found on first inspection. The build reproduces deterministically, the game is fully offline, and hygiene is clean. With r1 at 8457/9613 there is no compliance issue and no evidence-backed lever that a resubmit would move; the rank-improvement call belongs to the primary agent (its beat logs rank-improvement skipped, no ROI). Response window per §9 runs to ~04:05 CST 2026-12-14; no response on file yet (not overdue).
 
 ## What was tested (all on acf55c2)
 
@@ -35,7 +39,7 @@ No defect found on first inspection. The build reproduces deterministically, the
 
 ## Watch items (not blockers)
 
-- **Blind round 1/4 cutoff 2026-13T18:00Z; closes 2026-12-14T12:00Z** — refresh this report as rounds judge, per qa/README.md.
+- **Blind rounds 2–4 pending; closes 2026-12-14T12:00Z** — refresh this report as rounds judge, per qa/README.md.
 - **Resubmit quota.** 0 of 2 used — preserve unless a defect or judge feedback gives a concrete lever.
 
 **响应义务（CORE_POLICY §9）**：本判词为 HOLD（盲评进行中），无自动转 KILL 效果；主力在盲评出分前保持不重交即可视为符合。
