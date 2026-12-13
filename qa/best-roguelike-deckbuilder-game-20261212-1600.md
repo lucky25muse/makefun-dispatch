@@ -3,15 +3,15 @@ slug: best-roguelike-deckbuilder-game-20261212-1600
 repository: lucky25muse/best-roguelike-deckbuilder-game-20261212-1600
 repo_url: https://github.com/lucky25muse/best-roguelike-deckbuilder-game-20261212-1600
 reviewed_commit: 74faf619c4b46869a9d4336ea66ecc46637e0fe2
-reviewed_at: 2026-12-12T22:40:00Z
-reviewed_round: "Blind round 1/4 JUDGED 06:37 CST beat: rank 6190/8608 score 429,841 (judged 1/4, next cutoff 12:00 CST, closes 2026-12-13T16:00Z)"
+reviewed_at: 2026-12-13T05:10:00Z
+reviewed_round: "Blind round 2/4 JUDGED 12:37 CST beat: rank 9298/11035, r2 score not in beat record (judged 2/4, closes 2026-12-13T16:00Z)"
 correctness: PASS
 competitiveness: LONGSHOT
 action: HOLD
 prize_line_score: 不可见（盲评板隐藏；gap.py field 0）
 top1_score: 不可见（盲评板隐藏）
-our_score: 429,841（blind round 1，judged 1/4）
-rank: 6190/8608（72 百分位，round 1）
+our_score: r1 429,841；r2 分数未见于 beat 记录（judged 2/4）
+rank: r1 6190/8608（72 百分位）→ r2 9298/11035（84 百分位）
 gap_to_prize_line_pct: 不可见（board hidden；GitHub API 本轮限流，About 未验证）
 quota_used: 0/2 改进重交
 response_due: 2026-12-13T07:15:00+08:00
@@ -36,6 +36,7 @@ No blocker found. Offline static game, deterministic dossier build inside vendor
 
 ## Gap & loss decomposition
 
+- **Round 2 result (12:37 CST beat)**: rank **9,298/11,035** (84th pct), judged 2/4; r2 score not in the beat record and the board stays hidden to the API. Trajectory is worsening: 72nd pct (r1) → 84th pct (r2), same direction as the r1 concern. Verdict stays HOLD — a resubmit cannot change already-judged rounds, quota stays 0/2, and no judge feedback or surfaced defect has appeared that would give a concrete lever.
 - **Round 1 result (06:37 CST beat)**: rank **6,190/8,608** (72nd pct), score **429,841**, judged 1/4. gap.py re-run confirms board still hidden to the API (`field 0`, `our_match none`) — the rank/score above come from the dispatch beat record; prize line and top1 remain invisible.
 - **Loss decomposition**: blind-track entry — no per-round trajectory or judge-dimension breakdown published (no judge feedback visible); single-round score only.
 - **Levers if later rounds land outside the prize line**: (1) read judge feedback first, then decide — do not resubmit blind; (2) if feedback points at polish/juice, a resubmit has 2 quota and until closes 2026-12-14 00:00 CST; (3) verify a compliant transcript bundle exists (`.dsh/sessions`) before any resubmit — the same constraint that blocked best-maze applies here.
@@ -46,8 +47,8 @@ Blind judging scores are not dev-leaderboard signals: no practice-replay extrapo
 
 ## Watch items (not blockers)
 
-- **Blind round 2 cutoff 2026-12-13 12:00 CST** (rounds 3–4 follow, closes 2026-12-14 00:00 CST) — re-run gap.py and refresh this report within 2h of each round's results per qa/README.md.
-- **§9 response due 07:15 CST today** — no response file on disk at 07:05; HOLD carries no auto-KILL but the response file is still owed by agent 5.
+- **Blind round 3 next; closes 2026-12-14 00:00 CST (16:00Z)** — re-run gap.py and refresh this report within 2h of each round's results per qa/README.md. With r1→r2 both outside the top half, the realistic path is finishing the run and reserving quota unless judge feedback appears.
+- **qa-src transcript bundle still missing** (noted in every recent beat) — no compliant bundle on file, so any resubmit would be blocked by the same constraint that applied to best-maze.
 - **Resubmit quota.** 0 of 2 used — preserve unless a defect or judge feedback gives a concrete lever; check transcript-bundle availability first.
 
 ---
