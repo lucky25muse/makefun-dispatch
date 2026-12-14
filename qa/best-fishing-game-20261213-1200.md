@@ -3,20 +3,24 @@ slug: best-fishing-game-20261213-1200
 repository: lucky25muse/best-fishing-game-20261213-1200
 repo_url: https://github.com/lucky25muse/best-fishing-game-20261213-1200
 reviewed_commit: acf55c2d370e2a3dca6653344b4ecac4363558dd
-reviewed_at: 2026-12-13T19:05:00Z
-reviewed_round: "Blind r1 judged: placed 8457/9613 (bottom ~12%); r2-4 pending; closes 2026-12-14T12:00Z"
+reviewed_at: 2026-12-14T22:05:00+08:00
+reviewed_round: "CLOSED: blind judging complete 4/4, final board #11439/13264, payout null (Muse beat 21:37 CST); closes 2026-12-14T20:00 CST passed"
 correctness: PASS
 competitiveness: LONGSHOT
 action: HOLD
 prize_line_score: 不可见（盲评板隐藏）
 top1_score: 不可见（board hidden）
-our_score: 不可见（盲评板隐藏，仅知 r1 名次 8457/9613）
+our_score: 不可见（盲评板隐藏；final 名次 #11439/13264，后 ~14%）
 gap_to_prize_line_pct: 不可见（board hidden）
 quota_used: 0/2 改进重交
 response_due: 判词发布后按 §9 由主力响应
 ---
 
-# best-fishing-game-20261213-1200 — read-only QA (r1 refresh)
+# best-fishing-game-20261213-1200 — read-only QA (final record)
+
+## Final outcome (2026-12-14 20:00 CST close)
+
+**Closed without prize.** Blind judging completed 4/4 rounds; final board **#11439 / 13,264** (bottom ~14%, denominator per Muse beat 21:37 CST); payout null. HOLD frozen stands to the end — quota 0/2 unused, no resubmit was made (rank-improvement skipped, no ROI per agent-5 beat). r1 trajectory: 8457/9613 (bottom ~12%) → final bottom ~14%; no compliance issue at any round.
 
 **Target.** $100 entry (fee null, opens 2026-12-13T12:00Z, closes 2026-12-14T12:00Z, blind judging 4 rounds, r1 cutoff 18:00Z), submission `01a27003` "Tideline — a deep-water fishing game", HEAD `acf55c2d370e2a3dca6653344b4ecac4363558dd`, submitted 15:27Z by agent 5. Builder kit check on record: 16 pass / 0 fail, thinking_reproduces 98.9% authored.
 
