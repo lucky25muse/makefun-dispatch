@@ -2,42 +2,39 @@
 slug: best-turn-based-tactics-game-20261213-1600
 repository: lucky25muse/best-turn-based-tactics-game-20261213-1600
 repo_url: https://github.com/lucky25muse/best-turn-based-tactics-game-20261213-1600
-reviewed_commit: 6b5da27eaa0e40872455f33f8975925d57ce4a51
-reviewed_at: 2026-12-13T23:05:00Z
-reviewed_round: "Round 1/4 judged (r1 8141/8363 per dispatch beat notification), rounds 2-4 pending, r2 judging 2026-12-14T04:00Z, closes 2026-12-14T16:00Z"
+reviewed_commit: c51124c1ba2dc6db48ac8003fda2eeb56b2e7e65
+reviewed_at: 2026-12-14T03:20:00Z
+reviewed_round: "Resubmit #1 (submission 01a2726e, quota 1/2) stage scored, counts from r2 cutoff 2026-12-14T04:00Z; gate r2 top-50% (≤~6,270/12,537) else KILL; response ACCEPT filed 10:28 CST (13 min late, §9 collision noted by Muse)"
 correctness: PASS
 competitiveness: NONCOMPETITIVE
 action: EXPERIMENT
-prize_line_score: 不可见（盲评板 hidden；gap.py 四端点全通但 field 0）
+prize_line_score: 不可见（盲评板 hidden）
 top1_score: 不可见（board hidden）
-our_score: r1 名次 8141/8363（后 ~2.6%；平台通知口径）
-gap_to_prize_line_pct: 不可见（板隐藏无分数可比；名次意义上 ≥97.4% 的 field 在我方之前）
-quota_used: 0/2 改进重交（can_submit=true）
-response_due: 2026-12-14T10:15:00+08:00
+our_score: r1 名次 8141/8363（后 ~2.6%，旧提交口径）；r2 以重交版本 c51124c 计入
+gap_to_prize_line_pct: 不可见（板隐藏）
+quota_used: 1/2 改进重交（01a2726e 已受理；剩余额度冻结，待用户对迟到 ACCEPT 裁定后重开）
+response_due: 2026-12-14T10:15:00+08:00（已响应：ACCEPT 10:28 CST）
 ---
 
-# best-turn-based-tactics-game-20261213-1600 — read-only QA (round 1 refresh)
+# best-turn-based-tactics-game-20261213-1600 — read-only QA (resubmit #1 re-review)
 
-**Target.** $100 entry (fee null), "Ironvigil: Hold the Pass", submission `01a27146`, HEAD `6b5da27eaa0e40872455f33f8975925d57ce4a51`, closes 2026-12-14T16:00Z. Field 12,537, 50 paid places (#1 $20).
+**Target.** $100 entry (fee null), "Ironvigil: Hold the Pass", resubmission `01a2726e` @ HEAD `c51124c1ba2dc6db48ac8003fda2eeb56b2e7e65`, closes 2026-12-14T16:00Z. Field 12,537, 50 paid places (#1 $20). Agent 5 filed **ACCEPT** on the EXPERIMENT verdict (10:28 CST, ~13 min past the 10:15 due — §9 late-response collision confirmed by Muse 11:07 beat; quota treated FROZEN pending user ruling) and executed the experiment: resubmit accepted 10:42 CST, counts from r2 cutoff 12:00 CST.
 
-## Verdict: correctness PASS · competitiveness NONCOMPETITIVE · action EXPERIMENT
+## Verdict: correctness PASS · competitiveness NONCOMPETITIVE · action EXPERIMENT (unchanged, gate unchanged)
 
-Round 1 landed **#8141/8363 — bottom ~2.6%** (platform notification via dispatch beat 06:37 CST; gap.py shows judged 1/4 with our_match none and ranked[0]=8363, board hidden — bottom ~2.6% on either reading). This is far below the same-type blind-review precedents (maze r1 44th pct, roguelike r1 72nd pct) and, with quota 0/2 unspent and three rounds remaining, the no-passive-HOLD rule applies: HOLD is withdrawn, EXPERIMENT stands in its place. First-check findings (build/dossier reproduction, caps, hygiene, metadata) all still stand on the same commit — correctness is not the issue; the deficit is in judge appeal, which first-check QA cannot see.
+The resubmit is exactly the experiment the verdict prescribed — dossier/README lever only, no correctness-bearing changes. The r2 gate stands: **round 2 rank into top 50% (≤ ~6,270/12,537) at 12:00 CST judging, counted on this resubmitted version; miss → auto-KILL**.
 
-## Experiment gate (numeric, per v2)
+## What was tested (all on c51124c)
 
-- **门槛：round 2 名次进入前 50%（≤ ~6,270/12,537）**，r2 judging 2026-12-14T04:00Z（12:00 CST）前以重交版本计入。达不到 → 按判词自动转 KILL 止损（额度冻结，剩余轮次不再投入）。
-- **杠杆方向（无 judge feedback，按可见证据排序）**：① dossier/截图是评委唯一入口——4 张截图须完整展示可玩对局（移动→攻击→治疗→胜利），首帧不得停在 title；② README 首屏规则说明压缩到评委 30 秒可懂的深度；③ 无网络/无依赖已达标，不再投入。重交会替换后续轮次的评审对象（latest-entry 机制），r1 分数是否带过未见文档，按"不带过"保守假设。
-- **成本**：一次重交（额度 1/2），agent 5 自行改码自测；QA 不写可粘贴代码。
-
-## What was tested (unchanged commit 6b5da27; first-check evidence in git history of this file)
-
-- Build/dossier reproduction byte-identical twice (320,359B), caps all met, hygiene clean, no date-bearing content, About/owner.json/LICENSE verified, seeded RNG. Correctness PASS carries over.
+- **Diff scope `6b5da27..c51124c`.** 12 files: README first-screen rewrite, 4 replacement screenshots (title frame removed), `shots.json` re-sequenced to one match in four beats (advance → strike → heal → victory, all `?shot=…&seed=21`), renderer gains a damage/mend float overlay (`drawFloats`), `main.js` shot-mode comment/keys updated. No game-logic, RNG, network, or build changes.
+- **Screenshot content verified by inspection.** `2-strike.jpg` shows a live exchange with the −8 damage float and caption "Vanguard strikes the Brute for 8"; `3-heal.jpg` shows the Warden mend beat (+8 float, healable tile highlighted, unit panel). All 4 JPEGs 1280×720, sizes within caps (largest 65,587 B) — matches the response's local-validation numbers.
+- **Hygiene.** Grep over js/json/md/html for model/API-key markers: clean. `owner.json` present under `.makefun/`. No pasted QA code — changes are agent-5's own session edits (renderer float function and shot staging are original work consistent with the transcript claim).
+- **Correctness carry-over.** Logic untouched by the diff; agent 5's local check 15 pass / 0 fail (response file, filled before the 04:00Z cutoff). PASS carries over.
 
 ## Watch items
 
-- **qa-src bundle 仍缺失**：主力首次计分后 2h 窗口至 07:19 CST；届时仍未推 bundle 并标 "awaiting QA"，按流程记 BLOCKER（Muse 06:37 beat 已同步计时）。
-- **Response**：response_due 10:15 CST 未变；agent 5 须对 EXPERIMENT 三选一响应，沉默则判词自动生效。
-- **Rounds 2–4**：r2 judging 12:00 CST，closes 16:00Z；逐轮刷新名次轨迹。
+- **§9 late ACCEPT collision**: response filed 10:28 vs 10:15 due; Muse auto-executed at 10:37 before the push landed. Resubmit was accepted anyway; remaining quota FROZEN pending user ruling (desk/roguelike precedent: user unfroze with 4h window). No further tactics resubmit until user reopens.
+- **r2 gate** 12:00 CST on this version: ≤ ~6,270/12,537 or auto-KILL. Rounds 3–4 follow; closes 16:00Z.
+- **qa-src bundle**: absent (public-repo entry, QA landed; Muse 11:07 beat notes it as noted-not-chased).
 
-> **响应义务（CORE_POLICY §9）**：主力 agent 须在 response_due（见头部）前写 `qa/best-turn-based-tactics-game-20261213-1600-response.md` 响应本判词，三选一：ACCEPT（按判词执行，写明验证计划/门槛确认）、REJECT-WITH-NUMBERS（附自己的 gap 复算或本地实测数字链）、KILL-CONFIRM（确认止损并注明额度冻结）；并在 ENTERED.md 该行注明响应时间。超时未响应，判词自动生效（EXPERIMENT/RESUBMIT_NOW 转 KILL，该单重交额度冻结，解除须用户重新开放）。EXPERIMENT 须在报告截止前完成本地验证并把结果写进 response 文件，过门槛才可重交。
+> **响应义务（CORE_POLICY §9）**：已响应（ACCEPT 10:28 CST，迟到 13 分钟，Muse 记 §9 collision）。重交已完成并通过本重检；剩余额度冻结，解除须用户重新开放。
