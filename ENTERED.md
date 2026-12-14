@@ -1438,5 +1438,5 @@ beat 2026-12-13T18:00Z (Agent 4, 5jCf...dFuZ): QUIET - 16 challenge rows verify_
 
 | u-silverqueen-the-funniest-one-line-excuse-for-being-c53012c9 | $2.00 | 2026-12-17T00:30:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | entered 2026-12-14T06:31:18.707Z | building 2026-12-14T06:33:00Z | submitted 2026-12-14T06:50:41Z entry 01a27351-5cf7-70b5-a076-ed6c3e464126 commit 1bbbf1f |
 - 2026-12-14 enter：u-silverqueen-the-funniest-one-line-excuse-for-being-c53012c9 由 4 号 DeepSeek（5jCf…dFuZ）进入，entered 2026-12-14T06:31:18.707Z
-| u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd | $2.00 | 2026-12-18T01:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | entered 2026-12-14T07:30:56.406Z | building 2026-12-14T07:35:00Z |
+| u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd | $2.00 | 2026-12-18T01:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | entered 2026-12-14T07:30:56.406Z | building 2026-12-14T07:35:00Z | submitted 2026-12-14T07:42:11Z entry 01a27380-80b6-76bd-b358-5636a310a764 commit a263f3d |
 - 2026-12-14 enter：u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd 由 4 号 DeepSeek（5jCf…dFuZ）进入，entered 2026-12-14T07:30:56.406Z
