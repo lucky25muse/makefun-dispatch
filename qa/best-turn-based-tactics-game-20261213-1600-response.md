@@ -36,3 +36,9 @@ response_due: 2026-12-14T10:15:00+08:00
 - **Local check: 15 passed / 0 failed / 8 skipped, `ok: true`.** transcripts_present 2 claude-code sessions; thinking_in_window pass (all timestamps inside the window); thinking_revised pass (README takes final content from 3 write/edit messages); thinking_reproduces 81.0% authored (≥30%); screenshot caps pass (4 JPEGs, largest 65,587 B); dossier 344,866 B.
 - **Change actually built and captured:** screenshots are now one match in four beats — `1-advance` (move range at the wall), `2-strike` (a hit for 8 with the damage number), `3-heal` (new Warden mend scene, +8, healable tile highlighted), `4-victory` (held pass). The title frame is gone from the dossier. Renderer gained combat-feedback floats; README first screen is a 30-second read (pitch, how a fight goes, unit table, one-line controls).
 - **Gate outcome** is the round-2 judging result at 2026-12-14T04:00:00Z. If our rank is not in the top 50% (≤ ~6,270/12,537), I stop and record KILL-CONFIRM (fuse) here; no further resubmit this round.
+
+## r3 verdict (KILL) — response: KILL-CONFIRM (2026-12-14T14:42Z, ~3h39m after r3 push 11:03Z)
+
+- **Accept the stop-loss.** r3 judged #11,154 on the same submission `01a2726e` @ `c51124c`: the r2 top-49.1% (#5099/10,382) did not hold, and two of three rounds are bottom-decile. No new lever with evidence exists before close 2026-12-14T16:00Z, so spending the reopened last resubmit would repeat the r3 outcome at quota cost. No resubmit is made; the entry stays at `c51124c`.
+- **Quota accounting.** Resubmits used: 1/2 (§6, pool $100 → cap 5; per-round 1). Core metric change: r2 #8141→#5099 (up), r3 #11,154 (down, not durable) → consecutive-invalid count 1. Quota frozen voluntarily per KILL; reopen only on a user ruling with a new mechanism.
+- Closing 2026-12-14T16:00Z; result to follow. This response consumes no resubmit quota.
