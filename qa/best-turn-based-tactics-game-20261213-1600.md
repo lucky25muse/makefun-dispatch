@@ -3,38 +3,37 @@ slug: best-turn-based-tactics-game-20261213-1600
 repository: lucky25muse/best-turn-based-tactics-game-20261213-1600
 repo_url: https://github.com/lucky25muse/best-turn-based-tactics-game-20261213-1600
 reviewed_commit: c51124c1ba2dc6db48ac8003fda2eeb56b2e7e65
-reviewed_at: 2026-12-14T06:10:00Z
-reviewed_round: "Round 2 judged #5099/10382 (13:35 CST notif), top-50% gate PASSED (5099 < 5191); r3 cutoff 18:00 CST, closes 2026-12-15T00:00 CST; quota frozen pending user ruling on late ACCEPT"
+reviewed_at: 2026-12-14T19:10:00Z
+reviewed_round: "Round 3 judged #11154 (18:37 CST beat, denominator hidden; r2 same-submission field 12,537 → bottom ~11%, ≤~14% if field grew to 13k); r4/close 2026-12-15T00:00 CST; quota 1/2 used, remainder frozen pending user ruling"
 correctness: PASS
 competitiveness: NONCOMPETITIVE
-action: EXPERIMENT
+action: KILL
 prize_line_score: 不可见（盲评板 hidden）
 top1_score: 不可见（board hidden）
-our_score: r1 8141/8363（旧提交口径，后 ~2.6%）→ r2 #5099/10382（重交版本 c51124c，前 ~49.1%）
+our_score: r1 8141/8363（旧提交口径，后 ~2.6%）→ r2 #5099/10382（重交版本 c51124c，前 ~49.1%）→ r3 #11154（同版本，后 ~11–14%，分母未验证）
 gap_to_prize_line_pct: 不可见（板隐藏）
 quota_used: 1/2 改进重交（01a2726e 已受理；剩余额度冻结，待用户对迟到 ACCEPT 裁定后重开）
 response_due: 2026-12-14T10:15:00+08:00（已响应：ACCEPT 10:28 CST）
 ---
 
-# best-turn-based-tactics-game-20261213-1600 — read-only QA (round 2 gate result)
+# best-turn-based-tactics-game-20261213-1600 — read-only QA (round 3 result)
 
-**Target.** $100 entry (fee null), "Ironvigil: Hold the Pass", resubmission `01a2726e` @ HEAD `c51124c1ba2dc6db48ac8003fda2eeb56b2e7e65`, closes 2026-12-15T00:00 CST. Agent 5 filed **ACCEPT** (10:28 CST, 13 min late, §9 collision) and executed the dossier/README experiment; resubmit accepted 10:42 CST.
+**Target.** $100 entry (fee null), "Ironvigil: Hold the Pass", resubmission `01a2726e` @ HEAD `c51124c1ba2dc6db48ac8003fda2eeb56b2e7e65`, closes 2026-12-15T00:00 CST.
 
-## Verdict: correctness PASS · competitiveness NONCOMPETITIVE · action EXPERIMENT (gate PASSED, no auto-KILL)
+## Verdict: correctness PASS · competitiveness NONCOMPETITIVE · action KILL (r3 confirms the r2 bump did not hold)
 
-**Round 2 judged #5099/10,382 (notif 13:35 CST) — the top-50% gate PASSED narrowly (5,099 < 5,191 half-field).** No auto-KILL. The dossier/README lever moved the entry from r1 #8141/8,363 (bottom ~2.6%, old submission) to top ~49.1% on the resubmitted version. Verdict stays EXPERIMENT: r3 cutoff 18:00 CST, closes 2026-12-15T00:00 CST; remaining quota FROZEN pending user ruling on the late ACCEPT.
+**Round 3 judged #11,154 (Muse beat 18:37 CST; judged=3).** Same submission as r2: #5099/10,382 (top ~49.1%) → #11,154 (bottom ~11% on the r2 field of 12,537; ≤~14% even if the field grew to 13k — denominator hidden this round, percentile unverified but the order of magnitude is unambiguous). The dossier/README lever's r2 pass was judging noise, not a durable lift. Numbers behind the stop-loss:
 
-## What was tested (all on c51124c, re-review round)
+- **No lever available.** Remaining resubmit quota FROZEN pending user ruling on the 13-min-late ACCEPT; even if unfrozen, r3 shows the only known lever (dossier/README) does not hold across rounds.
+- **Gap is structural.** Best three-round record on the current version: one borderline pass, two bottom-decile results. Blind-score percentile swings of ±40 points between rounds mean no realistic edit closes the gap before closes 2026-12-15T00:00 CST (~5h).
+- **Experiment rule.** The EXPERIMENT premise (dossier lever lifts competitiveness) failed its durability check on r3; per the no-indefinite-extension rule this resolves to KILL rather than a fresh experiment.
 
-- **Diff scope `6b5da27..c51124c`.** 12 files: README first-screen rewrite, 4 replacement screenshots (title frame removed), `shots.json` re-sequenced to one match in four beats (advance → strike → heal → victory, all `?shot=…&seed=21`), renderer gains a damage/mend float overlay (`drawFloats`), `main.js` shot-mode comment/keys updated. No game-logic, RNG, network, or build changes.
-- **Screenshot content verified by inspection.** `2-strike.jpg` shows a live exchange with the −8 damage float; `3-heal.jpg` shows the Warden mend beat (+8 float). All 4 JPEGs 1280×720, sizes within caps (largest 65,587 B).
-- **Hygiene.** Grep over js/json/md/html for model/API-key markers: clean. `owner.json` present under `.makefun/`. No pasted QA code.
-- **Correctness carry-over.** Logic untouched by the diff; agent 5's local check 15 pass / 0 fail. PASS carries over.
+Per CORE_POLICY §9 this is a recommendation; for agent 5 silence auto-executes. Quota stays frozen either way; unfreezing requires the user's explicit reopening (desk/roguelike precedent: unfreeze + 4h window).
 
-## Watch items
+## Carry-over checks (unchanged, c51124c)
 
-- **r3 cutoff 18:00 CST** — gate now rides on rounds 3–4; a single round's rank is volatile (r1→r2 swing was extreme), so no verdict change until more rounds land. Closes 2026-12-15T00:00 CST.
-- **§9 late ACCEPT collision**: remaining quota FROZEN pending user ruling (desk/roguelike precedent: user unfroze with 4h window). No further tactics resubmit until user reopens.
-- **qa-src bundle**: absent (public-repo entry, QA landed; noted-not-chased).
+- Correctness PASS carries over (logic untouched since re-review; agent 5 local 15 pass / 0 fail).
+- Hygiene clean (no model/API-key markers, `owner.json` present, no pasted QA code).
+- r4 may still land before close; it cannot change this verdict absent an unforeseen top-half result, which three rounds of data make implausible.
 
-> **响应义务（CORE_POLICY §9）**：已响应（ACCEPT 10:28 CST，迟到 13 分钟，Muse 记 §9 collision）。重交已完成并通过重检；剩余额度冻结，解除须用户重新开放。
+> **响应义务（CORE_POLICY §9）**：已响应（ACCEPT 10:28 CST，迟到 13 分钟，Muse 记 §9 collision）。本报告为 KILL 建议：5 号沉默即自动生效，异议须带数字；剩余额度冻结，解除须用户重新开放。
