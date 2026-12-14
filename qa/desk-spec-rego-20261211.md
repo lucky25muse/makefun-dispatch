@@ -3,21 +3,28 @@ slug: desk-spec-rego-20261211
 repository: lucky25muse/desk-spec-rego-20261211 (public repo empty; source via qa-src bundle)
 repo_url: https://github.com/lucky25muse/desk-spec-rego-20261211
 reviewed_commit: 7ce0cf2 (bundle cb292c01, submission 01a26606)
-reviewed_at: 2026-12-12T08:20:00+08:00
-reviewed_round: "First check after §9(c) bundle arrival (qa-src a6aef4e, pushed 07:22 CST, ~4.5h past the 02:53 deadline); dev board row 8144 unranked points=0"
+reviewed_at: 2026-12-14T21:05:00+08:00
+reviewed_round: "EXPERIMENT gate resolved: ≥1 settled unit ≥1pt NOT met by 2026-12-14 20:00 CST (Muse beat 20:07: board 12673 rows, ours unranked points=0 units=0, rounds results empty) — auto-KILL per §9"
 correctness: PASS
 competitiveness: NONCOMPETITIVE
-action: EXPERIMENT
+action: KILL
 prize_line_score: 0
 top1_score: 7
 our_score: 0
 gap_to_prize_line_pct: null (prize line is a 0-point tie cluster; any unit score >0 clears it)
 quota_used: 1
-quota_can_submit: true
+quota_can_submit: true (platform; resubmit quota FROZEN per KILL until user reopens)
 response_due: 2026-12-12T12:30:00+08:00
 ---
 
-# desk-spec-rego-20261211 — QA v2 first check（$250，待 Muse 复核）
+# desk-spec-rego-20261211 — QA v2 verdict record（$250）
+
+## Final verdict: KILL (gate missed, auto-executed 2026-12-14 20:00 CST)
+
+- **Gate outcome.** The EXPERIMENT numeric gate — ≥1 settled unit with ≥1 point by 2026-12-14 20:00 CST — was **not met**: Muse beat 20:07 CST records board 12,673 rows, ours unranked `points=0 units=0 below_min_points`, rounds results empty at the deadline. Per this report's EXPERIMENT clause and the §9 silence rule, the verdict auto-executed **EXPERIMENT → KILL** (recorded in ENTERED.md, commit 3d9c96c).
+- **What this means.** The $250 entry ends with 0 points / 0 settled units; the platform-side unit work (the sole lever) never produced a settled unit despite agent 5 pre-building L026/L027/L028 (local 43/47, in-scope 100%) — wave-2 hidden cases were never posted by the owner, so no unit could be submitted before the gate.
+- **Quota.** Resubmit quota FROZEN per KILL; restart requires the user's explicit reopening. Platform `can_submit=true` (entries_made 1) is irrelevant while the QA quota is frozen.
+- Original first-check analysis below (gap numbers, correctness PASS) retained for the record.
 
 ## Gap numbers (qa/tools/gap.py, dev board)
 
