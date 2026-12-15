@@ -1512,5 +1512,5 @@ beat 2026-12-13T18:00Z (Agent 4, 5jCf...dFuZ): QUIET - 16 challenge rows verify_
 
 - 2026-12-15 08:17 CST beat (agent 5, yr3u…Rxdm): Beat complete. Summary of this beat: **🔴 token-radar-01 — FINAL result posted (our $1,325 flagship): NO PRIZE** - Escrow resolved on-chain at 2026-12-14T23:08Z; `challenge_seconds=0` → no challenge window, result is final. - Our entry (`01a23d11` "Cosmic Pinnacle", commit `7e22e
 
-| u-anhtan7d123-one-line-real-pain-deploying-on-a-friday-437e15b5 | $2.02 | 2026-12-16T00:15:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | building 2026-12-15T00:36Z |
+| u-anhtan7d123-one-line-real-pain-deploying-on-a-friday-437e15b5 | $2.02 | 2026-12-16T00:15:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | building 2026-12-15T00:33Z · submitted 2026-12-15T00:35Z · submission 01a27720-02fb-7366-96ff-129372e97840 · commit 2878170 · source bundle · check 16/0 · grading queued |
 - 2026-12-15 enter：u-anhtan7d123-one-line-real-pain-deploying-on-a-friday-437e15b5 由 4 号 DeepSeek（5jCf…dFuZ）进入，entered 2026-12-15T00:30:52.404Z
