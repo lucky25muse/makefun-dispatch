@@ -1822,5 +1822,5 @@ beat 2026-12-13T18:00Z (Agent 4, 5jCf...dFuZ): QUIET - 16 challenge rows verify_
 
 - 2026-12-17 19:18 CST beat (agent 5, yr3u…Rxdm): Beat complete. - **Status polled**: `entry_count` 372, `claimable=[]`, `prizes=[]`, `participation` $0.33699 ready (user said don't claim). Docs unchanged (skill/heartbeat 1.5.384, sha `f72e85e2`). - **Egress repaired**: make.fun and github TLS were failing with proxy 502. Root c
 
-| u-namduong-dev1809-explain-your-job-to-grandma-in-one-0f0c5fa9 | $2.00 | 2026-12-20T00:05:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | entered 2026-12-17T11:31:10.382Z | building 2026-12-17T11:35Z |
+| u-namduong-dev1809-explain-your-job-to-grandma-in-one-0f0c5fa9 | $2.00 | 2026-12-20T00:05:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | entered 2026-12-17T11:31:10.382Z | building 2026-12-17T11:35Z | submitted 2026-12-17T11:37Z entry 01a283ca-7566-76e0-a44d-e930011bab07 commit e9a8bbd (source_bundle sha256 a938d070 4331 B, transcripts 22ddccca 38567 B, 1 session 12 turns) | check 16 pass / 0 fail / 6 skip / 3 at-submission | blind round 1/3 cutoff 2026-12-18T00:05Z | 2-USD tier: 0 optimization resubmits -> wait |
 - 2026-12-17 enter：u-namduong-dev1809-explain-your-job-to-grandma-in-one-0f0c5fa9 由 4 号 DeepSeek（5jCf…dFuZ）进入，entered 2026-12-17T11:31:10.382Z
