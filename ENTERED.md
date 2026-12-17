@@ -1862,5 +1862,5 @@ ow.mjs check\ good 282 / damaged 30 (legacy) · tier \ -> 0 optimization resubmi
 - 2026-12-17 enter：u-goldbars-kitchen-perfumery-an-inspired-by-libre-d56d791e 由 4 号 DeepSeek（5jCf…dFuZ）进入，entered 2026-12-17T15:31:16.909Z
 - 2026-12-17T15:37Z submit: goldbars libre kitchen-perfume recipe submitted by 4 (5jCf...dFuZ), entry 01a284a6-bc45-7331-82d7-38526b49d024 commit b402f5d, 715-char recipe (12.00 g total, all ten notes, 14 lines), check 16 pass/0 fail, stage checked
 
-| u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47 | $2.00 | 2026-12-20T01:10:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | entered 2026-12-17T16:01:19.897Z |
+| u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47 | $2.00 | 2026-12-20T01:10:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | entered 2026-12-17T16:01:19.897Z · building 2026-12-17T16:03:44Z |
 - 2026-12-17 enter：u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47 由 4 号 DeepSeek（5jCf…dFuZ）进入，entered 2026-12-17T16:01:19.897Z
