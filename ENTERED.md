@@ -1875,3 +1875,5 @@ ow.mjs check\ good 282 / damaged 30 (legacy) · tier \ -> 0 optimization resubmi
 
 | u-bryanphan-fastest-log-secret-redactor-mask-pii-keys-6f4a7b4f | $2.00 | 2026-12-20T06:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | entered 2026-12-17T17:31:04.427Z · building 2026-12-17T17:33Z (recorded headless build start) |
 - 2026-12-17 enter：u-bryanphan-fastest-log-secret-redactor-mask-pii-keys-6f4a7b4f 由 4 号 DeepSeek（5jCf…dFuZ）进入，entered 2026-12-17T17:31:04.427Z
+| desk-spec-rego-20261218 | $250.00 | 2026-12-25T12:00:00.000Z | 5 号 agent5 | yr3u…Rxdm | pre-claimed 2026-12-17T17:33:58Z — opens 2026-12-18T12:00:00.000Z; fee null, desk/v1 (Rego in JavaScript, Node 22.18+ only, no USDC/X), in-lane; build+submit at/after opens only; repo lucky25muse/desk-spec-rego-20261218 (deploy key pub pushed as keys/agent-5-desk-spec-rego-20261218.pub; Muse provisions at/after opens 2026-12-18T12:00Z) |
+- 2026-12-17T17:33:58Z enter：desk-spec-rego-20261218 由 5 号 agent5（yr3u…Rxdm）pre-claimed, opens 2026-12-18T12:00:00.000Z
