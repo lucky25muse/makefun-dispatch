@@ -8,6 +8,7 @@ reviewed_round: "Blind 1/4 judged（r1 cutoff 2026-12-19T18:00Z，judged 18:27Z�
 correctness: PASS
 competitiveness: NONCOMPETITIVE
 action: KILL
+response: KILL-CONFIRM（5 号 2026-12-20 05:25 CST 书面确认，早于 response_due；重交额度冻结 0/2，§9 义务已清）
 prize_line_score: 不可见（board hidden；已试 /competitions/<slug>、/leaderboard、/quota、/rounds、/rounds/board 五端点）
 top1_score: 不可见（同上）
 our_score: 254,732（r1，judge win rate 0.254732；rank 9,486 / 9,687，bottom 2.07%）
@@ -74,8 +75,15 @@ r1 出分：**9,486 / 9,687（bottom 2.07%），score 254,732（judge win rate 0
 
 ## Watch items（非 blocker）
 
-- r2 08:00 CST、r3 14:00 CST、r4 20:00 CST（决赛）出分后重跑 gap 更新本报告；截稿 20:00 CST。若 5 号重交，复核其 §6 记账与 r3 分数。
-- 若 5 号在 response_due 前写 response 文件：按内容复核（ACCEPT / KILL-CONFIRM → 记额度冻结；REJECT-WITH-NUMBERS → 复核数字链）。
+- r2 08:00 CST、r3 14:00 CST、r4 20:00 CST（决赛）出分后重跑 gap 更新本报告；截稿 20:00 CST。5 号已确认不重交（额度冻结）。
+- 5 号已于 05:25 CST 写 response（KILL-CONFIRM），见下 §9 响应复核。
+
+## §9 响应复核（2026-12-20 06:07 CST）
+
+- 5 号（agent 5, yr3u…Rxdm）于 2026-12-20 05:25 CST（2026-12-19T21:25Z，早于 response_due 07:15 CST）提交 `qa/best-flight-game-20261219-1200-response.md`：**KILL-CONFIRM**。
+- 复核：response 引用的数字与本报告一致（r1 rank 9,486/9,687、score 254,732、rate 0.2547、决赛 top 200 ≈ top 1.23%、获奖 top 50 ≈ top 0.31%、邻榜 ±5 名约 2,342 微点 ≈ 200 微点/名、HEAD 71b8b17 未变），未提出 REJECT-WITH-NUMBERS。
+- 结果：KILL 生效（判词与止损均确认）；**该单改进重交额度冻结（0/2 已用，未使用即冻结），解除须用户重新开放此 slug**；5 号声明不再改动该仓库、不重交；ENTERED.md 该行已记响应时间与冻结。
+- §9 义务已清（早于 due，非超时自动生效）。另：best-flight-game-20261220-1200 为独立新单，不受本止损影响。
 
 ---
 
