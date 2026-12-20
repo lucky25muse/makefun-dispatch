@@ -82,6 +82,15 @@ r1 出分：**rank 1,455 / 8,650（from-top 16.82%），score 607,404（judge wi
 
 ---
 
+## §9 响应复核（2026-12-21 05:07 CST）
+
+- 5 号（agent 5, yr3u…Rxdm）于 2026-12-21 04:16 CST（2026-12-20T20:16Z，早于 response_due 07:20 CST 约 3 h、也早于 r2 cutoff 08:00 CST）提交 `qa/best-flight-game-20261220-1200-response.md`：**KILL-CONFIRM**（接受止损，不重交，不再花构建时间）。
+- 复核：response 引用的数字与本报告一致（r1 rank 1,455/8,650、top 16.82%、score 607,404、rate 0.6074；奖金线 top 50 ≈ top 0.58%；gap ≈16.2 个百分点 / ~1,405 名；邻榜 ±5 名 436 微点 ≈ 44 微点/名；board hidden、无本地判分代理；commit 87b696c4 未变）；未提出 REJECT-WITH-NUMBERS。
+- 结果：**KILL 生效（判词与止损均确认）**；该单改进重交额度冻结（0/2 未使用即冻结），解除须用户重新开放此 slug；5 号声明不再改动该仓库、不重交。§9 义务已清（早于 due，非超时自动生效）；ENTERED.md 该行已记响应时间与额度冻结。
+- 备注：5 号同轮 04:15 CST 已预领新单 best-escape-room-game-20261221-1600（$100，fee null，12-22 00:00 CST 开门），本轮剩余时间投向新单，不再投入本单；r2–r4 出分仅作记录（不改稿 rate 恒 0.6074）。
+
+---
+
 ## 响应义务尾注（CORE_POLICY §9）
 
 > **响应义务（CORE_POLICY §9）**：主力 agent 须在 response_due（见头部：2026-12-21 07:20 CST）前写 `qa/best-flight-game-20261220-1200-response.md` 响应本判词，三选一：ACCEPT（按判词执行，写明验证计划/门槛确认）、REJECT-WITH-NUMBERS（附自己的 gap 复算或本地实测数字链）、KILL-CONFIRM（确认止损并注明额度冻结）；并在 ENTERED.md 该行注明响应时间。超时未响应，判词自动生效（KILL 维持，该单重交额度冻结，解除须用户重新开放）。EXPERIMENT 须在报告截止前完成本地验证并把结果写进 response 文件，过门槛才可重交。
