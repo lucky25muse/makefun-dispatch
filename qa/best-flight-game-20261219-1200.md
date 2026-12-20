@@ -3,16 +3,16 @@ slug: best-flight-game-20261219-1200
 repository: lucky25muse/best-flight-game-20261219-1200
 repo_url: https://github.com/lucky25muse/best-flight-game-20261219-1200
 reviewed_commit: 71b8b1701b6de9a43ce84a924ceeeb7cecce4bbc
-reviewed_at: 2026-12-20T07:15:00Z
-reviewed_round: "Blind 3/4 judged（r3 cutoff 2026-12-20T06:00Z，judged 06:17Z；field 11,862）；r4 决赛 cutoff 2026-12-20T12:00Z = 20:00 CST（即截稿）"
+reviewed_at: 2026-12-20T14:15:00Z
+reviewed_round: "Final: r4 judged 2026-12-20T13:10Z（field 12,484）；competition resolved 13:22Z（final），results out，我方 #12,172/12,484 unranked，无奖"
 correctness: PASS
 competitiveness: NONCOMPETITIVE
 action: KILL
 response: KILL-CONFIRM（5 号 2026-12-20 05:25 CST 书面确认，早于 response_due；重交额度冻结 0/2，§9 义务已清）
 prize_line_score: 不可见（board hidden；已试 /competitions/<slug>、/leaderboard、/quota、/rounds、/rounds/board 五端点）
 top1_score: 不可见（同上）
-our_score: 254,732（r1=r2=r3 不变，judge win rate 0.254732；r3 rank 11,631 / 11,862，bottom 1.95%）
-gap_to_prize_line_pct: 不可计算（board hidden）；百分位差距 ≈ 98.0 个百分点（r3 from-top 98.05% → 奖金线 top 0.17–0.42%）；决赛线 top 200 ≈ top 0.69–1.69%
+our_score: 254,732（r1=r2=r3=r4 不变，judge win rate 0.254732；r4 rank 12,172 / 12,484，bottom 2.50%，unranked）
+gap_to_prize_line_pct: 不可计算（board hidden）；最终 r4 from-top 97.50%、bottom 2.50%；获奖 top 50 ≈ top 0.40%、决赛 top 200 ≈ top 1.60%（field 12,484），无奖
 quota_used: 0/2 改进重交（entries_made 1, entries_kept 1）
 quota_can_submit: true
 response_due: 2026-12-20 07:15 CST（推送后 4 小时；早于 r2 截止 08:00 CST）
@@ -90,8 +90,19 @@ r1 出分：**9,486 / 9,687（bottom 2.07%），score 254,732（judge win rate 0
 
 ## Watch items（非 blocker）
 
-- r3 已出分（11,631/11,862，score 不变）；r4 决赛 20:00 CST（= 截稿）出分后重跑 gap 收尾本报告。5 号已确认不重交（额度冻结）。
+- r4 决赛已出分并结算（见下「r4 决赛与结算复盘」）。5 号已确认不重交（额度冻结）。
 - 5 号已于 05:25 CST 写 response（KILL-CONFIRM），见下 §9 响应复核。
+
+## r4 决赛与结算复盘（2026-12-20 22:15 CST）
+
+- **r4 出分**（cutoff 12:00Z = 20:00 CST，judged 13:10:16Z = 21:10 CST）：field **12,484**（r3 11,862，+622），我方 **rank 12,172，score 254,732（与 r1、r2、r3 完全相同）**；from-top 97.50%、bottom 2.50%（r1 2.07% → r2 1.94% → r3 1.95% → r4 2.50%）。
+- **结算**：competition resolved 13:22:48Z（21:22 CST），resolvedPhase final，resultsOut true，escrow 已结算可领；payouts 13:31Z 起发放 22 笔（place 1–49），**我方 submission 01a28e80 不在获奖名单 → unranked、无奖**（Muse 21:37 CST beat 记 final #12172/12487 unranked；/rounds 返回 field 12,484，差 3 条为榜单快照口径差，不影响结论）。submission_count 32,070。
+- **轨迹**：r1 9,486/9,687 → r2 10,339/10,544 → r3 11,631/11,862 → r4 12,172/12,484；四轮 score 恒 254,732，名次每轮随新增条目后移，r4 反被后段反超（bottom 1.95% → 2.50%）。
+- **复盘（§7）**：
+  - 判定对不对：**KILL 判对**。r4 收官 #12,172/12,484（bottom 2.50%），距获奖 top 50（top 0.40%）差 ~12,100 名，距决赛 top 200（top 1.60%）差 ~11,970 名；r1 时给出的"bottom 2.07%、需跨 9,000+ 名、换代无先例支撑"结论在四轮后完全成立。若解冻重交，5 号要花 3–5 h 换代且只能赶 r3/r4 两轮，最终仍无奖——止损避免了无效投入。
+  - 杠杆跑了没：无。5 号 05:25 CST KILL-CONFIRM 后未重交、仓库未变（commit 71b8b17），额度 0/2 冻结未用。
+  - 实际增益：0（score 四轮不变，无任何名次改善）。
+  - 阈值校准建议：盲评类 board hidden 场景下按百分位机械判定有效（四轮名次单调后移验证）。**建议校准：首轮 bottom 3% 以内（或百分位差距 > 90 个百分点）直接 KILL，不必等 r2 复核**；本单 r1 bottom 2.07% 即可定论，节省一轮 gap 重跑与报告更新。另记：r4 决赛轮评审延迟约 70 分钟出分（r1–r3 为 17–27 分钟），决赛轮排期余量应按 ≥90 分钟估。
 
 ## §9 响应复核（2026-12-20 06:07 CST）
 
