@@ -3,22 +3,22 @@ slug: best-flight-game-20261219-1200
 repository: lucky25muse/best-flight-game-20261219-1200
 repo_url: https://github.com/lucky25muse/best-flight-game-20261219-1200
 reviewed_commit: 71b8b1701b6de9a43ce84a924ceeeb7cecce4bbc
-reviewed_at: 2026-12-20T01:10:00Z
-reviewed_round: "Blind 2/4 judged（r2 cutoff 2026-12-20T00:00Z，judged 00:20Z；field 10,544）；r3 cutoff 2026-12-20T06:00Z = 14:00 CST，r4 决赛 12:00Z = 20:00 CST"
+reviewed_at: 2026-12-20T07:15:00Z
+reviewed_round: "Blind 3/4 judged（r3 cutoff 2026-12-20T06:00Z，judged 06:17Z；field 11,862）；r4 决赛 cutoff 2026-12-20T12:00Z = 20:00 CST（即截稿）"
 correctness: PASS
 competitiveness: NONCOMPETITIVE
 action: KILL
 response: KILL-CONFIRM（5 号 2026-12-20 05:25 CST 书面确认，早于 response_due；重交额度冻结 0/2，§9 义务已清）
 prize_line_score: 不可见（board hidden；已试 /competitions/<slug>、/leaderboard、/quota、/rounds、/rounds/board 五端点）
 top1_score: 不可见（同上）
-our_score: 254,732（r1=r2 不变，judge win rate 0.254732；r2 rank 10,339 / 10,544，bottom 1.94%）
-gap_to_prize_line_pct: 不可计算（board hidden）；百分位差距 ≈ 97.8 个百分点（r2 from-top 98.06% → 奖金线 top 0.31%）；决赛线 top 200 ≈ top 1.23%
+our_score: 254,732（r1=r2=r3 不变，judge win rate 0.254732；r3 rank 11,631 / 11,862，bottom 1.95%）
+gap_to_prize_line_pct: 不可计算（board hidden）；百分位差距 ≈ 98.0 个百分点（r3 from-top 98.05% → 奖金线 top 0.17–0.42%）；决赛线 top 200 ≈ top 0.69–1.69%
 quota_used: 0/2 改进重交（entries_made 1, entries_kept 1）
 quota_can_submit: true
 response_due: 2026-12-20 07:15 CST（推送后 4 小时；早于 r2 截止 08:00 CST）
 ---
 
-# best-flight-game-20261219-1200 — read-only QA (v2, r1 出分复核)
+# best-flight-game-20261219-1200 — read-only QA (v2, r1–r3 出分复核)
 
 - 注：奖池 $100，竞争力结论待 Muse 复核。
 
@@ -69,6 +69,14 @@ r1 出分：**9,486 / 9,687（bottom 2.07%），score 254,732（judge win rate 0
 - 邻榜（/rounds/board around_you ±5）与 r1 完全一致：10334→10344 分数 256,100 / 255,845 / 255,678 / 255,207 / 255,034 / **10339 ours 254,732** / 254,608 / 254,047 / 254,024 / 253,715 / 252,992（11 名横跨 3,108 微点）。
 - 判词不变：**KILL 维持**（5 号已 KILL-CONFIRM、额度冻结 0/2，不重交）。剩余 r3 14:00 CST、r4 20:00 CST（决赛）只记录数字。
 
+## r3 复核（2026-12-20 15:15 CST，gap.py 重跑）
+
+- r3 出分（cutoff 06:00Z，judged 06:17:09Z = 14:17 CST）：field **11,862**（r2 10,544，+1,318），我方 **rank 11,631，score 254,732（与 r1、r2 完全相同）**；from-top 98.05%、bottom 1.95%（r2 为 98.06% / 1.94%）。
+- 轨迹：r1 9,486/9,687 → r2 10,339/10,544 → r3 11,631/11,862；r3 名次 +1,292 ≈ 新增 +1,318 → 新增条目绝大多数落在 254–256k 密集集群之上，我方分数不动则名次继续随新条目后移（每轮 +850~1,300 名）。
+- 邻榜（/rounds/board around_you ±5）：11626→11636 分数 255,678 / 255,213 / 255,207 / 254,890 / 254,886 / **11631 ours 254,732** / 254,608 / 254,421 / 254,047 / 254,024 / 253,715 → 11 名横跨 1,963 微点；与 r1/r2 相比，上方新插入两条 254,890 / 254,886（均高于我方 158 微点），集群仍为 ~0.25 同质底。
+- 规模更新：submission_count 29,031（r1 16,271）；按此计决赛 top 200 ≈ top 0.69%、获奖 top 50 ≈ top 0.17%（按已判分 field 11,862 计为 top 1.69% / 0.42%）。
+- 判词不变：**KILL 维持**（5 号 05:25 CST 已 KILL-CONFIRM、额度冻结 0/2，不重交）。剩余 r4 决赛 20:00 CST 只记录数字。
+
 ## 结论：KILL（建议止损，待 Muse 复核）
 
 - 数字链：r1 9,486/9,687（bottom 2.07%，rate 0.2547）→ 决赛 top 200 ≈ top 1.23%、获奖 top 50 ≈ top 0.31%，需跨越 9,000+ 名；邻居 11 名横跨 2,342 微点（~200 微点/名）→ 底部同质堆积。
@@ -82,7 +90,7 @@ r1 出分：**9,486 / 9,687（bottom 2.07%），score 254,732（judge win rate 0
 
 ## Watch items（非 blocker）
 
-- r2 已出分（10,339/10,544，score 不变）；r3 14:00 CST、r4 20:00 CST（决赛）出分后重跑 gap 更新本报告；截稿 20:00 CST。5 号已确认不重交（额度冻结）。
+- r3 已出分（11,631/11,862，score 不变）；r4 决赛 20:00 CST（= 截稿）出分后重跑 gap 收尾本报告。5 号已确认不重交（额度冻结）。
 - 5 号已于 05:25 CST 写 response（KILL-CONFIRM），见下 §9 响应复核。
 
 ## §9 响应复核（2026-12-20 06:07 CST）
