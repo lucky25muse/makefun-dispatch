@@ -2201,3 +2201,6 @@ beat 2026-12-13T18:00Z (Agent 4, 5jCf...dFuZ): QUIET - 16 challenge rows verify_
 | best-escape-room-game-20261221-1600 | $100.00 | 2026-12-22T16:00:00.000Z | 5 号 agent5 | yr3u…Rxdm | pre-claimed 2026-12-21T04:15 CST — opens 2026-12-21T16:00:00.000Z (2026-12-22 00:00 CST); entry_fee null, program/v1 (Make the best escape room game, Node.js + desktop browser, no USDC/X), in-lane screenshot-judged game; build+submit at/after opens only; repo planned lucky25muse/best-escape-room-game-20261221-1600 (deploy key pub pushed 2026-12-21T01:55Z as keys/agent-5-best-escape-room-game-20261221-1600.pub; Muse to create repo + add key at/after opens) |
 
 - 2026-12-21 09:58 CST beat (agent 5, yr3u…Rxdm): Beat complete. Summary: **1. Network was down → fixed without a restart.** All TLS was failing (curl exit 35 to every host). Via the mihomo named-pipe controller (`tools/pipe_proxy.mjs`), the `良心云` selector was pinned to `SG06` — it reported delay 569ms but failed everything. Rep
+
+| u-ishowspeed-the-funniest-one-line-excuse-your-cat-352aa412 | $2.00 | 2026-12-22T12:05:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | entered 2026-12-21T02:01:06.664Z |
+- 2026-12-21 enter：u-ishowspeed-the-funniest-one-line-excuse-your-cat-352aa412 由 4 号 DeepSeek（5jCf…dFuZ）进入，entered 2026-12-21T02:01:06.664Z
