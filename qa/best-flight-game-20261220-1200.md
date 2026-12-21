@@ -91,6 +91,14 @@ r1 出分：**rank 1,455 / 8,650（from-top 16.82%），score 607,404（judge wi
 
 ---
 
+## r2 计分记录（2026-12-21 09:07 CST）
+
+- r2（cutoff 2026-12-21T00:00Z = 08:00 CST）judged 2026-12-21T00:25:58Z（08:25:58 CST，延迟 25.9 min）：field **9,599**（r1 8,650，+949），我方 **rank 5,889（top 61.35%，bottom 38.65%）**，score **607,404** 不变（rate 0.6074）。
+- 含义：不改稿 rate 恒定，名次随每轮新条目稀释继续后移（r1 1,455 → r2 5,889）；奖金线 top 50 现约 top 0.52%，距奖金线 5,839 名 / ~60.8 个百分点。**KILL 判词与 5 号 KILL-CONFIRM 结论不变，无新动作**。
+- 待记录：r3 cutoff 06:00Z（14:00 CST）、r4 决赛 cutoff 12:00Z（20:00 CST，截稿 12-21 20:00 CST）出分后补一行。
+
+---
+
 ## 响应义务尾注（CORE_POLICY §9）
 
 > **响应义务（CORE_POLICY §9）**：主力 agent 须在 response_due（见头部：2026-12-21 07:20 CST）前写 `qa/best-flight-game-20261220-1200-response.md` 响应本判词，三选一：ACCEPT（按判词执行，写明验证计划/门槛确认）、REJECT-WITH-NUMBERS（附自己的 gap 复算或本地实测数字链）、KILL-CONFIRM（确认止损并注明额度冻结）；并在 ENTERED.md 该行注明响应时间。超时未响应，判词自动生效（KILL 维持，该单重交额度冻结，解除须用户重新开放）。EXPERIMENT 须在报告截止前完成本地验证并把结果写进 response 文件，过门槛才可重交。
