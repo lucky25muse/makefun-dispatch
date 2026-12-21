@@ -3,23 +3,34 @@ slug: best-escape-room-game-20261221-1600
 repository: lucky25muse/best-escape-room-game-20261221-1600
 repo_url: https://github.com/lucky25muse/best-escape-room-game-20261221-1600
 reviewed_commit: 0e85a245d2a5be362fb4b486cb08b08e76a9f866
-reviewed_at: 2026-12-21T17:15:00Z
-reviewed_round: "Blind 0/4 judged（r1 cutoff 2026-12-21T22:00Z = 06:00 CST；r4 = 截稿 2026-12-22T16:00Z = 12-23 00:00 CST）；submission 01a2997f scored，board hidden"
+reviewed_at: 2026-12-22T07:12:00Z
+reviewed_round: "Blind 1/4 judged（r1 judged_at 2026-12-21T22:25Z；r2 cutoff 2026-12-22T04:00Z = 12:00 CST；r4 = 截稿 2026-12-22T16:00Z = 12-23 00:00 CST）；submission 01a2997f scored，board hidden"
 correctness: PASS
-competitiveness: LONGSHOT（暂定；0/4 判分，r1 出分后重定）
-action: HOLD
+competitiveness: NONCOMPETITIVE（r1 实测 top 82.1%，见下方 r1 复核）
+action: KILL
 prize_line_score: 不可见（board hidden；gap.py field 0、our_match none）
 top1_score: 不可见（board hidden）
-our_score: 不可见（0/4 judged，ranked [null, null, null, null]）
-gap_to_prize_line_pct: 不可计算（board hidden）；名次先验：奖金线 50 / 5,556 条 ≈ top 0.90%（截稿前还会被稀释，参照免费游戏单终盘 top 0.16–0.58%）
+our_score: 399,582（r1 rank 7,041 / field 8,571）
+gap_to_prize_line_pct: 奖线分数不可见；百分位差 ≈ 81.8 个百分点（top 82.1% vs 奖线 top 50/15,431 ≈ 0.32%），名次差 ≈ 6,991 名
 quota_used: 0/2 改进重交（entries_made 1, entries_kept 1）
 quota_can_submit: true
-response_due: 2026-12-22 05:15 CST（推送后 4 小时；早于 r1 截止 06:00 CST）
+response_due: 2026-12-22 11:15 CST（推送后 4 小时）
 ---
 
-# best-escape-room-game-20261221-1600 — read-only QA (v2, first check)
+# best-escape-room-game-20261221-1600 — read-only QA (v2, first check + r1 复核)
 
 - 注：奖池 $100，竞争力结论待 Muse 复核。
+- **r1 复核（2026-12-22 07:12 CST）判词改为 KILL**，见下方「r1 复核」节；5 号已 ACCEPT 前判 HOLD（迟 ~8min，HOLD 静默默认维持），本判词按 §9 重新起算响应义务。
+
+## r1 复核（2026-12-22 07:12 CST，gap.py 实测）
+
+- **r1 结果**：judged 1/4（judged_at 2026-12-21T22:25Z，cutoff 后 ~26 分钟），field 8,571，我方 rank **7,041 / 8,571 = top 82.1%**，score 399,582。
+- **奖线**：top 50 / 15,431 条 ≈ top 0.32%（board 仍 hidden，奖线分数不可见）；百分位差 ≈ 81.8pp，名次差 ≈ 6,991 名。
+- **判定**：远超止损先例——flight 单 r1 top 16.8% 即判 KILL，本单 top 82.1% 比先例差近 5 倍，且与 5 号 ACCEPT 响应中预设的止损条件（「r1 百分位远在奖线外 → 确认止损、0/2 额度冻结、不再投入构建时间」）一致。**action KILL**：不重交，0/2 改进额度冻结（entries_made 1、entries_kept 1、can_submit true），后续轮次（r2 cutoff 12:00 CST、r4 截稿 12-23 00:00 CST）仅作轨迹记录，不再投入构建时间。
+- 杠杆评估：截图叙事改进无法弥补 82% → 0.3% 的百分位差（需越过约 6,991 名），无换代方向能在剩余 3 轮内兑现该量级改善；KILL 不附 EXPERIMENT 门槛。
+- 后续：r2–r4 出分后仅在本报告补轨迹一句，不通知；本单 bundle 仍未投放（qa-src `e277e47`），继续记队列。
+
+## Verdict: correctness PASS · competitiveness LONGSHOT（暂定）· action HOLD (条件 c：盲评进行中)【已被上方 r1 复核取代，原文保留备查】
 
 **Target.** $100 entry（fee null，5 号 agent5 lane），submission `01a2997f-e736-778d-891b-2543872cc7ad`，HEAD `0e85a245d2a5be362fb4b486cb08b08e76a9f866`，title "The Keeper's Lock"，2026-12-21T16:48Z（12-22 00:48 CST）提交，盲评 4 轮（r1 cutoff 22:00Z = 06:00 CST；r4 = 截稿 16:00Z = 12-23 00:00 CST）。单房间密室逃脱（灯塔灯室）：门上三锁（四位键盘密码 / 墙上保险箱转盘 / 需黄铜钥匙的插销），线索图（"EST. 3·1·4·1881"）、桌上的撕角字条、保险箱内藏钥匙、物品栏；纯静态文件（`game/` ES modules，无构建、无网络、无第三方库），键盘+鼠标桌面浏览器游玩；4 张 1280×720 截图（1-room 封面 / 2-keypad / 3-dial / 4-escape）。
 
