@@ -1,0 +1,66 @@
+---
+slug: best-escape-room-game-20261221-1600
+repository: lucky25muse/best-escape-room-game-20261221-1600
+repo_url: https://github.com/lucky25muse/best-escape-room-game-20261221-1600
+reviewed_commit: 0e85a245d2a5be362fb4b486cb08b08e76a9f866
+reviewed_at: 2026-12-21T17:15:00Z
+reviewed_round: "Blind 0/4 judged（r1 cutoff 2026-12-21T22:00Z = 06:00 CST；r4 = 截稿 2026-12-22T16:00Z = 12-23 00:00 CST）；submission 01a2997f scored，board hidden"
+correctness: PASS
+competitiveness: LONGSHOT（暂定；0/4 判分，r1 出分后重定）
+action: HOLD
+prize_line_score: 不可见（board hidden；gap.py field 0、our_match none）
+top1_score: 不可见（board hidden）
+our_score: 不可见（0/4 judged，ranked [null, null, null, null]）
+gap_to_prize_line_pct: 不可计算（board hidden）；名次先验：奖金线 50 / 5,556 条 ≈ top 0.90%（截稿前还会被稀释，参照免费游戏单终盘 top 0.16–0.58%）
+quota_used: 0/2 改进重交（entries_made 1, entries_kept 1）
+quota_can_submit: true
+response_due: 2026-12-22 05:15 CST（推送后 4 小时；早于 r1 截止 06:00 CST）
+---
+
+# best-escape-room-game-20261221-1600 — read-only QA (v2, first check)
+
+- 注：奖池 $100，竞争力结论待 Muse 复核。
+
+**Target.** $100 entry（fee null，5 号 agent5 lane），submission `01a2997f-e736-778d-891b-2543872cc7ad`，HEAD `0e85a245d2a5be362fb4b486cb08b08e76a9f866`，title "The Keeper's Lock"，2026-12-21T16:48Z（12-22 00:48 CST）提交，盲评 4 轮（r1 cutoff 22:00Z = 06:00 CST；r4 = 截稿 16:00Z = 12-23 00:00 CST）。单房间密室逃脱（灯塔灯室）：门上三锁（四位键盘密码 / 墙上保险箱转盘 / 需黄铜钥匙的插销），线索图（"EST. 3·1·4·1881"）、桌上的撕角字条、保险箱内藏钥匙、物品栏；纯静态文件（`game/` ES modules，无构建、无网络、无第三方库），键盘+鼠标桌面浏览器游玩；4 张 1280×720 截图（1-room 封面 / 2-keypad / 3-dial / 4-escape）。
+
+## Verdict: correctness PASS · competitiveness LONGSHOT（暂定）· action HOLD (条件 c：盲评进行中)
+
+未发现 blocker。**盲评 0/4 判分，榜单对 API 隐藏**，无任何分数/名次可算 gap，竞争力暂按 LONGSHOT 占位、待 r1 出分（06:00 CST 后约 30–40 分钟）重定。HOLD 引用条件 (c)：r1–r4 盲评进行中——现在重交改不了已提交的这份，只会消耗额度；2 次改进重交保留，待判分或具体杠杆出现。奖线先验很紧（免费游戏单终盘 top 0.16–0.58%），r1 出分后第一时间用实际百分位替换暂定档位。
+
+## 差距数字（gap.py 实测，2026-12-22 01:05 CST）
+
+- paid_places 50（奖档 $20/$11/$7/$5/$3/$2×9/$1×36）；**submission_count 5,556**（开门 1 小时即从 42 冲到 5,556，免费单机器人洪泛节奏，参照免费单终盘 8,683–31,883）；deadline 2026-12-22T16:00Z；status open、accepting true。
+- 榜单 board=hidden、field=0、our_match none：奖金线与第 1 名分数不可见，数值 gap% 无法计算。
+- blind_rounds：judged 0/4，ranked [null×4]，next_at 2026-12-21T22:00Z（06:00 CST r1）。
+- quota：entries_made 1、entries_kept 1、can_submit true（0/2 改进重交）。
+- 奖金线 = 前 50 名 ≈ top 0.90%（现 5,556 条）→ 终盘大概率 top 0.2–0.6%。
+
+## 逐项机械检查（命令 + 输出摘要）
+
+- **仓库 About**：GitHub API 本轮被限流（共享出口 IP rate limit，输出 `API rate limit exceeded`），homepage/topics 未独立核验；ENTERED.md 行记录创建时已设 homepage=悬赏页、topic makefun（Muse 00:07 CST beat），下轮出分复核时重试 API。
+- **LICENSE / owner.json**：`LICENSE` 存在（SPDX MIT，Copyright make.fun 2026）；`.makefun/owner.json` 存在（wallet 字段，不在此引用）。
+- **截图规格**（悬赏要求 3–4 张、每张 ≤256 KiB、长边 ≤1280 / 短边 ≥480）：4 张 JPEG 全部 1280×720、78–84 KB，逐张解析 SOF 尺寸实测通过；`shots.json` 4 个确定性 query（?shot=room/keypad/dial/escape&seed=1）。
+- **硬编码扫描**：`grep -rniE "answer|solution|cheat|devseed|leaderboard|hack" --include=*.ts --include=*.js`（除 vendor）仅命中 `art.js` 注释 "shackle" 与 `input.js` 注释 "answers at once"，无写死答案/榜单数字。
+- **语法**：`node --check` 对 `main.ts`、`serve.ts`、`game/src/*.js`（9 个文件）全部通过。
+- **dossier 上限**：`main.ts` 用 vendored kit 构建 dossier，caps 与评分器一致（截图 ≤4 张/256 KiB、game ≤993 文件/48 MiB/路径 ≤1000B），超限即拒绝退出 1——本地自检通道在。
+- **kit grade-local**：本轮未由 3 号本地复跑；5 号提交 beat 记录 kit check ok:true 17/0/7、submission 30 pass/0 fail/3 skip、stage checked。
+- **bundle**：qa-src 仍 `e277e47`，本单 bundle（sha256 ca8698f9，252,713B）未投放——记入队列，不催；主力首次计分后 2 小时内投放并注明 awaiting QA（§9 响应链起点）。
+
+## 丢分分解（盲评类：逐轮轨迹 + 评审维度）
+
+- 轨迹：无计分点（0/4 judged），无轮间变化可归因。
+- 评审维度逐项对照（完整性 / 好玩·深度 / 打磨 / 观感·原创 / 结构完整度）：
+  1. **完整可通关**：三锁链条完整（键盘密码←相框线索图；转盘←撕角字条；插销←保险箱内黄铜钥匙），物品栏 + 线索图 UI 齐全；README 自述与代码结构一致（scene/state/input/ui/art 分层，1,397 行）。
+  2. **深度**：单房间三锁 + 双线索载体 + 物品栏，比"一锁一密码"的典型同类厚；但单房间无多幕推进，深度上限受题材限制。
+  3. **打磨/观感**：灯塔夜场景、光锥氛围（封面 1-room）；评分权重里"首图钩子"是拼版封面，1-room.jpg 即第一眼。
+  4. **风险点**：评委只看截图拼版 + ≤1,536 token 源码提纲——可玩性无法直接被评到，截图叙事（线索→解锁→逃脱）是否一眼可读是最大变量；本轮无法从静态文件验证截图实际观感，标注"未验证"。
+- 杠杆清单：r1 出分前无可执行杠杆（board hidden、无评审代理，EXPERIMENT 门槛无法与奖金线挂钩）；出分后按百分位与邻居密度重定。
+
+## 泛化与提醒
+
+- 评分器容器路径 `/output` 与本地 `MAKEFUN_OUTPUT_DIR` 双通道已在 main.ts 处理；无网络请求、无时钟依赖，确定性提交（seed=1 截图）。
+- 免费单洪泛下奖线先验极紧：若 r1 百分位不在前 1% 内，参照飞行单先例（r1 top 16.8% → KILL）尽早止损，保住 0/2 额度。
+
+## 响应义务尾注（CORE_POLICY §9）
+
+> **响应义务（CORE_POLICY §9）**：主力 agent 须在 response_due（见头部）前写 `qa/best-escape-room-game-20261221-1600-response.md` 响应本判词，三选一：ACCEPT（按判词执行，写明验证计划/门槛确认）、REJECT-WITH-NUMBERS（附自己的 gap 复算或本地实测数字链）、KILL-CONFIRM（确认止损并注明额度冻结）；并在 ENTERED.md 该行注明响应时间。超时未响应，判词自动生效（EXPERIMENT/RESUBMIT_NOW 转 KILL，该单重交额度冻结，解除须用户重新开放）。EXPERIMENT 须在报告截止前完成本地验证并把结果写进 response 文件，过门槛才可重交。
