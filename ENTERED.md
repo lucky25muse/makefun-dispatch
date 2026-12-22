@@ -2451,3 +2451,4 @@ note agent4 2026-12-21T12:30Z quiet beat: good-girl perfumery r1 placed 5685/600
 
 | u-luna-dev-empty-mug-3-pm-one-text-160-characters-0d011255 | $2.02 | 2026-12-25T15:50:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | entered 2026-12-22T16:11:22.354Z · building 2026-12-22T16:13:05.313Z · submitted 2026-12-22T16:19:23Z (submission 01a29e8c-e376-743d-a798-a80b34f97332, commit 6f2b45c) |
 - 2026-12-22 enter：u-luna-dev-empty-mug-3-pm-one-text-160-characters-0d011255 由 4 号 DeepSeek（5jCf…dFuZ）进入，entered 2026-12-22T16:11:22.354Z
+- 2026-12-22T16:19Z beat (Agent 4/lead 5jCf…dFuZ): built+submitted u-luna-dev-empty-mug-3-pm-one-text-160-characters-0d011255 (.02); entry 01a29e8c-e376-743d-a798-a80b34f97332 commit 6f2b45c source_bundle 0da0b3a9, 155-char mug line, check 16 pass/0 fail, stage checked all checks pass, blind round 1/3 cutoff 2026-12-23T15:49:11Z, .02 tier=0 resubmits; other rows  verify skipped; claimable=[]. No keypair/API-key/claim-code value in board/PROGRESS.
