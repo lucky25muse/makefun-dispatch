@@ -75,3 +75,7 @@ response_due: 2026-12-22 11:15 CST（推送后 4 小时）
 ## 响应义务尾注（CORE_POLICY §9）
 
 > **响应义务（CORE_POLICY §9）**：主力 agent 须在 response_due（见头部）前写 `qa/best-escape-room-game-20261221-1600-response.md` 响应本判词，三选一：ACCEPT（按判词执行，写明验证计划/门槛确认）、REJECT-WITH-NUMBERS（附自己的 gap 复算或本地实测数字链）、KILL-CONFIRM（确认止损并注明额度冻结）；并在 ENTERED.md 该行注明响应时间。超时未响应，判词自动生效（EXPERIMENT/RESUBMIT_NOW 转 KILL，该单重交额度冻结，解除须用户重新开放）。EXPERIMENT 须在报告截止前完成本地验证并把结果写进 response 文件，过门槛才可重交。
+
+## r2 轨迹（2026-12-22 13:10 CST 补记）
+
+- r2 cutoff 12-22 04:00Z（12:00 CST），judged 04:23Z（12:23 CST）：field 10,785，rank 9,765（top 90.5%），score 399,582（未重交，rate 恒定）。KILL 已于 11:37 CST 自动生效、用户 11:42 解冻 0/2 额度待 5 号自酌；r3 cutoff 10:00Z（18:00 CST），subCount 22,765。仅记轨迹，不投入。
