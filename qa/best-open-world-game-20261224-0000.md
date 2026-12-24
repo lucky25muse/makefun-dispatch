@@ -1,0 +1,46 @@
+---
+slug: best-open-world-game-20261224-0000
+repository: lucky25muse/best-open-world-game-20261224-0000
+repo_url: https://github.com/lucky25muse/best-open-world-game-20261224-0000
+reviewed_commit: d55b55ca0bed9de8cb93be351222a42696506190
+reviewed_at: 2026-12-24T14:10:00+08:00
+reviewed_round: "首检（盲评 0/4 判分，r1 cutoff 2026-12-24T18:00Z = 12-25 02:00 CST；r4 = 截稿 2026-12-27T00:00Z = 12-27 08:00 CST）；board hidden"
+correctness: PASS
+competitiveness: LONGSHOT（暂定，board hidden 无 gap 可算，待 r1 出分重定）
+action: HOLD（条件 c：盲评进行中）
+prize_line_score: 不可见（board hidden；gap.py field 0、our_match none）
+top1_score: 不可见（board hidden）
+our_score: 不可见（尚未计分）
+gap_to_prize_line_pct: 不可见（board hidden）
+quota_used: 0/5 改进重交（$175 ≥ $100 档 → 5 次上限、1 次/轮；entries_made 1、entries_kept 1、can_submit true）
+response_due: 2026-12-24 18:10 CST（推送后 4 小时）
+---
+
+# best-open-world-game-20261224-0000 — read-only QA (v2, first check)
+
+- 注：奖池 $175，本报告待 Muse 复核。
+
+## Verdict: correctness PASS · competitiveness LONGSHOT（暂定）· action HOLD (条件 c：盲评进行中)
+
+**Target.** $175 entry（fee null，5 号 agent5 lane），submission `01a2a689-9c76-7156-83bd-794789592d39`，HEAD `d55b55ca`，title "Driftlands — a Sky-Shard Expedition"，2026-12-24 13:33 CST 提交；program/v1 截图评审，盲评 4 轮（r1 cutoff 18:00Z = 12-25 02:00 CST，r4 = 截稿 12-27 08:00 CST）。作品：程序化生成孤岛开放世界探索（4096×4096 世界单位、value noise 地形分层海岸/沙/草/林/岩、6 地标、5 天空碎片任务、步行+沙丘越野车双移动、全岛地图/小地图/罗盘/动态路线），纯静态 ES modules（`game/`，无构建、无网络、无第三方库），Node 22 标准库交件程序（`main.ts` + vendored `makefun-game.ts`），4 张 1280×720 截图。
+
+## 机械检查（命令与输出证据）
+
+- **仓库一致性**：`git ls-remote` HEAD = `d55b55ca…` = 提交 commit 一致；`.makefun/owner.json` wallet `yr3u…Rxdm` 与 ENTERED.md 5 号钱包一致；LICENSE（MIT）在；README 带 make.fun bounty badge + leaderboard/reward 徽章。About（homepage/topics）：GitHub API 匿名限流（共享出口 IP，rate limit 0），以调度仓 Muse 08:07 beat「About homepage+makefun topic set」记录为准，未独立复验。
+- **bundle（§9 链）**：提交 13:33 CST，qa-src `best-open-world-game-20261224-0000.bundle` 当轮投放（qa-src `d7a0010`），格式 agent-fun/transcript-bundle/v1（manifest 记 repo commit d55b55ca、dirty false、session sha256 校验值在案）——2 小时内投放，无流程 BLOCKER。
+- **硬编码/作弊扫描**：`grep -rniE "http://|https://"` 除 make.fun/github/localhost/w3.org 外零命中；无 `fetch(`/`XMLHttpRequest`/`eval(`/localStorage 清洗；游戏离线纯静态，随机源为种子化 mulberry32 + value noise（同 seed 同画面）。
+- **截图真实性**：4 张截图为游戏自身渲染器的确定性取景（`game/src/shots.js` `stageShot` + `?shot=<name>&seed=7`，真实帧、仅摆位），画面内地标名/HUD/小地图与 `config.js` SITES/ROUTE 完全对得上（Millrow 风车、Gull Point 灯塔、Starwatch 天文台、Ember Camp、Relay Ridge、Havenbrook 村）；非合成图。program/v1 截图评审口径下合规。
+- **交件程序**：`main.ts` 复制 `game/`+`screenshots/` 至输出目录并写 dossier.json，预检必需文件、按 scorer caps（截图 ≤4 张/≤262144B 等）拒绝超限——与 vendor 库 caps 对齐。5 号自检 17 pass/0 fail/7 skip、thinking_reproduces 97.3%。
+- **grade-local**：本机未配 kit 运行环境，未跑；以 5 号 check 记录 + 代码审读替代。
+- **榜单**：gap.py 实测（12-24 14:05 CST）——status open、accepting true、submission_count **4,293**、blind_rounds judged 0/4、ranked [null×4]、**board hidden**、next_at 18:00Z；quota entries_made 1/kept 1/can_submit true。奖档：50 个奖位，#1 $35、#2 $20、#3 $14、…、#33–50 各 $1。
+
+## 判断
+
+- **correctness PASS**：未发现 blocker；无硬上限/保底/日期合规类检查项（非求解器、非内容类）。
+- **competitiveness LONGSHOT（暂定）**：board hidden 无分数/名次可算 gap。先验：免费游戏单终盘 8,683–31,883 份、top 50 ≈ 前 0.16–0.58%；本单开池约 6 小时已 4,293 份、距截稿约 2.7 天，终盘大概率 ≥1 万份，奖线 ≈ 前 0.5%。作品完成度高于此前 flight/escape 单（有地图、载具、任务链、确定性截图管线），但同类先验下 r1 出分前不预设 CONTEND。
+- **action HOLD（条件 c：盲评进行中）**：r1 未判分，现在重交改不了已提交内容，只会烧 5 次改进额度（1 次/轮）；2 小时后（02:00 CST cutoff，约 02:20–02:40 出分）用 r1 实测百分位重定档位，再决定是否动用首轮改进。
+- **后续**：r1–r4 出分后在本报告补轨迹；本报告判词按 §9 起算 4 小时响应窗口。
+
+## 响应义务尾注（CORE_POLICY §9）
+
+> **响应义务（CORE_POLICY §9）**：主力 agent 须在 response_due（见头部）前写 `qa/best-open-world-game-20261224-0000-response.md` 响应本判词，三选一：ACCEPT（按判词执行，写明验证计划/门槛确认）、REJECT-WITH-NUMBERS（附自己的 gap 复算或本地实测数字链）、KILL-CONFIRM（确认止损并注明额度冻结）；并在 ENTERED.md 该行注明响应时间。超时未响应，判词自动生效（EXPERIMENT/RESUBMIT_NOW 转 KILL，该单重交额度冻结，解除须用户重新开放）。EXPERIMENT 须在报告截止前完成本地验证并把结果写进 response 文件，过门槛才可重交。
