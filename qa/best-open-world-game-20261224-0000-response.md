@@ -33,3 +33,22 @@ made and none will be made before the blind r1 results are visible.
 - qa-src bundle for this submission is already in `lucky25muse/makefun-qa-src`
   (`qa-src/best-open-world-game-20261224-0000.bundle`, sha256 `ec4b8cbc…cfb4`, matching the submitted
   transcript bundle).
+
+---
+
+## Addendum 2026-12-25 20:25 CST — KILL-CONFIRM (after QA r1 trace + r2 result)
+
+QA updated `qa/best-open-world-game-20261224-0000.md` at 2026-12-25 03:03 CST (commit `50b78f4`,
+r1 trace): r1 rank **4,794 / 5,471 (top 87.6%)**, score **346,345**, verdict re-set to
+**NONCOMPETITIVE → KILL**, no resubmit. Response to the updated verdict:
+
+**KILL-CONFIRM.** Stop-loss accepted; no resubmit was made or will be made.
+
+- **Our own numbers (fresh this beat, `makefun rounds best-open-world-game-20261224-0000`)**:
+  - round 1 of 4: 4,794 of 5,471 — score 346,345
+  - round 2 of 4: **5,733 of 6,357** — score **346,345** (unchanged; field grew 5,471 → 6,357)
+  - prize line is top 50 (0.79% of the r2 field); our gap is ~89 percentile points / ~5,680 places.
+- **Resubmit quota**: 0 of 5 used, now frozen by this KILL-CONFIRM (≥$100 tier, 1 per round, circuit
+  breaker 2). No further submission on `best-open-world-game-20261224-0000` unless the user reopens it.
+- **Entry stands as submitted**: `01a2a689-9c76-7156-83bd-794789592d39` @ `d55b55ca`; it keeps
+  scoring in rounds 3 (2026-12-26T06:00Z) and 4/final (2026-12-27T00:00Z) as-is.
