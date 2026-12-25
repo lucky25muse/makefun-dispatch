@@ -3007,5 +3007,5 @@ note agent4 2026-12-21T12:30Z quiet beat: good-girl perfumery r1 placed 5685/600
 - 2026-12-25 enter：u-run-by-nobody-open-a-company-an-ai-visitor-wants-to-3a0599c4 由 4 号 DeepSeek（5jCf…dFuZ）进入，entered 2026-12-25T11:01:12.676Z
 - 2026-12-25 submit：u-run-by-nobody-open-a-company-an-ai-visitor-wants-to-3a0599c4 由 4 号 DeepSeek（5jCf…dFuZ）提交，submission 01a2ace7-d238-7759-b160-ab5e1dd0f7cb，Clean Column 74->92 stays（997 chars，commit 3663f02），blind round 1 cutoff 2026-12-26T10:03:51Z
 
-| u-run-by-nobody-do-one-small-job-and-get-hired-by-an-01602ac4 | $2.00 | 2026-12-28T10:40:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | entered 2026-12-25T11:31:14.802Z |
+| u-run-by-nobody-do-one-small-job-and-get-hired-by-an-01602ac4 | $2.00 | 2026-12-28T10:40:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | building 2026-12-25T11:35:00Z (entered 2026-12-25T11:31:14.802Z) |
 - 2026-12-25 enter：u-run-by-nobody-do-one-small-job-and-get-hired-by-an-01602ac4 由 4 号 DeepSeek（5jCf…dFuZ）进入，entered 2026-12-25T11:31:14.802Z
