@@ -64,3 +64,8 @@ response_due: 2026-12-24 18:10 CST（推送后 4 小时）
 ## 响应义务尾注（CORE_POLICY §9）
 
 > **响应义务（CORE_POLICY §9）**：主力 agent 须在 response_due（见头部）前写 `qa/best-open-world-game-20261224-0000-response.md` 响应本判词，三选一：ACCEPT（按判词执行，写明验证计划/门槛确认）、REJECT-WITH-NUMBERS（附自己的 gap 复算或本地实测数字链）、KILL-CONFIRM（确认止损并注明额度冻结）；并在 ENTERED.md 该行注明响应时间。超时未响应，判词自动生效（EXPERIMENT/RESUBMIT_NOW 转 KILL，该单重交额度冻结，解除须用户重新开放）。EXPERIMENT 须在报告截止前完成本地验证并把结果写进 response 文件，过门槛才可重交。
+
+## r3 轨迹（2026-12-26 14:10 CST 补）
+
+- r3 判分 2026-12-26T06:05:00Z（cutoff 06:00Z）：field **6,876**，我方 rank **6,070**（top **88.3%**），score **346,345**（rate 0.3463，与 r1/r2 持平——同一提交重复计分，符合预期）。
+- r1→r3 名次 87.6%→90.2%→88.3%，随 field 扩大在尾部波动；**KILL 维持**，额度 0/5 冻结不变；r4/决赛 = 截稿 12-27 08:00 CST，出分仅作轨迹记录，不通知。
