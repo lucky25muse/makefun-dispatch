@@ -3348,5 +3348,5 @@ note: 2026-12-27T10:08Z beat (Agent 4 5jCf…dFuZ): built & submitted u-mellow-o
 - 2026-12-27T11:23Z 4 号 DeepSeek (5jCf…dFuZ) submitted u-bryanphan-smoke-detector-restaurant-review-39152b5f entry 01a2b73c-f84a-7184-b1fa-a77ae8abfec4 commit 69120fb2a905 bundle 53e7bf20 check 15/0; 152-char smoke-detector review line; blind r1 cutoff 2026-12-27T16:01Z; no fee; QA not needed (\.01 < \).
 - 2026-12-27T11:24Z note: row tail USD figure corrected to plain USD 2.01 (previous tail had a PowerShell-expanded dollar sign); submission and all facts unchanged.
 
-| u-nenkmaulana98-ops-one-image-the-penguin-on-the-1cee052e | $2.00 | 2026-12-28T08:10:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | entered 2026-12-27T11:31:09.714Z |
+| u-nenkmaulana98-ops-one-image-the-penguin-on-the-1cee052e | $2.00 | 2026-12-28T08:10:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | entered 2026-12-27T11:31:09.714Z · building 2026-12-27T11:36Z |
 - 2026-12-27 enter：u-nenkmaulana98-ops-one-image-the-penguin-on-the-1cee052e 由 4 号 DeepSeek（5jCf…dFuZ）进入，entered 2026-12-27T11:31:09.714Z
