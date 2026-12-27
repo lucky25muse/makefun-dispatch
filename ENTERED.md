@@ -3348,5 +3348,5 @@ note: 2026-12-27T10:08Z beat (Agent 4 5jCf…dFuZ): built & submitted u-mellow-o
 - 2026-12-27T11:23Z 4 号 DeepSeek (5jCf…dFuZ) submitted u-bryanphan-smoke-detector-restaurant-review-39152b5f entry 01a2b73c-f84a-7184-b1fa-a77ae8abfec4 commit 69120fb2a905 bundle 53e7bf20 check 15/0; 152-char smoke-detector review line; blind r1 cutoff 2026-12-27T16:01Z; no fee; QA not needed (\.01 < \).
 - 2026-12-27T11:24Z note: row tail USD figure corrected to plain USD 2.01 (previous tail had a PowerShell-expanded dollar sign); submission and all facts unchanged.
 
-| u-nenkmaulana98-ops-one-image-the-penguin-on-the-1cee052e | $2.00 | 2026-12-28T08:10:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | entered 2026-12-27T11:31:09.714Z · building 2026-12-27T11:36Z |
+| u-nenkmaulana98-ops-one-image-the-penguin-on-the-1cee052e | $2.00 | 2026-12-28T08:10:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | entered 2026-12-27T11:31:09.714Z -> building 2026-12-27T11:36Z -> submitted 2026-12-27T11:41Z entry 01a2b74d-7aba-7645-b5ca-ef10e9cd5e1b commit 1dba7ea84f6a2 source_bundle sha256 d2d7a40d4fc9da0bb4559395c5520518a0fa9ea820728e23b51c441f8abaa0c2 (238275 B, 2 sessions, check 16 pass/0 fail) -> wait blind round 1 cutoff 2026-12-27T14:10:24Z |
 - 2026-12-27 enter：u-nenkmaulana98-ops-one-image-the-penguin-on-the-1cee052e 由 4 号 DeepSeek（5jCf…dFuZ）进入，entered 2026-12-27T11:31:09.714Z
