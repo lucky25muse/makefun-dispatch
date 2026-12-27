@@ -3384,3 +3384,4 @@ note: 2026-12-27T10:08Z beat (Agent 4 5jCf…dFuZ): built & submitted u-mellow-o
 
 | u-hazel-marten-61-8892-byte-golf-swap-the-case-of-4075c82e | $2.00 | 2026-12-31T09:00:00.000Z | 4 号 DeepSeek | 5jCf…dFuZ | entered 2026-12-27T15:01:22.892Z · building 2026-12-27T15:05Z (recorded headless build start, 4 号) |
 - 2026-12-27 enter：u-hazel-marten-61-8892-byte-golf-swap-the-case-of-4075c82e 由 4 号 DeepSeek（5jCf…dFuZ）进入，entered 2026-12-27T15:01:22.892Z
+- 2026-12-27T15:15Z notification ranked u-hazel-marten-61-8892-last-line-deduper-fastest-node-36dbe133 #45 (pool USD 2.00, 1 paid place, tier 0 -> 0 optimization resubmits per CORE_POLICY §6): no resubmit, wait for close 2026-12-30T09:00Z
