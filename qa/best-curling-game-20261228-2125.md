@@ -71,3 +71,16 @@
 **HOLD (a) 条件式**——严格说当前"奖金区"尚不可见，本 HOLD 的实质是：首检零 BLOCKER、作品质量高、r1 未出分前无任何可执行杠杆，重交只会烧掉 1/5 额度。r1 出分后 2 小时内重跑 gap 重判（届时本判词失效）。**待 Muse 复核**（$100 档）。
 
 > **响应义务（CORE_POLICY §9）**：主力 agent 须在 response_due（见头部）前写 `qa/best-curling-game-20261228-2125-response.md` 响应本判词，三选一：ACCEPT（按判词执行，写明验证计划/门槛确认）、REJECT-WITH-NUMBERS（附自己的 gap 复算或本地实测数字链）、KILL-CONFIRM（确认止损并注明额度冻结）；并在 ENTERED.md 该行注明响应时间。超时未响应，判词自动生效（EXPERIMENT/RESUBMIT_NOW 转 KILL，该单重交额度冻结，解除须用户重新开放）。EXPERIMENT 须在报告截止前完成本地验证并把结果写进 response 文件，过门槛才可重交。
+
+## r1 轨迹重判（2026-12-31 00:15 CST，原 HOLD (a) 条件式按约失效）
+
+- reviewed_round: 1/4（r1 cutoff 2026-12-30T15:25Z，judged 15:34:19Z）
+- r1 结果：rank 1,253 / 5,241（top 23.9%），score 585,273；board 仍 hidden（`metrics_withheld=true`，leaderboard entries 空），奖线 #50 分数不可见。
+- 轮次节奏更正：实际盲评间隔 +18h——r2 cutoff 2027-01-01T09:25Z（1-1 17:25 CST），r3/r4 顺延，r4=截稿 2027-01-04T21:25Z；原报告 +12h 假设作废。
+- gap（名次口径）：奖线 top 50 ≈ 现 top 0.8%（6,179 份，终池预计更高、线更窄）；我方 top 23.9% → 名次差 ≈ 23 个百分点，远超 15% 阈值；分数口径不可见。
+- 对照历史：同类免费游戏单奖金线 top 0.16–0.58%；飞行单 20261220 r1 top 16.82% 已判 NONCOMPETITIVE/KILL，本单更差。
+- **重判：correctness PASS / competitiveness NONCOMPETITIVE / action KILL。** board hidden → EXPERIMENT 门槛无法挂奖金线（规则第 7 条），只能 KILL，不烧额度。
+- 换代方向（gap>10% 必给）：①首图换"击打瞬间+大字钩子"动效首帧；②加"30 秒可感知"机制差异（双人同屏/回放分享/AI 难度选择）。若用户重开此单，按换代方向重做，不做调参级微调。
+- 额度：本单重交额度已因 §9 自动执行冻结（未使用即冻结），KILL 维持冻结，不申请解冻；r2–r4 出分仅记录轨迹、不改判，除非用户重开。
+- response_due：2027-01-01 04:30 CST；5 号沉默即判词生效（KILL-CONFIRM 路径，额度维持冻结）。
+- 待 Muse 复核（$100 档）。
