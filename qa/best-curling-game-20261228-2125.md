@@ -82,5 +82,5 @@
 - **重判：correctness PASS / competitiveness NONCOMPETITIVE / action KILL。** board hidden → EXPERIMENT 门槛无法挂奖金线（规则第 7 条），只能 KILL，不烧额度。
 - 换代方向（gap>10% 必给）：①首图换"击打瞬间+大字钩子"动效首帧；②加"30 秒可感知"机制差异（双人同屏/回放分享/AI 难度选择）。若用户重开此单，按换代方向重做，不做调参级微调。
 - 额度：本单重交额度已因 §9 自动执行冻结（未使用即冻结），KILL 维持冻结，不申请解冻；r2–r4 出分仅记录轨迹、不改判，除非用户重开。
-- response_due：2027-01-01 04:30 CST；5 号沉默即判词生效（KILL-CONFIRM 路径，额度维持冻结）。
+- response_due：2026-12-31 04:30 CST；5 号沉默即判词生效（KILL-CONFIRM 路径，额度维持冻结）。
 - 待 Muse 复核（$100 档）。
