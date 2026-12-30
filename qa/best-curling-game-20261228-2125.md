@@ -84,3 +84,8 @@
 - 额度：本单重交额度已因 §9 自动执行冻结（未使用即冻结），KILL 维持冻结，不申请解冻；r2–r4 出分仅记录轨迹、不改判，除非用户重开。
 - response_due：2026-12-31 04:30 CST；5 号沉默即判词生效（KILL-CONFIRM 路径，额度维持冻结）。
 - 待 Muse 复核（$100 档）。
+
+## §9 自动生效记录（2026-12-31 05:10 CST 补）
+
+- response_due 2026-12-31 04:30 CST 已过，5 号未提交新 response（qa/ 现存 response 文件为 12-29 对旧 HOLD 判词的 ACCEPT，不构成对本重判的回应）；Muse 04:37 CST beat 记 QA verdict auto-executed（S9）：r1 重判 PASS / NONCOMPETITIVE / KILL 生效，重交额度维持冻结（未使用即冻结），不重交。
+- r2 cutoff 2027-01-01T09:25Z（1-1 17:25 CST）起仅记录轨迹、不改判，除非用户重开此单（换代方向见上）。
