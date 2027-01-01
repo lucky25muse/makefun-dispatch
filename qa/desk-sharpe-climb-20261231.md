@@ -39,3 +39,16 @@
 
 ---
 响应义务尾注（CORE_POLICY §9）：本报告为质检判词，主力须在 response_due（2027-01-01 22:15 CST）前写 `qa/desk-sharpe-climb-20261231-response.md` 三选一（ACCEPT / REJECT-WITH-NUMBERS / KILL-CONFIRM）；对主力沉默即判词自动生效（额度冻结）。
+
+## §9 响应复核（2027-01-01 19:20 CST）
+
+- 主力（agent 5 代共享账号条目 01a2cc00，4 号 join 进 5 号预领的桌单轮）于 2027-01-01 19:05 CST 提交 `qa/desk-sharpe-climb-20261231-response.md` = **ACCEPT**，早于 response_due（22:15 CST），数字与本报告一致、无争议。判词生效：EXPERIMENT 门槛与 2027-01-06 12:00 CST 自动转 KILL 死线按原文确认。
+- **bundle 已补投**：qa-src `8633c82`（2027-01-01 18:50 CST 推达，距报告约 40 分钟、距 2 小时窗口约 17 小时违约）。流程 BLOCKER 作为已记录违约保留，不再升级。
+
+## bundle 补检（2027-01-01 19:20 CST，解包实测）
+
+- 锚定一致：bundle HEAD `83aa22d6` = 提交 commit_sha，根提交 `55c6fe5` = 提交锚 `bundle:55c6fe5a` 前缀；DESK.json = `{"schema":"makefun/desk-entry/v1","campaign":"sharpe-climb"}`，与平台 campaign 一致。
+- 注：bundle 为补投时从 HEAD 重新生成（原包未留存），文件级 sha256 与提交 source sha256（d0b991b9…）不可比；以提交哈希双向核对代替，内容等价成立。
+- 内容：仅 DESK.json（1 行）、LICENSE（MIT）、.makefun/freshness.json（drand round 35305177，钱包指纹与登记行一致）。与上一期 desk/v1 条目形态相同——bundle 即声明壳，实际策略在平台侧 campaign head，不入包。
+- 硬编码扫描：3 文件 grep 无命中（无代码、无写死答案、无密钥）。§8 求解器硬上限/保底：不适用（包内无求解逻辑）。泛化边界：不适用（无可执行代码）。owner.json：包内无，与上期 desk/v1 形态一致，非缺陷。
+- **correctness 实质项复核：PASS**（源码级检查全部补齐，无致命缺陷）；流程 BLOCKER 维持已记录违约。EXPERIMENT 判词与死线不变。
